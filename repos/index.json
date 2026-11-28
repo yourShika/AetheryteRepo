@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T17:31:08.252Z",
-  "contentHash": "4f78415e8f1b6e7c",
+  "generatedAt": "2026-11-28T23:40:02.679Z",
+  "contentHash": "4508838d1239ffe5",
   "totalPlugins": 642,
   "masterPlugins": 636,
   "currentApiLevel": 15,
@@ -2459,7 +2459,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "44451516-ff14 / BossmodRebornCN",
-      "keptVersion": "7.5.8.11",
+      "keptVersion": "7.5.8.12",
       "droppedVersion": "7.5.7.4"
     },
     {
@@ -2502,7 +2502,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.8"
+      "droppedVersion": "7.5.8.9"
     },
     {
       "internalName": "BossMod",
@@ -2586,7 +2586,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "bees-repo",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.7"
+      "droppedVersion": "7.5.8.8"
     },
     {
       "internalName": "Glamourer",
@@ -2648,8 +2648,8 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "1.6.4.8",
-      "droppedVersion": "1.6.4.8"
+      "keptVersion": "1.6.4.9",
+      "droppedVersion": "1.6.4.9"
     },
     {
       "internalName": "Penumbra",
@@ -3300,7 +3300,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.7"
+      "droppedVersion": "7.5.8.8"
     },
     {
       "internalName": "AutoDuty",
@@ -3597,18 +3597,11 @@
       "droppedVersion": "1.0.1.10"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.27",
-      "droppedVersion": "4.6.2.27"
-    },
-    {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.6.4.8",
-      "droppedVersion": "1.6.4.8"
+      "keptVersion": "1.6.4.9",
+      "droppedVersion": "1.6.4.9"
     },
     {
       "internalName": "AutoHook",
@@ -3625,11 +3618,25 @@
       "droppedVersion": "2.2.0.13"
     },
     {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.27",
+      "droppedVersion": "4.6.2.27"
+    },
+    {
       "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.3.3.3",
       "droppedVersion": "5.3.3.3"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "Questionable",
@@ -3646,13 +3653,6 @@
       "droppedVersion": "1.15.8.0"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3660,18 +3660,18 @@
       "droppedVersion": "1.0.4.28"
     },
     {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.0.5.27",
-      "droppedVersion": "4.0.5.27"
-    },
-    {
       "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.0.5.27",
+      "droppedVersion": "4.0.5.27"
     },
     {
       "internalName": "Saucy",
@@ -3849,6 +3849,13 @@
       "droppedVersion": "1.7.4.2"
     },
     {
+      "internalName": "Cammy",
+      "kept": "bees-repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.1.1.2",
+      "droppedVersion": "2.1.1.2"
+    },
+    {
       "internalName": "NoClippy",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
@@ -3856,11 +3863,11 @@
       "droppedVersion": "0.5.0.24"
     },
     {
-      "internalName": "Fractionality",
+      "internalName": "OOBlugin",
       "kept": "MEGA Repository",
       "dropped": "DalamudPluginRepo",
-      "keptVersion": "1.0.1.5",
-      "droppedVersion": "1.0.1.3"
+      "keptVersion": "1.1.2.11",
+      "droppedVersion": "1.1.2.7"
     },
     {
       "internalName": "ReAction",
@@ -3870,11 +3877,11 @@
       "droppedVersion": "1.3.5.1"
     },
     {
-      "internalName": "Cammy",
-      "kept": "bees-repo",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.1.1.2",
-      "droppedVersion": "2.1.1.2"
+      "internalName": "Fractionality",
+      "kept": "MEGA Repository",
+      "dropped": "DalamudPluginRepo",
+      "keptVersion": "1.0.1.5",
+      "droppedVersion": "1.0.1.3"
     },
     {
       "internalName": "DalamudRepoBrowser",
@@ -3882,13 +3889,6 @@
       "dropped": "DalamudRepoCollection",
       "keptVersion": "2.0.3.3",
       "droppedVersion": "2.0.2.1"
-    },
-    {
-      "internalName": "OOBlugin",
-      "kept": "MEGA Repository",
-      "dropped": "DalamudPluginRepo",
-      "keptVersion": "1.1.2.11",
-      "droppedVersion": "1.1.2.7"
     },
     {
       "internalName": "ARControl",
@@ -3978,8 +3978,8 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.11",
-      "droppedVersion": "7.5.8.11"
+      "keptVersion": "7.5.8.12",
+      "droppedVersion": "7.5.8.12"
     },
     {
       "internalName": "ActionTimelineReborn",
@@ -4000,7 +4000,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.8"
+      "droppedVersion": "7.5.8.9"
     },
     {
       "internalName": "RebornToolbox",
@@ -4440,7 +4440,7 @@
       "internalName": "ChilledLeves",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.2.4",
+      "keptVersion": "1.0.2.5",
       "droppedVersion": "1.0.2.4"
     },
     {
@@ -4594,7 +4594,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.2",
+      "keptVersion": "1.0.0.3",
       "droppedVersion": "1.0.0.2"
     },
     {
@@ -5182,7 +5182,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.11",
+      "keptVersion": "7.5.8.12",
       "droppedVersion": "7.5.8.11"
     },
     {
@@ -5245,7 +5245,7 @@
       "internalName": "ChilledLeves",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.2.4",
+      "keptVersion": "1.0.2.5",
       "droppedVersion": "1.0.2.4"
     },
     {
@@ -5623,7 +5623,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.2",
+      "keptVersion": "1.0.0.3",
       "droppedVersion": "1.0.0.2"
     },
     {
@@ -5693,7 +5693,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.4.8",
+      "keptVersion": "1.6.4.9",
       "droppedVersion": "1.6.4.8"
     },
     {
@@ -6258,21 +6258,21 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
-      "dropped": "CombatReborn",
+      "kept": "CombatReborn",
+      "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "7.5.8.12",
-      "droppedVersion": "7.5.8.11"
+      "droppedVersion": "7.5.8.12"
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "7.3.5.27"
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "7.4.5.18"
@@ -6372,21 +6372,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.8",
+      "keptVersion": "1.6.4.9",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.8",
+      "keptVersion": "1.6.4.9",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.8",
+      "keptVersion": "1.6.4.9",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -6468,7 +6468,7 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "nite-cat / the-giga-repo",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "7.2.0.261"
@@ -6715,7 +6715,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.6.4.8",
+      "keptVersion": "1.6.4.9",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -7153,6 +7153,13 @@
       "droppedVersion": "7.1.2.24489"
     },
     {
+      "internalName": "Cammy",
+      "kept": "bees-repo",
+      "dropped": "UnknownX7",
+      "keptVersion": "2.1.1.2",
+      "droppedVersion": "2.1.1.2"
+    },
+    {
       "internalName": "NoClippy",
       "kept": "bees-repo",
       "dropped": "UnknownX7",
@@ -7160,11 +7167,11 @@
       "droppedVersion": "0.5.0.24"
     },
     {
-      "internalName": "Fractionality",
+      "internalName": "OOBlugin",
       "kept": "MEGA Repository",
       "dropped": "UnknownX7",
-      "keptVersion": "1.0.1.5",
-      "droppedVersion": "1.0.1.5"
+      "keptVersion": "1.1.2.11",
+      "droppedVersion": "1.1.2.11"
     },
     {
       "internalName": "ReAction",
@@ -7174,11 +7181,11 @@
       "droppedVersion": "1.3.5.1"
     },
     {
-      "internalName": "Cammy",
-      "kept": "bees-repo",
+      "internalName": "Fractionality",
+      "kept": "MEGA Repository",
       "dropped": "UnknownX7",
-      "keptVersion": "2.1.1.2",
-      "droppedVersion": "2.1.1.2"
+      "keptVersion": "1.0.1.5",
+      "droppedVersion": "1.0.1.5"
     },
     {
       "internalName": "DalamudRepoBrowser",
@@ -7186,13 +7193,6 @@
       "dropped": "UnknownX7",
       "keptVersion": "2.0.3.3",
       "droppedVersion": "2.0.3.3"
-    },
-    {
-      "internalName": "OOBlugin",
-      "kept": "MEGA Repository",
-      "dropped": "UnknownX7",
-      "keptVersion": "1.1.2.11",
-      "droppedVersion": "1.1.2.11"
     },
     {
       "internalName": "IAmReady",
@@ -7427,10 +7427,10 @@
     },
     {
       "internalName": "XivVoices",
-      "kept": "XivVoices",
-      "dropped": "bees-repo",
+      "kept": "bees-repo",
+      "dropped": "XivVoices",
       "keptVersion": "1.6.0.6",
-      "droppedVersion": "1.6.0.5"
+      "droppedVersion": "1.6.0.6"
     },
     {
       "internalName": "HaselTweaks",
@@ -7444,7 +7444,7 @@
       "kept": "zhouhuichen741/dalamud-plugins",
       "dropped": "Puni.sh (Ment)",
       "keptVersion": "1.6.4.17",
-      "droppedVersion": "1.6.4.8"
+      "droppedVersion": "1.6.4.9"
     },
     {
       "internalName": "FishersIntuition",
@@ -7714,7 +7714,7 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "dal4kr / Dalamud.Resources",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "7.4.5.14"
@@ -7742,7 +7742,7 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "fenk19 / DalamudPluginRepo",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "99.0.1.0"
@@ -7938,7 +7938,7 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "nihil-string / puppys-plugins",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "0.0.0.9"
@@ -7994,7 +7994,7 @@
     },
     {
       "internalName": "BossModReborn",
-      "kept": "NiGuangOwO / DalamudPlugins",
+      "kept": "CombatReborn",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
       "keptVersion": "7.5.8.12",
       "droppedVersion": "7.5.1.23"
