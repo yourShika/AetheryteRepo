@@ -1,14 +1,14 @@
 {
   "sourceId": "lnjanos-peepingtim",
   "url": "https://raw.githubusercontent.com/lnjanos/peepingtim/refs/heads/master/SamplePlugin/yuck.json",
-  "fetchedAt": "2026-09-14",
+  "fetchedAt": "2026-11-29",
   "count": 5,
   "plugins": [
     {
       "Author": "kcuY",
       "Name": "Peeping Tim",
-      "Punchline": "Skibidi.",
-      "Description": "Just a different Version of Peeping Tom",
+      "Punchline": "See who just targeted you in FFXIV",
+      "Description": "Catch a quick peek and act on it. Right-click a recent viewer to send a tell or open their adventurer plate. If they’re still nearby, you can inspect their gear or give them a /dote.",
       "Tags": [
         "Peeping Tim",
         "kcuy"
@@ -36,8 +36,8 @@
     {
       "Author": "kcuY",
       "Name": "CrystalSync",
-      "Punchline": "Chat via Discord.",
-      "Description": "Chat via Discord.",
+      "Punchline": "Answer FFXIV tells from Discord",
+      "Description": "Receive FFXIV tells on your phone and reply to the player from Discord while the game is running. If you forgot to connect before stepping away, you can start sync by DM when remote control is enabled.",
       "Tags": [
         "Crystal Sync",
         "CrystalSync",
@@ -46,19 +46,19 @@
         "kcuy"
       ],
       "InternalName": "CrystalSync",
-      "AssemblyVersion": "1.7.0.0",
-      "TestingAssemblyVersion": "1.1.0.9",
-      "RepoUrl": "https://github.com/lnjanos/crystalsync/",
+      "AssemblyVersion": "1.8.0.0",
+      "TestingAssemblyVersion": "1.8.0.0",
+      "RepoUrl": "https://github.com/lnjanos/crystalsync",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
-      "TestingDalamudApiLevel": 12,
+      "TestingDalamudApiLevel": 15,
       "IsHide": false,
       "IsTestingExclusive": false,
       "DownloadCount": 305,
-      "LastUpdate": 1782929888,
-      "DownloadLinkInstall": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.7.0.0.zip",
-      "DownloadLinkUpdate": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.7.0.0.zip",
-      "DownloadLinkTesting": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.1.0.9.zip",
+      "LastUpdate": 1795908808,
+      "DownloadLinkInstall": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.8.0.0.zip",
+      "DownloadLinkUpdate": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.8.0.0.zip",
+      "DownloadLinkTesting": "https://github.com/lnjanos/crystalsync/releases/download/Release/1.8.0.0.zip",
       "IconUrl": "https://raw.githubusercontent.com/lnjanos/crystalsync/refs/heads/main/icon.png",
       "_SourceId": "lnjanos-peepingtim",
       "_SourceName": "kcuY plugins",
@@ -96,8 +96,8 @@
     {
       "Author": "kcuY",
       "Name": "Soundy",
-      "Punchline": "YouTube music import and SoundyQ queues for Penumbra.",
-      "Description": "Import YouTube or local audio into Penumbra mods, manage VFX sound replacements, and run SoundyQ as a host-controlled music queue.",
+      "Punchline": "Change dance music and take song requests in FFXIV",
+      "Description": "Swap the music in a Penumbra dance mod with local audio or a YouTube track. Hosting a set? SoundyQ lets players send song requests by tell and lets you decide what goes into the queue.",
       "Tags": [
         "youtube",
         "import",
@@ -109,7 +109,7 @@
       "InternalName": "Soundy",
       "AssemblyVersion": "2.5.0.0",
       "TestingAssemblyVersion": "2.5.0.0",
-      "RepoUrl": "https://github.com/lnjanos",
+      "RepoUrl": "https://github.com/lnjanos/yueImport",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
@@ -129,8 +129,8 @@
     {
       "Author": "kcuY",
       "Name": "Dancy",
-      "Punchline": "Change Emotes in Penumbra Mods.",
-      "Description": "Change Emotes in Penumbra Mods.",
+      "Punchline": "Move a dance mod to an emote you already have",
+      "Description": "If a dance mod replaces an emote you haven’t unlocked in FFXIV, use Dancy to bind its animation to one you already have. You can also give two dances separate triggers when they use the same emote.",
       "Tags": [
         "animation",
         "anims",

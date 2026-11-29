@@ -1,7 +1,7 @@
 {
   "sourceId": "murakumo-jp-escape",
   "url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
-  "fetchedAt": "2026-11-28",
+  "fetchedAt": "2026-11-29",
   "count": 13,
   "plugins": [
     {
@@ -351,12 +351,12 @@
       "Punchline": "Simplify Gathering and Fishing to the extreme.",
       "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
       "AcceptsFeedback": true,
-      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.8/GatherbuddyReborn.zip",
-      "AssemblyVersion": "7.5.8.8",
-      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.8/GatherbuddyReborn.zip",
+      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.9/GatherbuddyReborn.zip",
+      "AssemblyVersion": "7.5.8.9",
+      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.9/GatherbuddyReborn.zip",
       "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.2/GatherbuddyReborn.zip",
       "TestingAssemblyVersion": "7.5.8.2",
-      "Changelog": "## What's Changed\r\n* Hotfix for legacy window settings by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/684\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.7...7.5.8.8",
+      "Changelog": "## What's Changed\r\n* Fix race condition on input blocking by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/685\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.8...7.5.8.9",
       "IsHide": false,
       "_SourceId": "murakumo-jp-escape",
       "_SourceName": "eScape",
