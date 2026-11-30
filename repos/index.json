@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:12:31.698Z",
-  "contentHash": "a2ec9c53df290a56",
+  "generatedAt": "2026-11-30T08:20:17.696Z",
+  "contentHash": "69075d1388b0a497",
   "totalPlugins": 642,
   "masterPlugins": 636,
   "currentApiLevel": 15,
@@ -3604,18 +3604,18 @@
       "droppedVersion": "1.6.4.9"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.27",
-      "droppedVersion": "4.6.2.27"
-    },
-    {
       "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.3.3.3",
       "droppedVersion": "5.3.3.3"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.27",
+      "droppedVersion": "4.6.2.27"
     },
     {
       "internalName": "Avarice",
@@ -3639,18 +3639,18 @@
       "droppedVersion": "15.756.3.64"
     },
     {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
       "keptVersion": "0.3.0.0",
       "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.8.0",
+      "droppedVersion": "1.15.8.0"
     },
     {
       "internalName": "WrathCombo",
@@ -4321,7 +4321,7 @@
       "internalName": "AutoDailyTribes",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.14.0.0",
+      "keptVersion": "2.15.0.0",
       "droppedVersion": "2.11.3.0"
     },
     {
@@ -4329,7 +4329,7 @@
       "kept": "erdelf",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.401",
-      "droppedVersion": "0.0.0.400"
+      "droppedVersion": "0.0.0.401"
     },
     {
       "internalName": "AutoFateGrind",
@@ -4510,8 +4510,8 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.0.8",
-      "droppedVersion": "4.0.0.7"
+      "keptVersion": "4.0.0.9",
+      "droppedVersion": "4.0.0.9"
     },
     {
       "internalName": "HuntAlerts",
@@ -4525,7 +4525,7 @@
       "kept": "kawaii's repo",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.1.3",
-      "droppedVersion": "1.0.1.2"
+      "droppedVersion": "1.0.1.3"
     },
     {
       "internalName": "ICE",
@@ -4546,7 +4546,7 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "1.1.0.3",
-      "droppedVersion": "1.1.0.2"
+      "droppedVersion": "1.1.0.3"
     },
     {
       "internalName": "LightlessSync",
@@ -4573,8 +4573,8 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.13",
-      "droppedVersion": "1.0.0.11"
+      "keptVersion": "1.0.0.15",
+      "droppedVersion": "1.0.0.15"
     },
     {
       "internalName": "Meddle.Plugin",
@@ -4881,8 +4881,8 @@
       "internalName": "BetterDeaths",
       "kept": "nainai's repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.81",
-      "droppedVersion": "1.0.0.77"
+      "keptVersion": "1.0.0.82",
+      "droppedVersion": "1.0.0.81"
     },
     {
       "internalName": "ChibiChaos",
@@ -5000,15 +5000,15 @@
       "internalName": "AutoDailyTribes",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.14.0.0",
-      "droppedVersion": "2.14.0.0"
+      "keptVersion": "2.15.0.0",
+      "droppedVersion": "2.15.0.0"
     },
     {
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.0.0.401",
-      "droppedVersion": "0.0.0.400"
+      "droppedVersion": "0.0.0.401"
     },
     {
       "internalName": "AutoFateGrind",
@@ -5154,8 +5154,8 @@
       "internalName": "BetterDeaths",
       "kept": "nainai's repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.81",
-      "droppedVersion": "1.0.0.77"
+      "keptVersion": "1.0.0.82",
+      "droppedVersion": "1.0.0.81"
     },
     {
       "internalName": "BetterDiscordRichPresence",
@@ -5441,8 +5441,8 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.8",
-      "droppedVersion": "4.0.0.7"
+      "keptVersion": "4.0.0.9",
+      "droppedVersion": "4.0.0.9"
     },
     {
       "internalName": "HuntAlerts",
@@ -5470,7 +5470,7 @@
       "kept": "kawaii's repo",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.1.3",
-      "droppedVersion": "1.0.1.2"
+      "droppedVersion": "1.0.1.3"
     },
     {
       "internalName": "IAmReady",
@@ -5512,7 +5512,7 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.1.0.3",
-      "droppedVersion": "1.1.0.2"
+      "droppedVersion": "1.1.0.3"
     },
     {
       "internalName": "Ktisis",
@@ -5574,8 +5574,8 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.13",
-      "droppedVersion": "1.0.0.11"
+      "keptVersion": "1.0.0.15",
+      "droppedVersion": "1.0.0.15"
     },
     {
       "internalName": "Marketbuddy",

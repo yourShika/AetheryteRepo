@@ -1,18 +1,18 @@
 {
   "sourceId": "echoxiv-com-pluginmaster-json",
   "url": "https://echoxiv.com/pluginmaster.json",
-  "fetchedAt": "2026-11-02",
+  "fetchedAt": "2026-11-30",
   "count": 5,
   "plugins": [
     {
       "Author": "jFray",
       "Name": "EchoMix",
       "InternalName": "EchoMix.Plugin",
-      "AssemblyVersion": "2.0.1.2",
+      "AssemblyVersion": "2.0.2",
       "Description": "An interactive DJ deck with live mixing tools, custom playlists, and a synced listener mode with an audio visualizer.",
       "Punchline": "Spin tracks and let the party sync in.",
-      "LastUpdate": 1793645096,
-      "Changelog": "Fixed\n- A stray character showed up next to the timezone in Usually On on a DJ profile.",
+      "LastUpdate": 1796010965,
+      "Changelog": "Added\n- Gold, silver and bronze badges for November's top three in each monthly stat.\n\nChanged\n- October's placing badges have new artwork.\n- The game's own cursor stays put over EchoMix instead of turning into the Windows one.\n- EchoMix keeps its own look whatever Dalamud theme you have chosen.\n\nFixed\n- The circle behind Refresh and other icon buttons sat slightly off-centre from the icon.\n\nNotes\n- Version numbers now have three parts instead of four, to match my other plugins. This is 2.0.2, the release after 2.0.1.2.",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/jfraygit/EchoXIV/tree/main/EchoMix",
       "Tags": [
