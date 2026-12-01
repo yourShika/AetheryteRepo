@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T22:31:35.081Z",
-  "contentHash": "3d63fd777f81a0df",
+  "generatedAt": "2026-12-01T16:02:08.222Z",
+  "contentHash": "51aea2d80010f32b",
   "totalPlugins": 642,
   "masterPlugins": 636,
   "currentApiLevel": 15,
@@ -2459,7 +2459,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "44451516-ff14 / BossmodRebornCN",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.5.7.4"
     },
     {
@@ -2599,7 +2599,7 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "AtmoOmen / DalamudPlugins",
-      "keptVersion": "1.76.0.0",
+      "keptVersion": "1.76.1.0",
       "droppedVersion": "1.75.6.0"
     },
     {
@@ -2620,8 +2620,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "bees-repo",
-      "keptVersion": "2.6.0.13",
-      "droppedVersion": "2.6.0.13"
+      "keptVersion": "2.6.1.0",
+      "droppedVersion": "2.6.1.0"
     },
     {
       "internalName": "Marketbuddy",
@@ -2914,7 +2914,7 @@
       "internalName": "HaselTweaks",
       "kept": "bees-repo",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "50.0.5.0",
+      "keptVersion": "50.0.6.0",
       "droppedVersion": "0.7.6"
     },
     {
@@ -3082,7 +3082,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.3.0.8"
     },
     {
@@ -3278,7 +3278,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "eScape",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.6.0.13"
     },
     {
@@ -3348,15 +3348,15 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber",
-      "keptVersion": "1.76.0.0",
-      "droppedVersion": "1.76.0.0"
+      "keptVersion": "1.76.1.0",
+      "droppedVersion": "1.76.1.0"
     },
     {
       "internalName": "HaselTweaks",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber",
-      "keptVersion": "50.0.5.0",
-      "droppedVersion": "50.0.5.0"
+      "keptVersion": "50.0.6.0",
+      "droppedVersion": "50.0.6.0"
     },
     {
       "internalName": "LeveHelper",
@@ -3439,8 +3439,8 @@
       "internalName": "IINACT",
       "kept": "bees-repo",
       "dropped": "IINACT",
-      "keptVersion": "2.10.3.12",
-      "droppedVersion": "2.10.3.12"
+      "keptVersion": "2.10.4.0",
+      "droppedVersion": "2.10.4.0"
     },
     {
       "internalName": "MinionRoulette",
@@ -3611,13 +3611,6 @@
       "droppedVersion": "6.1.1.2"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.3.3.3",
-      "droppedVersion": "5.3.3.3"
-    },
-    {
       "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3632,18 +3625,11 @@
       "droppedVersion": "4.6.2.27"
     },
     {
-      "internalName": "YesAlready",
+      "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
-    },
-    {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
+      "keptVersion": "5.3.3.3",
+      "droppedVersion": "5.3.3.3"
     },
     {
       "internalName": "Questionable",
@@ -3653,6 +3639,20 @@
       "droppedVersion": "15.756.3.64"
     },
     {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.8.0",
+      "droppedVersion": "1.15.8.0"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3660,11 +3660,11 @@
       "droppedVersion": "1.0.4.28"
     },
     {
-      "internalName": "Artisan",
+      "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.5.27",
-      "droppedVersion": "4.0.5.27"
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Saucy",
@@ -3674,11 +3674,11 @@
       "droppedVersion": "2.1.2.9"
     },
     {
-      "internalName": "Palantir",
+      "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
+      "keptVersion": "4.0.5.27",
+      "droppedVersion": "4.0.5.27"
     },
     {
       "internalName": "Splatoon",
@@ -3740,8 +3740,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.6.0.13",
-      "droppedVersion": "2.6.0.13"
+      "keptVersion": "2.6.1.0",
+      "droppedVersion": "2.6.1.0"
     },
     {
       "internalName": "DSREyeLocator",
@@ -3901,15 +3901,15 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.76.0.0",
-      "droppedVersion": "1.76.0.0"
+      "keptVersion": "1.76.1.0",
+      "droppedVersion": "1.76.1.0"
     },
     {
       "internalName": "HaselTweaks",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "50.0.5.0",
-      "droppedVersion": "50.0.5.0"
+      "keptVersion": "50.0.6.0",
+      "droppedVersion": "50.0.6.0"
     },
     {
       "internalName": "LeveHelper",
@@ -3971,15 +3971,15 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.14",
-      "droppedVersion": "7.5.8.14"
+      "keptVersion": "7.5.8.15",
+      "droppedVersion": "7.5.8.15"
     },
     {
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.13",
-      "droppedVersion": "7.5.8.13"
+      "keptVersion": "7.5.8.14",
+      "droppedVersion": "7.5.8.14"
     },
     {
       "internalName": "ActionTimelineReborn",
@@ -4048,8 +4048,8 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.17",
-      "droppedVersion": "15.17"
+      "keptVersion": "15.18",
+      "droppedVersion": "15.18"
     },
     {
       "internalName": "Automaton",
@@ -4538,8 +4538,8 @@
       "internalName": "IINACT",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.10.3.12",
-      "droppedVersion": "2.10.3.12"
+      "keptVersion": "2.10.4.0",
+      "droppedVersion": "2.10.4.0"
     },
     {
       "internalName": "Knightshopper",
@@ -4574,7 +4574,7 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.0.18",
-      "droppedVersion": "1.0.0.15"
+      "droppedVersion": "1.0.0.18"
     },
     {
       "internalName": "Meddle.Plugin",
@@ -4853,7 +4853,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "MyDalamudPlugins",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.3.0.5"
     },
     {
@@ -4874,15 +4874,15 @@
       "internalName": "IINACT",
       "kept": "bees-repo",
       "dropped": "MyPlugins",
-      "keptVersion": "2.10.3.12",
+      "keptVersion": "2.10.4.0",
       "droppedVersion": "2.1.4.3"
     },
     {
       "internalName": "BetterDeaths",
-      "kept": "nainai's repo",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "nainai's repo",
       "keptVersion": "1.0.0.82",
-      "droppedVersion": "1.0.0.81"
+      "droppedVersion": "1.0.0.82"
     },
     {
       "internalName": "ChibiChaos",
@@ -5071,7 +5071,7 @@
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "69.239",
-      "droppedVersion": "69.237"
+      "droppedVersion": "69.239"
     },
     {
       "internalName": "AutoMinion",
@@ -5152,10 +5152,10 @@
     },
     {
       "internalName": "BetterDeaths",
-      "kept": "nainai's repo",
+      "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.82",
-      "droppedVersion": "1.0.0.81"
+      "droppedVersion": "1.0.0.82"
     },
     {
       "internalName": "BetterDiscordRichPresence",
@@ -5182,8 +5182,8 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.13",
-      "droppedVersion": "7.5.8.13"
+      "keptVersion": "7.5.8.14",
+      "droppedVersion": "7.5.8.14"
     },
     {
       "internalName": "Brio",
@@ -5490,8 +5490,8 @@
       "internalName": "IINACT",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.10.3.12",
-      "droppedVersion": "2.10.3.12"
+      "keptVersion": "2.10.4.0",
+      "droppedVersion": "2.10.4.0"
     },
     {
       "internalName": "Imagenation",
@@ -5539,8 +5539,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.6.0.13",
-      "droppedVersion": "2.6.0.13"
+      "keptVersion": "2.6.1.0",
+      "droppedVersion": "2.6.1.0"
     },
     {
       "internalName": "LightlessSync",
@@ -5575,7 +5575,7 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.18",
-      "droppedVersion": "1.0.0.15"
+      "droppedVersion": "1.0.0.18"
     },
     {
       "internalName": "Marketbuddy",
@@ -5840,8 +5840,8 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.14",
-      "droppedVersion": "7.5.8.14"
+      "keptVersion": "7.5.8.15",
+      "droppedVersion": "7.5.8.15"
     },
     {
       "internalName": "Saru",
@@ -5910,8 +5910,8 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "15.17",
-      "droppedVersion": "15.17"
+      "keptVersion": "15.18",
+      "droppedVersion": "15.18"
     },
     {
       "internalName": "Splatoon",
@@ -6050,8 +6050,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "20.0.0.83",
-      "droppedVersion": "20.0.0.83"
+      "keptVersion": "20.0.0.84",
+      "droppedVersion": "20.0.0.84"
     },
     {
       "internalName": "wahventory",
@@ -6127,8 +6127,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NightmareXIV / Eternita-S alt repo",
-      "keptVersion": "2.6.0.13",
-      "droppedVersion": "2.6.0.13"
+      "keptVersion": "2.6.1.0",
+      "droppedVersion": "2.6.1.0"
     },
     {
       "internalName": "DSREyeLocator",
@@ -6239,42 +6239,42 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.4",
+      "keptVersion": "4.4.0.6",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.4",
+      "keptVersion": "4.4.0.6",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.4",
+      "keptVersion": "4.4.0.6",
       "droppedVersion": "2.1.1.4"
     },
     {
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "7.5.8.13",
-      "droppedVersion": "7.5.8.13"
+      "keptVersion": "7.5.8.14",
+      "droppedVersion": "7.5.8.14"
     },
     {
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.3.5.27"
     },
     {
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.4.5.18"
     },
     {
@@ -6316,21 +6316,21 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.6.0.5"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.5.3.3"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.5.4.8"
     },
     {
@@ -6470,7 +6470,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.2.0.261"
     },
     {
@@ -6610,7 +6610,7 @@
       "internalName": "IINACT",
       "kept": "bees-repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.10.3.12",
+      "keptVersion": "2.10.4.0",
       "droppedVersion": "2.7.3.5"
     },
     {
@@ -6645,7 +6645,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.3.2.8"
     },
     {
@@ -6757,7 +6757,7 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.15",
       "droppedVersion": "7.1.5.38"
     },
     {
@@ -6799,7 +6799,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.62"
     },
     {
@@ -7373,8 +7373,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "wah",
-      "keptVersion": "20.0.0.83",
-      "droppedVersion": "20.0.0.83"
+      "keptVersion": "20.0.0.84",
+      "droppedVersion": "20.0.0.84"
     },
     {
       "internalName": "wahbuttons",
@@ -7408,7 +7408,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "WorkingRobot (Asriel) / MyDalamudPlugins",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.5.1.0"
     },
     {
@@ -7436,7 +7436,7 @@
       "internalName": "HaselTweaks",
       "kept": "bees-repo",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "50.0.5.0",
+      "keptVersion": "50.0.6.0",
       "droppedVersion": "50.0.5.0"
     },
     {
@@ -7534,7 +7534,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "Adalyia / DalamudPlugins",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.4.2.1"
     },
     {
@@ -7716,7 +7716,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "dal4kr / Dalamud.Resources",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.4.5.14"
     },
     {
@@ -7737,14 +7737,14 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "fenk19 / DalamudPluginRepo",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.15",
       "droppedVersion": "99.0.1.0"
     },
     {
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "fenk19 / DalamudPluginRepo",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "99.0.1.0"
     },
     {
@@ -7772,15 +7772,15 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber / DalamudPlugins",
-      "keptVersion": "1.76.0.0",
-      "droppedVersion": "1.76.0.0"
+      "keptVersion": "1.76.1.0",
+      "droppedVersion": "1.76.1.0"
     },
     {
       "internalName": "HaselTweaks",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber / DalamudPlugins",
-      "keptVersion": "50.0.5.0",
-      "droppedVersion": "50.0.5.0"
+      "keptVersion": "50.0.6.0",
+      "droppedVersion": "50.0.6.0"
     },
     {
       "internalName": "LeveHelper",
@@ -7870,14 +7870,14 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.15",
       "droppedVersion": "7.2.5.122"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.5.1.13"
     },
     {
@@ -7940,7 +7940,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "0.0.0.9"
     },
     {
@@ -7954,7 +7954,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "2.6.0.13",
+      "keptVersion": "2.6.1.0",
       "droppedVersion": "2.5.3.26"
     },
     {
@@ -7996,7 +7996,7 @@
       "internalName": "BossModReborn",
       "kept": "CombatReborn",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "7.5.8.13",
+      "keptVersion": "7.5.8.14",
       "droppedVersion": "7.5.1.23"
     },
     {
@@ -8101,7 +8101,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "OpaqueReptile / daemitus_MyDalamudPlugins",
-      "keptVersion": "15.17",
+      "keptVersion": "15.18",
       "droppedVersion": "1.3.0.5"
     },
     {

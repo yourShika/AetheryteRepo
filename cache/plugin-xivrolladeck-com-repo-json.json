@@ -1,7 +1,7 @@
 {
   "sourceId": "plugin-xivrolladeck-com-repo-json",
   "url": "https://plugin.xivrolladeck.com/repo.json",
-  "fetchedAt": "2026-10-31",
+  "fetchedAt": "2026-12-01",
   "count": 1,
   "plugins": [
     {
@@ -10,8 +10,8 @@
       "Punchline": "Live FFXIV DJ and venue tracker",
       "Description": "Track live DJs and venues across Eorzea with real-time updates from XIV Rolladeck.",
       "InternalName": "XIVRolladeck",
-      "AssemblyVersion": "1.5.1.0",
-      "RepoUrl": "https://github.com/XIVRolladeck/XIVRolladeckPlugin",
+      "AssemblyVersion": "1.4.2.0",
+      "RepoUrl": "https://github.com/WafflesWarriors/XIVRolladeck-plugin",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "Tags": [
@@ -21,15 +21,15 @@
         "entertainment",
         "social"
       ],
-      "IconUrl": "https://raw.githubusercontent.com/XIVRolladeck/XIVRolladeckPlugin/main/icon.png",
+      "IconUrl": "https://raw.githubusercontent.com/WafflesWarriors/XIVRolladeck-plugin/master/icon.png",
       "ImageUrls": [],
       "IsHide": false,
       "IsTestingExclusive": false,
       "DownloadCount": 0,
-      "LastUpdate": 1793412175,
-      "DownloadLinkInstall": "https://github.com/XIVRolladeck/XIVRolladeckPlugin/releases/latest/download/latest.zip",
-      "DownloadLinkUpdate": "https://github.com/XIVRolladeck/XIVRolladeckPlugin/releases/latest/download/latest.zip",
-      "DownloadLinkTesting": "https://github.com/XIVRolladeck/XIVRolladeckPlugin/releases/latest/download/latest.zip",
+      "LastUpdate": 1775421909,
+      "DownloadLinkInstall": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
+      "DownloadLinkUpdate": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
+      "DownloadLinkTesting": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
       "_SourceId": "plugin-xivrolladeck-com-repo-json",
       "_SourceName": "XIV Rolladeck",
       "_SourceUrl": "https://plugin.xivrolladeck.com/repo.json"
