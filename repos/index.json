@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T16:02:08.222Z",
-  "contentHash": "51aea2d80010f32b",
+  "generatedAt": "2026-12-02T15:06:55.947Z",
+  "contentHash": "e046b1beddb7bc8e",
   "totalPlugins": 642,
   "masterPlugins": 636,
   "currentApiLevel": 15,
@@ -2480,14 +2480,14 @@
       "internalName": "DailyRoutines",
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "AtmoOmen / DalamudPlugins",
-      "keptVersion": "2.2.9.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "2.0.4.4"
     },
     {
       "internalName": "DailyRoutines",
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "AtmoOmen / DalamudPlugins",
-      "keptVersion": "2.2.9.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "1.9.3.3"
     },
     {
@@ -2634,8 +2634,8 @@
       "internalName": "Orbwalker",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "1.0.1.10",
-      "droppedVersion": "1.0.1.10"
+      "keptVersion": "1.0.1.11",
+      "droppedVersion": "1.0.1.11"
     },
     {
       "internalName": "Palantir",
@@ -2648,8 +2648,8 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "1.6.4.9",
-      "droppedVersion": "1.6.4.9"
+      "keptVersion": "1.6.4.11",
+      "droppedVersion": "1.6.4.11"
     },
     {
       "internalName": "Penumbra",
@@ -3279,7 +3279,7 @@
       "kept": "NightmareXIV",
       "dropped": "eScape",
       "keptVersion": "2.6.1.0",
-      "droppedVersion": "2.6.0.13"
+      "droppedVersion": "2.6.1.0"
     },
     {
       "internalName": "TextAdvance",
@@ -3593,15 +3593,15 @@
       "internalName": "Orbwalker",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.1.10",
-      "droppedVersion": "1.0.1.10"
+      "keptVersion": "1.0.1.11",
+      "droppedVersion": "1.0.1.11"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.6.4.9",
-      "droppedVersion": "1.6.4.9"
+      "keptVersion": "1.6.4.11",
+      "droppedVersion": "1.6.4.11"
     },
     {
       "internalName": "AutoHook",
@@ -3609,13 +3609,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "6.1.1.2",
       "droppedVersion": "6.1.1.2"
-    },
-    {
-      "internalName": "Avarice",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
     },
     {
       "internalName": "AutoRetainer",
@@ -3630,6 +3623,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.3.3.3",
       "droppedVersion": "5.3.3.3"
+    },
+    {
+      "internalName": "Avarice",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
     },
     {
       "internalName": "Questionable",
@@ -3656,8 +3656,8 @@
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.4.28",
-      "droppedVersion": "1.0.4.28"
+      "keptVersion": "1.0.4.29",
+      "droppedVersion": "1.0.4.29"
     },
     {
       "internalName": "Palantir",
@@ -5672,7 +5672,7 @@
       "internalName": "Orbwalker",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.1.10",
+      "keptVersion": "1.0.1.11",
       "droppedVersion": "1.0.1.10"
     },
     {
@@ -5693,7 +5693,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.4.9",
+      "keptVersion": "1.6.4.11",
       "droppedVersion": "1.6.4.9"
     },
     {
@@ -6078,7 +6078,7 @@
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.4.28",
+      "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.28"
     },
     {
@@ -6239,21 +6239,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.6",
+      "keptVersion": "4.4.0.7",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.6",
+      "keptVersion": "4.4.0.7",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.6",
+      "keptVersion": "4.4.0.7",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -6372,21 +6372,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.9",
+      "keptVersion": "1.6.4.11",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.9",
+      "keptVersion": "1.6.4.11",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.9",
+      "keptVersion": "1.6.4.11",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -6708,14 +6708,14 @@
       "internalName": "Orbwalker",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.0.1.10",
+      "keptVersion": "1.0.1.11",
       "droppedVersion": "1.0.1.0"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.6.4.9",
+      "keptVersion": "1.6.4.11",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -6876,7 +6876,7 @@
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.0.4.28",
+      "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.0.8"
     },
     {
@@ -7371,9 +7371,9 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "MEGA Repository",
-      "dropped": "wah",
-      "keptVersion": "20.0.0.84",
+      "kept": "wah",
+      "dropped": "MEGA Repository",
+      "keptVersion": "20.0.0.89",
       "droppedVersion": "20.0.0.84"
     },
     {
@@ -7444,7 +7444,7 @@
       "kept": "zhouhuichen741/dalamud-plugins",
       "dropped": "Puni.sh (Ment)",
       "keptVersion": "1.6.4.17",
-      "droppedVersion": "1.6.4.9"
+      "droppedVersion": "1.6.4.11"
     },
     {
       "internalName": "FishersIntuition",
@@ -7849,7 +7849,7 @@
       "internalName": "Orbwalker",
       "kept": "Puni.sh (Ment)",
       "dropped": "KirisameVanilla / Radar",
-      "keptVersion": "1.0.1.10",
+      "keptVersion": "1.0.1.11",
       "droppedVersion": "1.0.1.3"
     },
     {
@@ -8017,7 +8017,7 @@
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "1.0.4.28",
+      "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.13"
     },
     {
@@ -8297,8 +8297,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "zunetrix / DalamudPlugins",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "1.15.0.260",
-      "droppedVersion": "1.15.0.259"
+      "keptVersion": "1.15.0.261",
+      "droppedVersion": "1.15.0.260"
     }
   ]
 }
