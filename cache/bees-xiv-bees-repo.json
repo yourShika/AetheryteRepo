@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-02",
+  "fetchedAt": "2026-12-03",
   "count": 46,
   "plugins": [
     {
@@ -71,13 +71,13 @@
       "InternalName": "AutoDuty",
       "RepoUrl": "https://github.com/erdelf/AutoDuty",
       "DownloadCount": 69696969,
-      "LastUpdate": 1795951979,
+      "LastUpdate": 1796252108,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoDuty.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/AutoDuty.zip",
-      "AssemblyVersion": "0.0.0.401",
+      "AssemblyVersion": "0.0.0.402",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
-      "Changelog": "## What's Changed\r\n* Logging threadsafe by @erdelf in https://github.com/erdelf/AutoDuty/pull/657\r\n\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.400...0.0.0.401",
+      "Changelog": "## What's Changed\r\n* i18n: Update zh-TW translations by @baihu7851 in https://github.com/erdelf/AutoDuty/pull/658\r\n* [Crucible] Sell Blocked Items by @erdelf in https://github.com/erdelf/AutoDuty/pull/659\r\n* Desynth entire stack by @erdelf in https://github.com/erdelf/AutoDuty/pull/660\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.401...0.0.0.402",
       "TestingDalamudApiLevel": "15",
       "IconUrl": "https://puni.sh/api/plugins/icon/54",
       "ImageUrls": [
@@ -153,10 +153,10 @@
       "InternalName": "BossMod",
       "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
       "DownloadCount": 69696969,
-      "LastUpdate": 1795102570,
+      "LastUpdate": 1796231932,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/BossMod.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/BossMod.zip",
-      "AssemblyVersion": "7.5.8.5",
+      "AssemblyVersion": "7.5.8.14",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "Changelog": "",
