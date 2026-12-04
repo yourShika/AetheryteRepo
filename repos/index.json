@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T17:16:54.988Z",
-  "contentHash": "bc8741ca9a6cbff1",
-  "totalPlugins": 643,
-  "masterPlugins": 637,
+  "generatedAt": "2026-12-04T09:39:56.142Z",
+  "contentHash": "d8047d431cc93a5a",
+  "totalPlugins": 644,
+  "masterPlugins": 638,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 353,
@@ -796,7 +796,7 @@
       "name": "Hako / 箱",
       "url": "https://puni.sh/api/repository/boxu",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "note": null
     },
     {
@@ -1804,7 +1804,7 @@
       "name": "BoxuChan / Hako",
       "url": "https://raw.githubusercontent.com/BoxuChan/Hako/main/repo.json",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "note": null
     },
     {
@@ -2060,7 +2060,7 @@
       "name": "Karlin-Z / DalamudPlugins",
       "url": "https://raw.githubusercontent.com/Karlin-Z/DalamudPlugins/main/pluginmaster.json",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "note": null
     },
     {
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 161,
+      "count": 162,
       "file": "repos/qol.json"
     },
     {
@@ -2382,7 +2382,7 @@
       "name": "Social & Roleplay",
       "emoji": "🎭",
       "description": "RP-Profile, Emotes, Free Company, Discord",
-      "count": 50,
+      "count": 49,
       "file": "repos/social.json"
     },
     {
@@ -2422,7 +2422,7 @@
       "name": "Sonstiges",
       "emoji": "📦",
       "description": "Alles ohne klare Zuordnung",
-      "count": 32,
+      "count": 33,
       "file": "repos/misc.json"
     }
   ],
@@ -2670,7 +2670,7 @@
       "kept": "Sea of Stars",
       "dropped": "bees-repo",
       "keptVersion": "0.11.1.12",
-      "droppedVersion": "0.11.1.12"
+      "droppedVersion": "0.11.1.13"
     },
     {
       "internalName": "UnloadErrorFuckOff",
@@ -2733,7 +2733,7 @@
       "kept": "Sea of Stars",
       "dropped": "Caraxi plugin repo",
       "keptVersion": "0.11.1.12",
-      "droppedVersion": "0.11.1.12"
+      "droppedVersion": "0.11.1.13"
     },
     {
       "internalName": "CustomizePlus",
@@ -3082,7 +3082,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.3.0.8"
     },
     {
@@ -3237,7 +3237,7 @@
       "kept": "Sea of Stars",
       "dropped": "eScape",
       "keptVersion": "0.11.1.12",
-      "droppedVersion": "0.11.1.12"
+      "droppedVersion": "0.11.1.13"
     },
     {
       "internalName": "Brio",
@@ -3604,18 +3604,18 @@
       "droppedVersion": "1.6.4.11"
     },
     {
-      "internalName": "Avarice",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
-    },
-    {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "6.1.1.2",
       "droppedVersion": "6.1.1.2"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.3.3.3",
+      "droppedVersion": "5.3.3.3"
     },
     {
       "internalName": "AutoRetainer",
@@ -3625,11 +3625,18 @@
       "droppedVersion": "4.6.2.27"
     },
     {
-      "internalName": "LazyLoot",
+      "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.3.3.3",
-      "droppedVersion": "5.3.3.3"
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "YesAlready",
@@ -3646,25 +3653,11 @@
       "droppedVersion": "15.756.3.64"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
-    },
-    {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.1.2.9",
-      "droppedVersion": "2.1.2.9"
     },
     {
       "internalName": "Palantir",
@@ -3679,6 +3672,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "4.0.5.27",
       "droppedVersion": "4.0.5.27"
+    },
+    {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.1.2.9",
+      "droppedVersion": "2.1.2.9"
     },
     {
       "internalName": "Splatoon",
@@ -4048,15 +4048,15 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.18",
-      "droppedVersion": "15.18"
+      "keptVersion": "15.20",
+      "droppedVersion": "15.20"
     },
     {
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "69.239",
-      "droppedVersion": "69.239"
+      "keptVersion": "69.240",
+      "droppedVersion": "69.240"
     },
     {
       "internalName": "GlamourLog",
@@ -4329,7 +4329,7 @@
       "kept": "erdelf",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.402",
-      "droppedVersion": "0.0.0.401"
+      "droppedVersion": "0.0.0.402"
     },
     {
       "internalName": "AutoFateGrind",
@@ -4441,7 +4441,7 @@
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.2.6",
-      "droppedVersion": "1.0.2.5"
+      "droppedVersion": "1.0.2.6"
     },
     {
       "internalName": "Chocoholic",
@@ -4699,7 +4699,7 @@
       "internalName": "Skippy",
       "kept": "Hako / 箱",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.5.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "2.2.5.0"
     },
     {
@@ -4853,7 +4853,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "MyDalamudPlugins",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.3.0.5"
     },
     {
@@ -4900,10 +4900,10 @@
     },
     {
       "internalName": "DMUMits",
-      "kept": "nainai's repo",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "nainai's repo",
       "keptVersion": "0.1.0.20",
-      "droppedVersion": "0.1.0.18"
+      "droppedVersion": "0.1.0.20"
     },
     {
       "internalName": "NalaPF",
@@ -4914,10 +4914,10 @@
     },
     {
       "internalName": "VenueScope",
-      "kept": "Nala's Repo",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "Nala's Repo",
       "keptVersion": "1.1.1.2",
-      "droppedVersion": "1.1.1.1"
+      "droppedVersion": "1.1.1.2"
     },
     {
       "internalName": "Mogmail",
@@ -5008,7 +5008,7 @@
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.0.0.402",
-      "droppedVersion": "0.0.0.401"
+      "droppedVersion": "0.0.0.402"
     },
     {
       "internalName": "AutoFateGrind",
@@ -5070,8 +5070,8 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "69.239",
-      "droppedVersion": "69.239"
+      "keptVersion": "69.240",
+      "droppedVersion": "69.240"
     },
     {
       "internalName": "AutoMinion",
@@ -5246,7 +5246,7 @@
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.2.6",
-      "droppedVersion": "1.0.2.5"
+      "droppedVersion": "1.0.2.6"
     },
     {
       "internalName": "ChocoboRacingGamba",
@@ -5313,10 +5313,10 @@
     },
     {
       "internalName": "DMUMits",
-      "kept": "nainai's repo",
+      "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.1.0.20",
-      "droppedVersion": "0.1.0.18"
+      "droppedVersion": "0.1.0.20"
     },
     {
       "internalName": "DMUP4DebuffHelper",
@@ -5896,7 +5896,7 @@
       "internalName": "Skippy",
       "kept": "Hako / 箱",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.5.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "2.2.5.0"
     },
     {
@@ -5910,8 +5910,8 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "15.18",
-      "droppedVersion": "15.18"
+      "keptVersion": "15.20",
+      "droppedVersion": "15.20"
     },
     {
       "internalName": "Splatoon",
@@ -5939,7 +5939,7 @@
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "2.0.0.2",
-      "droppedVersion": "1.0.0.15"
+      "droppedVersion": "2.0.0.2"
     },
     {
       "internalName": "TextAdvance",
@@ -5985,10 +5985,10 @@
     },
     {
       "internalName": "VenueScope",
-      "kept": "Nala's Repo",
+      "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.1.1.2",
-      "droppedVersion": "1.1.1.1"
+      "droppedVersion": "1.1.1.2"
     },
     {
       "internalName": "vfallguy",
@@ -6239,21 +6239,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.8",
+      "keptVersion": "4.4.0.9",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.8",
+      "keptVersion": "4.4.0.9",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.8",
+      "keptVersion": "4.4.0.9",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -6491,7 +6491,7 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "69.239",
+      "keptVersion": "69.240",
       "droppedVersion": "69.55"
     },
     {
@@ -6799,7 +6799,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.62"
     },
     {
@@ -7408,7 +7408,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "WorkingRobot (Asriel) / MyDalamudPlugins",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.5.1.0"
     },
     {
@@ -7427,10 +7427,10 @@
     },
     {
       "internalName": "XivVoices",
-      "kept": "XivVoices",
-      "dropped": "bees-repo",
+      "kept": "bees-repo",
+      "dropped": "XivVoices",
       "keptVersion": "1.6.0.8",
-      "droppedVersion": "1.6.0.7"
+      "droppedVersion": "1.6.0.8"
     },
     {
       "internalName": "HaselTweaks",
@@ -7450,7 +7450,7 @@
       "internalName": "PandorasBox",
       "kept": "zhouhuichen741/dalamud-plugins",
       "dropped": "Puni.sh (Ment)",
-      "keptVersion": "1.6.4.18",
+      "keptVersion": "1.6.4.20",
       "droppedVersion": "1.6.4.11"
     },
     {
@@ -7541,7 +7541,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "Adalyia / DalamudPlugins",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.4.2.1"
     },
     {
@@ -7618,8 +7618,15 @@
       "internalName": "Skippy",
       "kept": "Hako / 箱",
       "dropped": "BoxuChan / Hako",
-      "keptVersion": "2.2.5.0",
-      "droppedVersion": "2.2.5.0"
+      "keptVersion": "2.3.0.0",
+      "droppedVersion": "2.3.0.0"
+    },
+    {
+      "internalName": "CatTweaks",
+      "kept": "Hako / 箱",
+      "dropped": "BoxuChan / Hako",
+      "keptVersion": "1.4.2.0",
+      "droppedVersion": "1.4.2.0"
     },
     {
       "internalName": "Resonant",
@@ -7836,14 +7843,7 @@
       "kept": "DalamudRepoCollection",
       "dropped": "Karlin-Z / DalamudPlugins",
       "keptVersion": "1.3.0.0",
-      "droppedVersion": "2.1.9.19"
-    },
-    {
-      "internalName": "PixelPerfectEx",
-      "kept": "DalamudRepoCollection",
-      "dropped": "Karlin-Z / DalamudPlugins",
-      "keptVersion": "2.0.1.6",
-      "droppedVersion": "3.0.8.9"
+      "droppedVersion": "2.1.9.20"
     },
     {
       "internalName": "Radar",
@@ -8108,7 +8108,7 @@
       "internalName": "SomethingNeedDoing",
       "kept": "Croizat's Repo",
       "dropped": "OpaqueReptile / daemitus_MyDalamudPlugins",
-      "keptVersion": "15.18",
+      "keptVersion": "15.20",
       "droppedVersion": "1.3.0.5"
     },
     {
@@ -8225,9 +8225,9 @@
     },
     {
       "internalName": "WigglyQuest",
-      "kept": "McVaxius / TheDumpsterFire",
-      "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "7.5.31",
+      "kept": "WigglyCorp / DalamudPlugins",
+      "dropped": "McVaxius / TheDumpsterFire",
+      "keptVersion": "7.5.33",
       "droppedVersion": "7.5.31"
     },
     {
@@ -8304,8 +8304,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "pffxivtools / ffxiv-bard-plugins-linux",
       "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.262",
-      "droppedVersion": "1.15.0.262"
+      "keptVersion": "1.15.0.266",
+      "droppedVersion": "1.15.0.266"
     }
   ]
 }

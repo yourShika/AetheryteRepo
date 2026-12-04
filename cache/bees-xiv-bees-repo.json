@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-03",
+  "fetchedAt": "2026-12-04",
   "count": 46,
   "plugins": [
     {
@@ -1207,7 +1207,7 @@
       "Author": "Caraxi",
       "Name": "Simple Heels [Bees]",
       "InternalName": "SimpleHeels",
-      "AssemblyVersion": "0.11.1.12",
+      "AssemblyVersion": "0.11.1.13",
       "Description": "Adjust the position of your character model",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/Caraxi/SimpleHeels",
@@ -1217,7 +1217,7 @@
       "CanUnloadAsync": false,
       "LoadPriority": 0,
       "Punchline": "Adjust the position of your character model",
-      "LastUpdate": 1790486977,
+      "LastUpdate": 1796368104,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/SimpleHeels.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/SimpleHeels.zip",
       "TestingDalamudApiLevel": 15,
@@ -1384,14 +1384,14 @@
         "tts"
       ],
       "InternalName": "XivVoices",
-      "AssemblyVersion": "1.6.0.7",
+      "AssemblyVersion": "1.6.0.8",
       "IsTestingExclusive": false,
       "RepoUrl": "https://github.com/keifufu/XivVoices",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 0,
       "DownloadCount": 69696969,
-      "LastUpdate": 1795972378,
+      "LastUpdate": 1796291905,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/XivVoices.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/XivVoices.zip",
       "LoadRequiredState": 2,

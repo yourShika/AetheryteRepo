@@ -1,7 +1,7 @@
 {
   "sourceId": "plugin-xivrolladeck-com-repo-json",
   "url": "https://plugin.xivrolladeck.com/repo.json",
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-04",
   "count": 1,
   "plugins": [
     {
@@ -10,7 +10,7 @@
       "Punchline": "Live FFXIV DJ and venue tracker",
       "Description": "Track live DJs and venues across Eorzea with real-time updates from XIV Rolladeck.",
       "InternalName": "XIVRolladeck",
-      "AssemblyVersion": "1.4.2.0",
+      "AssemblyVersion": "1.6.0.0",
       "RepoUrl": "https://github.com/WafflesWarriors/XIVRolladeck-plugin",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
@@ -26,7 +26,7 @@
       "IsHide": false,
       "IsTestingExclusive": false,
       "DownloadCount": 0,
-      "LastUpdate": 1775421909,
+      "LastUpdate": 1796366216,
       "DownloadLinkInstall": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
       "DownloadLinkTesting": "https://github.com/WafflesWarriors/XIVRolladeck-plugin/releases/latest/download/latest.zip",
