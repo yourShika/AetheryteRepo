@@ -1,7 +1,7 @@
 {
   "sourceId": "seaofstars",
   "url": "https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json",
-  "fetchedAt": "2026-11-22",
+  "fetchedAt": "2026-12-04",
   "count": 9,
   "plugins": [
     {
@@ -109,7 +109,7 @@
       "Author": "Caraxi",
       "Name": "Simple Heels",
       "InternalName": "SimpleHeels",
-      "AssemblyVersion": "0.11.1.12",
+      "AssemblyVersion": "0.11.1.13",
       "Description": "Adjust the position of your character model",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/Caraxi/SimpleHeels",
@@ -119,12 +119,12 @@
       "CanUnloadAsync": false,
       "LoadPriority": 0,
       "Punchline": "Adjust the position of your character model",
-      "LastUpdate": 1790486977,
-      "DownloadLinkInstall": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.12.zip",
-      "DownloadLinkTesting": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.12.zip",
-      "DownloadLinkUpdate": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.12.zip",
+      "LastUpdate": 1796368104,
+      "DownloadLinkInstall": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.13.zip",
+      "DownloadLinkTesting": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.13.zip",
+      "DownloadLinkUpdate": "https://repo.caraxian.com/plugins/SimpleHeels/0.11.1.13.zip",
       "TestingDalamudApiLevel": 15,
-      "TestingAssemblyVersion": "0.11.1.12",
+      "TestingAssemblyVersion": "0.11.1.13",
       "Tags": [
         "Sea Of Stars"
       ],
@@ -204,7 +204,7 @@
       "TestingAssemblyVersion": "0.8.0.12",
       "RepoUrl": "https://github.com/Etheirys/Brio",
       "ApplicableVersion": "any",
-      "DownloadCount": 2469093,
+      "DownloadCount": 2474550,
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
       "DownloadLinkInstall": "https://github.com/Etheirys/Brio/releases/download/v0.8.0.12/Brio.zip",
@@ -249,7 +249,7 @@
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 13,
-      "DownloadCount": 156712,
+      "DownloadCount": 157717,
       "LastUpdate": 1789879756,
       "DownloadLinkInstall": "https://github.com/NightmareXIV/DynamicBridge/releases/download/1.0.8.9/latest.zip",
       "DownloadLinkUpdate": "https://github.com/NightmareXIV/DynamicBridge/releases/download/1.0.8.9/latest.zip",

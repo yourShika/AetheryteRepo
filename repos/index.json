@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T09:39:56.142Z",
-  "contentHash": "d8047d431cc93a5a",
+  "generatedAt": "2026-12-04T20:49:05.765Z",
+  "contentHash": "c2682b45f256f5ff",
   "totalPlugins": 644,
   "masterPlugins": 638,
   "currentApiLevel": 15,
@@ -2669,7 +2669,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "bees-repo",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.11.1.13"
     },
     {
@@ -2732,7 +2732,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "Caraxi plugin repo",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.11.1.13"
     },
     {
@@ -3236,7 +3236,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "eScape",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.11.1.13"
     },
     {
@@ -3604,18 +3604,18 @@
       "droppedVersion": "1.6.4.11"
     },
     {
+      "internalName": "Avarice",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
+    },
+    {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "6.1.1.2",
       "droppedVersion": "6.1.1.2"
-    },
-    {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.3.3.3",
-      "droppedVersion": "5.3.3.3"
     },
     {
       "internalName": "AutoRetainer",
@@ -3625,11 +3625,18 @@
       "droppedVersion": "4.6.2.27"
     },
     {
-      "internalName": "Avarice",
+      "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
+      "keptVersion": "5.3.3.3",
+      "droppedVersion": "5.3.3.3"
+    },
+    {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.64",
+      "droppedVersion": "15.756.3.64"
     },
     {
       "internalName": "Marketbuddy",
@@ -3646,13 +3653,6 @@
       "droppedVersion": "1.15.8.0"
     },
     {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.64",
-      "droppedVersion": "15.756.3.64"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3660,11 +3660,11 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Palantir",
+      "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
+      "keptVersion": "2.1.2.9",
+      "droppedVersion": "2.1.2.9"
     },
     {
       "internalName": "Artisan",
@@ -3674,11 +3674,11 @@
       "droppedVersion": "4.0.5.27"
     },
     {
-      "internalName": "Saucy",
+      "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.1.2.9",
-      "droppedVersion": "2.1.2.9"
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -4181,8 +4181,8 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.11.1.12",
-      "droppedVersion": "0.11.1.12"
+      "keptVersion": "0.11.1.13",
+      "droppedVersion": "0.11.1.13"
     },
     {
       "internalName": "heliosphere-plugin",
@@ -4573,7 +4573,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.19",
+      "keptVersion": "1.0.0.20",
       "droppedVersion": "1.0.0.19"
     },
     {
@@ -4741,7 +4741,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "MeowZWR / DalamudPlugin",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.11.1.15"
     },
     {
@@ -4879,9 +4879,9 @@
     },
     {
       "internalName": "BetterDeaths",
-      "kept": "MEGA Repository",
-      "dropped": "nainai's repo",
-      "keptVersion": "1.0.0.82",
+      "kept": "nainai's repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.0.0.83",
       "droppedVersion": "1.0.0.82"
     },
     {
@@ -5152,9 +5152,9 @@
     },
     {
       "internalName": "BetterDeaths",
-      "kept": "MEGA Repository",
+      "kept": "nainai's repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.82",
+      "keptVersion": "1.0.0.83",
       "droppedVersion": "1.0.0.82"
     },
     {
@@ -5574,7 +5574,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.19",
+      "keptVersion": "1.0.0.20",
       "droppedVersion": "1.0.0.19"
     },
     {
@@ -5875,7 +5875,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.11.1.12"
     },
     {
@@ -6785,7 +6785,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.10.3.0"
     },
     {
@@ -7646,7 +7646,7 @@
       "internalName": "SimpleHeels",
       "kept": "Sea of Stars",
       "dropped": "cycleapple / DalamudPlugins-TW",
-      "keptVersion": "0.11.1.12",
+      "keptVersion": "0.11.1.13",
       "droppedVersion": "0.10.7.5"
     },
     {
@@ -8225,10 +8225,10 @@
     },
     {
       "internalName": "WigglyQuest",
-      "kept": "WigglyCorp / DalamudPlugins",
-      "dropped": "McVaxius / TheDumpsterFire",
+      "kept": "McVaxius / TheDumpsterFire",
+      "dropped": "WigglyCorp / DalamudPlugins",
       "keptVersion": "7.5.33",
-      "droppedVersion": "7.5.31"
+      "droppedVersion": "7.5.33"
     },
     {
       "internalName": "Influx",
