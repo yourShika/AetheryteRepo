@@ -1,7 +1,7 @@
 {
   "sourceId": "echoxiv-com-pluginmaster-json",
   "url": "https://echoxiv.com/pluginmaster.json",
-  "fetchedAt": "2026-11-30",
+  "fetchedAt": "2026-12-05",
   "count": 5,
   "plugins": [
     {
@@ -106,11 +106,11 @@
       "Author": "jFray",
       "Name": "EchoGlam",
       "InternalName": "EchoGlam.Plugin",
-      "AssemblyVersion": "2.0.0.6",
+      "AssemblyVersion": "2.0.7",
       "Description": "Dress your character in any item in the game from a searchable in-game wardrobe, dye every slot, edit full appearance and save named outfits. Then publish the look to a community catalogue you can browse, filter, vote on and favourite without leaving the game - and put anyone else's glamour on with one click, with a revert that is always one click away. No other plugins required.",
       "Punchline": "Build a glamour, share it, and wear anyone else's.",
-      "LastUpdate": 1793644900,
-      "Changelog": "Fixed:\nThe opening animation played every time you logged in to a character, as though you had just turned EchoGlam on. It now plays only when you enable it from Dalamud.",
+      "LastUpdate": 1796489738,
+      "Changelog": "Changed:\nAt the start of a new month, the top glamours strip now keeps last month's winners up, marked as last month's, until somebody votes. It used to go blank.",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/jfraygit/EchoXIV/tree/main/EchoGlam",
       "Tags": [

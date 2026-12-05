@@ -19,7 +19,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 485,
+    "DownloadCount": 486,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager",
@@ -178,7 +178,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1244,
+    "DownloadCount": 1259,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public",
@@ -210,7 +210,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 425,
+    "DownloadCount": 427,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public",
@@ -317,7 +317,7 @@
     "Punchline": "Inspector Footybrand is here to make sure your feet are ok. Don't worry the inspector respects Lodestone privacy.",
     "Description": "Footballer is a private privacy-respecting foot showcase plugin with a saved main-window krangle toggle, cached Lodestone face gating, preview-only barefoot mode, and hidden debug research surfaces.",
     "InternalName": "footballer",
-    "AssemblyVersion": "2.0.0.24",
+    "AssemblyVersion": "2.0.0.25",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -331,13 +331,13 @@
       "utility"
     ],
     "RepoUrl": "https://github.com/McVaxius/footballer",
-    "DownloadLinkInstall": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.24/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.24/latest.zip",
+    "DownloadLinkInstall": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.25/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/McVaxius/footballer/releases/download/v2.0.0.25/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/footballer/main/footballer/images/icon.png",
     "ImageUrls": [
-      "https://github.com/McVaxius/footballer/releases/download/v2.0.0.24/preview-1.png"
+      "https://github.com/McVaxius/footballer/releases/download/v2.0.0.25/preview-1.png"
     ],
-    "DownloadCount": 948,
+    "DownloadCount": 965,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer",
@@ -387,7 +387,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 274320,
+    "DownloadCount": 274398,
     "LastUpdate": 1795999590,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.9/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.9/update/latest.zip",
@@ -433,7 +433,7 @@
     "Tags": [],
     "InternalName": "Knightshopper",
     "RepoUrl": "https://github.com/Knightmore/Knightshopper",
-    "DownloadCount": 19625,
+    "DownloadCount": 19705,
     "LastUpdate": 1796235084,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.4/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.4/update/latest.zip",
@@ -587,7 +587,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 596,
+    "DownloadCount": 599,
     "RepoTitle": "Dhog",
     "SourceRepoName": "mom-public",
     "SourceRepoUrl": "https://github.com/McVaxius/mom-public",
@@ -914,7 +914,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.10/latest.zip",
     "LastUpdate": 1795809279,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 289,
+    "DownloadCount": 290,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod",
