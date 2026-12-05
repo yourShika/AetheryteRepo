@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T20:49:05.765Z",
-  "contentHash": "c2682b45f256f5ff",
+  "generatedAt": "2026-12-05T02:54:06.592Z",
+  "contentHash": "2ed7d161e4c35541",
   "totalPlugins": 644,
   "masterPlugins": 638,
   "currentApiLevel": 15,
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 162,
+      "count": 163,
       "file": "repos/qol.json"
     },
     {
@@ -2422,7 +2422,7 @@
       "name": "Sonstiges",
       "emoji": "📦",
       "description": "Alles ohne klare Zuordnung",
-      "count": 33,
+      "count": 32,
       "file": "repos/misc.json"
     }
   ],
@@ -2648,7 +2648,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.4.11"
     },
     {
@@ -2662,7 +2662,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "2.1.2.9",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "2.1.2.9"
     },
     {
@@ -2733,7 +2733,7 @@
       "kept": "Sea of Stars",
       "dropped": "Caraxi plugin repo",
       "keptVersion": "0.11.1.13",
-      "droppedVersion": "0.11.1.13"
+      "droppedVersion": "0.11.1.14"
     },
     {
       "internalName": "CustomizePlus",
@@ -3600,29 +3600,8 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.6.4.11",
-      "droppedVersion": "1.6.4.11"
-    },
-    {
-      "internalName": "Avarice",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
-    },
-    {
-      "internalName": "AutoHook",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.2",
-      "droppedVersion": "6.1.1.2"
-    },
-    {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.27",
-      "droppedVersion": "4.6.2.27"
+      "keptVersion": "1.7.0.1",
+      "droppedVersion": "1.7.0.1"
     },
     {
       "internalName": "LazyLoot",
@@ -3632,11 +3611,25 @@
       "droppedVersion": "5.3.3.3"
     },
     {
-      "internalName": "Questionable",
+      "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.64",
-      "droppedVersion": "15.756.3.64"
+      "keptVersion": "6.1.1.2",
+      "droppedVersion": "6.1.1.2"
+    },
+    {
+      "internalName": "Avarice",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.27",
+      "droppedVersion": "4.6.2.27"
     },
     {
       "internalName": "Marketbuddy",
@@ -3653,6 +3646,13 @@
       "droppedVersion": "1.15.8.0"
     },
     {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.64",
+      "droppedVersion": "15.756.3.64"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3660,18 +3660,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.1.2.9",
-      "droppedVersion": "2.1.2.9"
-    },
-    {
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "4.0.5.27",
       "droppedVersion": "4.0.5.27"
+    },
+    {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.0",
+      "droppedVersion": "2.2.0.0"
     },
     {
       "internalName": "Palantir",
@@ -4643,7 +4643,7 @@
       "internalName": "QuickTransfer",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.2",
       "droppedVersion": "2.0.0.0"
     },
     {
@@ -4671,7 +4671,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.1",
       "droppedVersion": "2.0.0.0"
     },
     {
@@ -5693,7 +5693,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.4.11"
     },
     {
@@ -5777,7 +5777,7 @@
       "internalName": "QuickTransfer",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.2",
       "droppedVersion": "2.0.0.0"
     },
     {
@@ -5819,7 +5819,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.1",
       "droppedVersion": "2.0.0.0"
     },
     {
@@ -5854,7 +5854,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.2.9",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "2.1.2.9"
     },
     {
@@ -6239,21 +6239,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.9",
+      "keptVersion": "4.4.1.0",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.9",
+      "keptVersion": "4.4.1.0",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.0.9",
+      "keptVersion": "4.4.1.0",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -6372,21 +6372,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -6715,7 +6715,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.6.4.11",
+      "keptVersion": "1.7.0.1",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -6771,7 +6771,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.1.2.9",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -7448,10 +7448,10 @@
     },
     {
       "internalName": "PandorasBox",
-      "kept": "zhouhuichen741/dalamud-plugins",
-      "dropped": "Puni.sh (Ment)",
-      "keptVersion": "1.6.4.20",
-      "droppedVersion": "1.6.4.11"
+      "kept": "Puni.sh (Ment)",
+      "dropped": "zhouhuichen741/dalamud-plugins",
+      "keptVersion": "1.7.0.1",
+      "droppedVersion": "1.6.4.22"
     },
     {
       "internalName": "FishersIntuition",
@@ -7478,7 +7478,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.1.2.9",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "1.6.0.0"
     },
     {
@@ -7843,7 +7843,7 @@
       "kept": "DalamudRepoCollection",
       "dropped": "Karlin-Z / DalamudPlugins",
       "keptVersion": "1.3.0.0",
-      "droppedVersion": "2.1.9.20"
+      "droppedVersion": "2.1.9.21"
     },
     {
       "internalName": "Radar",
@@ -7898,7 +7898,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.1.2.9",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "1.4.2.0"
     },
     {
