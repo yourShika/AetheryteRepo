@@ -1,7 +1,7 @@
 {
   "sourceId": "anomek-mydalamudplugins",
   "url": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json",
-  "fetchedAt": "2026-11-28",
+  "fetchedAt": "2026-12-06",
   "count": 3,
   "plugins": [
     {
@@ -31,7 +31,7 @@
       "IsTestingExclusive": false,
       "DownloadLinkTesting": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/anomek/AnoMech/releases/latest/download/latest.zip",
-      "DownloadCount": 7354,
+      "DownloadCount": 7355,
       "LastUpdate": "1795849087",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
@@ -64,7 +64,7 @@
       "IsTestingExclusive": false,
       "DownloadLinkTesting": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
-      "DownloadCount": 1075,
+      "DownloadCount": 1098,
       "LastUpdate": "1782589111",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
@@ -77,7 +77,7 @@
       "Description": "View high-end content prog from Tomestone.gg in-game. Add a context menu to open someone's logs.",
       "Changelog": "https://github.com/anomek/TomestoneViewer/releases",
       "InternalName": "TomestoneViewer",
-      "AssemblyVersion": "0.2.9.0",
+      "AssemblyVersion": "0.3.0.0",
       "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
       "ApplicableVersion": "any",
       "Tags": [
@@ -96,7 +96,7 @@
       "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadCount": 3064,
-      "LastUpdate": "1795853636",
+      "LastUpdate": "1796523173",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
       "_SourceUrl": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json"

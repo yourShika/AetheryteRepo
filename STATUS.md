@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-05 20:28 UTC**
+Zuletzt aktualisiert: **2026-12-06 02:20 UTC**
 
 - Plugins im Master-Feed: **637**
 - Plugins insgesamt (inkl. 18+): **643**
@@ -260,7 +260,7 @@ Zuletzt aktualisiert: **2026-12-05 20:28 UTC**
 | ✅ | [GiR-Zippo / PluginMaster](https://raw.githubusercontent.com/GiR-Zippo/PluginMaster/main/pluginmaster.json) | 4 | ok |
 | ✅ | [GitPaulo / DalamudRepo](https://raw.githubusercontent.com/GitPaulo/DalamudRepo/main/pluginmaster.json) | 4 | ok |
 | ✅ | [Glaives-of-Eorzea / FFXIV.Plugin.Distribution](https://raw.githubusercontent.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/main/pluginmaster.json) | 3 | ok |
-| ✅ | [Glorou / Texture Overlayer](https://karou.ca/xiv/repo.json) | 1 | ok |
+| ⚠️ | [Glorou / Texture Overlayer](https://karou.ca/xiv/repo.json) | 1 | stale – `fetch failed` |
 | ✅ | [Haselnussbomber / DalamudPlugins](https://raw.githubusercontent.com/Haselnussbomber/DalamudPlugins/main/repo.json) | 3 | ok |
 | ✅ | [HoshinoCorp / DalamudPlugins](https://raw.githubusercontent.com/HoshinoCorp/DalamudPlugins/main/pluginmaster.json) | 2 | ok |
 | ✅ | [ifan0927 / FFXIVTC_Plugins_Pack](https://raw.githubusercontent.com/ifan0927/FFXIVTC_Plugins_Pack/main/repo.json) | 2 | ok |
@@ -353,13 +353,13 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `HaselDebug` | AtmoOmen / DalamudPlugins `1.76.1.0` | bees-repo `1.76.1.0` |
 | `ICE` | ICE (Island Sanctuary) `1.0.0.7` | bees-repo `1.0.0.7` |
 | `LazyLoot` | Puni.sh (Ment) `5.3.3.3` | bees-repo `5.3.3.3` |
-| `Lifestream` | NightmareXIV `2.6.1.4` | bees-repo `2.6.1.3` |
+| `Lifestream` | NightmareXIV `2.6.1.4` | bees-repo `2.6.1.4` |
 | `Marketbuddy` | Puni.sh (Ment) `0.2.4.2` | bees-repo `0.2.4.2` |
 | `Orbwalker` | Puni.sh (Ment) `1.0.1.11` | bees-repo `1.0.1.11` |
 | `Palantir` | Puni.sh (Ment) `0.0.0.10` | bees-repo `0.0.0.10` |
-| `PandorasBox` | Puni.sh (Ment) `1.7.0.5` | bees-repo `1.7.0.1` |
+| `PandorasBox` | Puni.sh (Ment) `1.7.0.5` | bees-repo `1.7.0.5` |
 | `Penumbra` | Penumbra `1.7.2.1` | bees-repo `1.7.2.1` |
-| `Saucy` | Puni.sh (Ment) `2.2.0.1` | bees-repo `2.2.0.0` |
+| `Saucy` | Puni.sh (Ment) `2.2.0.1` | bees-repo `2.2.0.1` |
 | `SimpleHeels` | Sea of Stars `0.11.1.14` | bees-repo `0.11.1.14` |
 | `UnloadErrorFuckOff` | NightmareXIV `1.0.0.10` | bees-repo `1.0.0.10` |
 | `visland` | Veyn (BossMod) `0.0.0.153` | bees-repo `0.0.0.153` |
@@ -495,12 +495,12 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Orbwalker` | Puni.sh (Ment) `1.0.1.11` | MEGA Repository `1.0.1.11` |
 | `PandorasBox` | Puni.sh (Ment) `1.7.0.5` | MEGA Repository `1.7.0.5` |
 | `Avarice` | Puni.sh (Ment) `2.2.0.13` | MEGA Repository `2.2.0.13` |
+| `LazyLoot` | Puni.sh (Ment) `5.3.3.3` | MEGA Repository `5.3.3.3` |
 | `AutoRetainer` | Puni.sh (Ment) `4.6.2.27` | MEGA Repository `4.6.2.27` |
 | `AutoHook` | Puni.sh (Ment) `6.1.1.2` | MEGA Repository `6.1.1.2` |
-| `LazyLoot` | Puni.sh (Ment) `5.3.3.3` | MEGA Repository `5.3.3.3` |
-| `Questionable` | Puni.sh (Ment) `15.756.3.64` | MEGA Repository `15.756.3.64` |
-| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `YesAlready` | Puni.sh (Ment) `1.15.8.0` | MEGA Repository `1.15.8.0` |
+| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
+| `Questionable` | Puni.sh (Ment) `15.756.3.64` | MEGA Repository `15.756.3.64` |
 | `WrathCombo` | Puni.sh (Ment) `1.0.4.29` | MEGA Repository `1.0.4.29` |
 | `Saucy` | Puni.sh (Ment) `2.2.0.1` | MEGA Repository `2.2.0.1` |
 | `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
