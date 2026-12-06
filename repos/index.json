@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T11:52:43.059Z",
-  "contentHash": "cf3402e337507b7d",
-  "totalPlugins": 643,
-  "masterPlugins": 637,
+  "generatedAt": "2026-12-06T20:30:11.016Z",
+  "contentHash": "96b68ab28aec33e6",
+  "totalPlugins": 642,
+  "masterPlugins": 636,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 353,
@@ -2308,7 +2308,7 @@
       "name": "xivhub / pluginmaster",
       "url": "https://plugins.xivhub.net/pluginmaster.json",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "note": null
     },
     {
@@ -2358,7 +2358,7 @@
       "name": "Automatisierung",
       "emoji": "🤖",
       "description": "AutoDuty, Navmesh, Retainer, Questing, Farming",
-      "count": 132,
+      "count": 131,
       "file": "repos/automation.json"
     },
     {
@@ -3604,18 +3604,18 @@
       "droppedVersion": "1.7.0.5"
     },
     {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.3.3.3",
+      "droppedVersion": "5.3.3.3"
+    },
+    {
       "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.0.13",
       "droppedVersion": "2.2.0.13"
-    },
-    {
-      "internalName": "AutoHook",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.2",
-      "droppedVersion": "6.1.1.2"
     },
     {
       "internalName": "AutoRetainer",
@@ -3625,11 +3625,11 @@
       "droppedVersion": "4.6.2.31"
     },
     {
-      "internalName": "LazyLoot",
+      "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.3.3.3",
-      "droppedVersion": "5.3.3.3"
+      "keptVersion": "6.1.1.2",
+      "droppedVersion": "6.1.1.2"
     },
     {
       "internalName": "YesAlready",
@@ -4517,7 +4517,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.0.9",
+      "keptVersion": "4.0.0.10",
       "droppedVersion": "4.0.0.9"
     },
     {
@@ -4580,7 +4580,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.21",
+      "keptVersion": "1.0.0.22",
       "droppedVersion": "1.0.0.21"
     },
     {
@@ -5455,7 +5455,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.9",
+      "keptVersion": "4.0.0.10",
       "droppedVersion": "4.0.0.9"
     },
     {
@@ -5588,7 +5588,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.21",
+      "keptVersion": "1.0.0.22",
       "droppedVersion": "1.0.0.21"
     },
     {
@@ -7077,9 +7077,9 @@
     },
     {
       "internalName": "BetterDiscordRichPresence",
-      "kept": "MEGA Repository",
-      "dropped": "Raya's Repo",
-      "keptVersion": "1.0.5.0",
+      "kept": "Raya's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.1.0.0",
       "droppedVersion": "1.0.5.0"
     },
     {
@@ -7794,7 +7794,7 @@
       "kept": "Veyn (BossMod)",
       "dropped": "Glaives-of-Eorzea / FFXIV.Plugin.Distribution",
       "keptVersion": "0.0.0.153",
-      "droppedVersion": "0.0.0.143"
+      "droppedVersion": "0.0.0.153"
     },
     {
       "internalName": "HaselDebug",
@@ -8239,9 +8239,9 @@
     },
     {
       "internalName": "WigglyQuest",
-      "kept": "McVaxius / TheDumpsterFire",
-      "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "7.5.33",
+      "kept": "WigglyCorp / DalamudPlugins",
+      "dropped": "McVaxius / TheDumpsterFire",
+      "keptVersion": "7.5.34",
       "droppedVersion": "7.5.33"
     },
     {
@@ -8255,8 +8255,8 @@
       "internalName": "QSTCompanion",
       "kept": "McVaxius / TheDumpsterFire",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "1.1.35.0",
-      "droppedVersion": "1.1.35.0"
+      "keptVersion": "1.1.36.0",
+      "droppedVersion": "1.1.36.0"
     },
     {
       "internalName": "Questionable",
@@ -8283,8 +8283,8 @@
       "internalName": "XASlave",
       "kept": "xa-io / MyDalamudPlugins",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "0.0.0.73",
-      "droppedVersion": "0.0.0.72"
+      "keptVersion": "0.0.0.77",
+      "droppedVersion": "0.0.0.74"
     },
     {
       "internalName": "XAHudNavigator",
@@ -8316,9 +8316,9 @@
     },
     {
       "internalName": "MasterOfPuppets",
-      "kept": "pffxivtools / ffxiv-bard-plugins-linux",
-      "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.266",
+      "kept": "zunetrix / DalamudPlugins",
+      "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
+      "keptVersion": "1.15.0.270",
       "droppedVersion": "1.15.0.266"
     }
   ]

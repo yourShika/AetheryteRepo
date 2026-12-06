@@ -64,7 +64,7 @@
       "IsTestingExclusive": false,
       "DownloadLinkTesting": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Anomek/AutoTravel/releases/latest/download/latest.zip",
-      "DownloadCount": 1098,
+      "DownloadCount": 1101,
       "LastUpdate": "1782589111",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
@@ -74,15 +74,16 @@
       "Author": "Anomek",
       "Name": "Tomestone Viewer",
       "Punchline": "View Tomestone.gg in-game.",
-      "Description": "View high-end content prog from Tomestone.gg in-game. Add a context menu to open someone's logs.",
+      "Description": "Check prog points in savage and ultimate raids for your party or any player, straight from Tomestone.gg.\n    • Context menu entry to view anyone's prog\n    • FFLogs (optional, needs your own FFLogs API client): clear counts for cleared encounters\n    • PlayerTrack: if installed, your notes about players next to their name\n    • PF Radar (optional, off by default): check who's in a party finder listing and their prog point before you join",
       "Changelog": "https://github.com/anomek/TomestoneViewer/releases",
       "InternalName": "TomestoneViewer",
-      "AssemblyVersion": "0.3.0.1",
+      "AssemblyVersion": "0.3.0.2",
       "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
       "ApplicableVersion": "any",
       "Tags": [
         "FFLogs",
-        "Tomestone"
+        "Tomestone",
+        "Party Finder"
       ],
       "DalamudApiLevel": 15,
       "IconUrl": "https://github.com/Anomek/TomestoneViewer/raw/master/images/icon.png",
@@ -96,7 +97,7 @@
       "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadCount": 3064,
-      "LastUpdate": "1796523329",
+      "LastUpdate": "1796585606",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
       "_SourceUrl": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json"
