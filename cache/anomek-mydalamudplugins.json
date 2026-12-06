@@ -77,7 +77,7 @@
       "Description": "View high-end content prog from Tomestone.gg in-game. Add a context menu to open someone's logs.",
       "Changelog": "https://github.com/anomek/TomestoneViewer/releases",
       "InternalName": "TomestoneViewer",
-      "AssemblyVersion": "0.3.0.0",
+      "AssemblyVersion": "0.3.0.1",
       "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
       "ApplicableVersion": "any",
       "Tags": [
@@ -96,7 +96,7 @@
       "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
       "DownloadCount": 3064,
-      "LastUpdate": "1796523173",
+      "LastUpdate": "1796523329",
       "_SourceId": "anomek-mydalamudplugins",
       "_SourceName": "anomek MyDalamudPlugins",
       "_SourceUrl": "https://raw.githubusercontent.com/anomek/MyDalamudPlugins/master/pluginmaster.json"
