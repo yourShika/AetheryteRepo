@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T20:30:11.016Z",
-  "contentHash": "96b68ab28aec33e6",
+  "generatedAt": "2026-12-07T02:32:41.602Z",
+  "contentHash": "7eb953d970cf035a",
   "totalPlugins": 642,
   "masterPlugins": 636,
   "currentApiLevel": 15,
@@ -2452,7 +2452,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.5.8.6"
     },
     {
@@ -2508,7 +2508,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "awgil plugin distribution",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "0.0.0.122"
     },
     {
@@ -2564,7 +2564,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "bees-repo",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.5.8.14"
     },
     {
@@ -2837,7 +2837,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "0.0.0.77"
     },
     {
@@ -3604,13 +3604,6 @@
       "droppedVersion": "1.7.0.5"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.3.3.3",
-      "droppedVersion": "5.3.3.3"
-    },
-    {
       "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3625,6 +3618,13 @@
       "droppedVersion": "4.6.2.31"
     },
     {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.3.3.3",
+      "droppedVersion": "5.3.3.3"
+    },
+    {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3632,18 +3632,18 @@
       "droppedVersion": "6.1.1.2"
     },
     {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
       "keptVersion": "0.3.0.0",
       "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.8.0",
+      "droppedVersion": "1.15.8.0"
     },
     {
       "internalName": "Questionable",
@@ -3660,18 +3660,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.1",
-      "droppedVersion": "2.2.0.1"
-    },
-    {
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.1.0",
       "droppedVersion": "5.0.1.0"
+    },
+    {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.1",
+      "droppedVersion": "2.2.0.1"
     },
     {
       "internalName": "Palantir",
@@ -3824,8 +3824,8 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.2",
-      "droppedVersion": "2.0.0.2"
+      "keptVersion": "2.0.0.5",
+      "droppedVersion": "2.0.0.5"
     },
     {
       "internalName": "MinionRoulette",
@@ -3943,8 +3943,8 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.14",
-      "droppedVersion": "7.5.8.14"
+      "keptVersion": "7.5.8.19",
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "vfallguy",
@@ -4510,7 +4510,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.9",
+      "keptVersion": "1.0.0.11",
       "droppedVersion": "1.0.0.9"
     },
     {
@@ -5182,7 +5182,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.5.8.14"
     },
     {
@@ -5420,7 +5420,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.9",
+      "keptVersion": "1.0.0.11",
       "droppedVersion": "1.0.0.9"
     },
     {
@@ -5952,7 +5952,7 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.2",
+      "keptVersion": "2.0.0.5",
       "droppedVersion": "2.0.0.2"
     },
     {
@@ -6225,8 +6225,8 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "NightmareXIV / Eternita-S alt repo",
-      "keptVersion": "2.0.0.2",
-      "droppedVersion": "2.0.0.2"
+      "keptVersion": "2.0.0.5",
+      "droppedVersion": "2.0.0.5"
     },
     {
       "internalName": "AetheryteLinkInChat",
@@ -6253,21 +6253,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.0",
+      "keptVersion": "4.4.1.1",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.0",
+      "keptVersion": "4.4.1.1",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.0",
+      "keptVersion": "4.4.1.1",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -6477,7 +6477,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.14",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "0.0.0.281"
     },
     {
@@ -8253,9 +8253,9 @@
     },
     {
       "internalName": "QSTCompanion",
-      "kept": "McVaxius / TheDumpsterFire",
-      "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "1.1.36.0",
+      "kept": "WigglyCorp / DalamudPlugins",
+      "dropped": "McVaxius / TheDumpsterFire",
+      "keptVersion": "1.1.37.0",
       "droppedVersion": "1.1.36.0"
     },
     {
@@ -8283,7 +8283,7 @@
       "internalName": "XASlave",
       "kept": "xa-io / MyDalamudPlugins",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "0.0.0.77",
+      "keptVersion": "0.0.0.78",
       "droppedVersion": "0.0.0.74"
     },
     {
