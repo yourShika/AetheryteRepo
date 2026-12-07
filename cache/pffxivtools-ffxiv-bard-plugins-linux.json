@@ -1,7 +1,7 @@
 {
   "sourceId": "pffxivtools-ffxiv-bard-plugins-linux",
   "url": "https://raw.githubusercontent.com/pffxivtools/ffxiv-bard-plugins-linux/main/pluginmaster.json",
-  "fetchedAt": "2026-12-04",
+  "fetchedAt": "2026-12-07",
   "count": 3,
   "plugins": [
     {
@@ -89,7 +89,7 @@
       "Author": "Zune",
       "Name": "Master Of Puppets",
       "InternalName": "MasterOfPuppets",
-      "AssemblyVersion": "1.15.0.266",
+      "AssemblyVersion": "1.15.0.270",
       "DalamudApiLevel": 15,
       "Punchline": "Gremlins Control Center",
       "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.",
@@ -99,12 +99,12 @@
         "utility"
       ],
       "IconUrl": "https://i.imgur.com/uFq8py7.png",
-      "Changelog": "Add UI improvements. Now all windows load in the sidebar panel, with an option to open them in a separate window.",
+      "Changelog": "Chat sync: sender names are resolved by the shared ZuneCommon helper (no behavior change expected).",
       "DownloadCount": 0,
-      "LastUpdate": "1796346788",
-      "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.266/MasterOfPuppets-1.15.0.266.zip",
-      "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.266/MasterOfPuppets-1.15.0.266.zip",
-      "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.266/MasterOfPuppets-1.15.0.266.zip",
+      "LastUpdate": "1796632493",
+      "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.270/MasterOfPuppets-1.15.0.270.zip",
+      "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.270/MasterOfPuppets-1.15.0.270.zip",
+      "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.270/MasterOfPuppets-1.15.0.270.zip",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "pffxivtools-ffxiv-bard-plugins-linux",
