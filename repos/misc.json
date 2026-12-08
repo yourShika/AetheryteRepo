@@ -19,7 +19,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 494,
+    "DownloadCount": 501,
     "RepoTitle": "XA",
     "SourceRepoName": "Aethertek-Plugin-Manager",
     "SourceRepoUrl": "https://github.com/xa-io/Aethertek-Plugin-Manager",
@@ -152,7 +152,7 @@
     "IconUrl": "https://raw.githubusercontent.com/McVaxius/dduck-public/master/icon.png",
     "DownloadLinkInstall": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/McVaxius/dduck-public/releases/latest/download/latest.zip",
-    "DownloadCount": 1273,
+    "DownloadCount": 1322,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dduck-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dduck-public",
@@ -184,7 +184,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 427,
+    "DownloadCount": 428,
     "RepoTitle": "Dhog",
     "SourceRepoName": "dhognav-public",
     "SourceRepoUrl": "https://github.com/McVaxius/dhognav-public",
@@ -311,7 +311,7 @@
     "ImageUrls": [
       "https://github.com/McVaxius/footballer/releases/download/v2.0.0.25/preview-1.png"
     ],
-    "DownloadCount": 982,
+    "DownloadCount": 993,
     "RepoTitle": "Dhog",
     "SourceRepoName": "footballer",
     "SourceRepoUrl": "https://github.com/McVaxius/footballer",
@@ -361,7 +361,7 @@
     "Tags": [],
     "InternalName": "Henchman",
     "RepoUrl": "https://github.com/Knightmore/Henchman",
-    "DownloadCount": 276642,
+    "DownloadCount": 278289,
     "LastUpdate": 1796586393,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.10/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/85/Henchman/versions/4.0.0.10/update/latest.zip",
@@ -407,7 +407,7 @@
     "Tags": [],
     "InternalName": "Knightshopper",
     "RepoUrl": "https://github.com/Knightmore/Knightshopper",
-    "DownloadCount": 19937,
+    "DownloadCount": 19993,
     "LastUpdate": 1796235084,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.4/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/173/Knightshopper/versions/1.1.0.4/update/latest.zip",
@@ -561,7 +561,7 @@
     "CategoryTags": [
       "utility"
     ],
-    "DownloadCount": 609,
+    "DownloadCount": 629,
     "RepoTitle": "Dhog",
     "SourceRepoName": "mom-public",
     "SourceRepoUrl": "https://github.com/McVaxius/mom-public",
@@ -888,7 +888,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.10/latest.zip",
     "LastUpdate": 1795809279,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 299,
+    "DownloadCount": 302,
     "RepoTitle": "XA",
     "SourceRepoName": "XA-Zod",
     "SourceRepoUrl": "https://github.com/xa-io/XA-Zod",

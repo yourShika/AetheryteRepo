@@ -1,7 +1,7 @@
 {
   "sourceId": "ohkannaduh",
   "url": "https://raw.githubusercontent.com/OhKannaDuh/plugins/refs/heads/master/manifest.json",
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-08",
   "count": 1,
   "plugins": [
     {
@@ -26,11 +26,11 @@
         "OCH"
       ],
       "DalamudApiLevel": 15,
-      "AssemblyVersion": "4.4.1.1",
+      "AssemblyVersion": "4.4.1.2",
       "DownloadLinkInstall": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
-      "DownloadCount": 310131,
-      "LastUpdated": 1796598573431,
+      "DownloadCount": 312913,
+      "LastUpdated": 1796672466414,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "ohkannaduh",

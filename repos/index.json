@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:21:44.470Z",
-  "contentHash": "559fffc47b5bd2cf",
+  "generatedAt": "2026-12-08T04:22:30.307Z",
+  "contentHash": "696a3e928f25def8",
   "totalPlugins": 641,
   "masterPlugins": 635,
   "currentApiLevel": 15,
@@ -2502,7 +2502,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.10"
+      "droppedVersion": "7.5.8.11"
     },
     {
       "internalName": "BossMod",
@@ -2550,8 +2550,8 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "6.1.1.3",
-      "droppedVersion": "6.1.1.2"
+      "keptVersion": "6.1.1.4",
+      "droppedVersion": "6.1.1.4"
     },
     {
       "internalName": "AutoRetainer",
@@ -2586,7 +2586,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "bees-repo",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.9"
+      "droppedVersion": "7.5.8.11"
     },
     {
       "internalName": "Glamourer",
@@ -2662,8 +2662,8 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "2.2.0.1",
-      "droppedVersion": "2.2.0.1"
+      "keptVersion": "2.2.1.0",
+      "droppedVersion": "2.2.1.0"
     },
     {
       "internalName": "SimpleHeels",
@@ -2802,7 +2802,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "2.3.0.3"
     },
     {
@@ -3300,7 +3300,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.9"
+      "droppedVersion": "7.5.8.10"
     },
     {
       "internalName": "AutoDuty",
@@ -3604,11 +3604,11 @@
       "droppedVersion": "1.7.0.5"
     },
     {
-      "internalName": "AutoHook",
+      "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.3",
-      "droppedVersion": "6.1.1.3"
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
     },
     {
       "internalName": "LazyLoot",
@@ -3618,6 +3618,13 @@
       "droppedVersion": "5.3.3.3"
     },
     {
+      "internalName": "AutoHook",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "6.1.1.4",
+      "droppedVersion": "6.1.1.4"
+    },
+    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3625,11 +3632,11 @@
       "droppedVersion": "4.6.2.31"
     },
     {
-      "internalName": "Avarice",
+      "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
+      "keptVersion": "1.15.8.0",
+      "droppedVersion": "1.15.8.0"
     },
     {
       "internalName": "Marketbuddy",
@@ -3637,13 +3644,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "0.3.0.0",
       "droppedVersion": "0.2.4.2"
-    },
-    {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
     },
     {
       "internalName": "Questionable",
@@ -3663,15 +3663,8 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.1",
-      "droppedVersion": "2.2.0.1"
-    },
-    {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
+      "keptVersion": "2.2.1.0",
+      "droppedVersion": "2.2.1.0"
     },
     {
       "internalName": "Artisan",
@@ -3679,6 +3672,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.1.0",
       "droppedVersion": "5.0.1.0"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -4000,7 +4000,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.401",
-      "droppedVersion": "7.5.8.10"
+      "droppedVersion": "7.5.8.11"
     },
     {
       "internalName": "RebornToolbox",
@@ -4580,7 +4580,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.22",
+      "keptVersion": "1.0.0.23",
       "droppedVersion": "1.0.0.22"
     },
     {
@@ -5035,7 +5035,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "6.1.1.2"
     },
     {
@@ -5581,7 +5581,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.22",
+      "keptVersion": "1.0.0.23",
       "droppedVersion": "1.0.0.22"
     },
     {
@@ -5861,7 +5861,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.0.1",
+      "keptVersion": "2.2.1.0",
       "droppedVersion": "2.2.0.1"
     },
     {
@@ -6246,21 +6246,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.1",
+      "keptVersion": "4.4.1.2",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.1",
+      "keptVersion": "4.4.1.2",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "4.4.1.1",
+      "keptVersion": "4.4.1.2",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -6442,7 +6442,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "4.3.1.10"
     },
     {
@@ -6778,7 +6778,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.2.0.1",
+      "keptVersion": "2.2.1.0",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -7485,7 +7485,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.2.0.1",
+      "keptVersion": "2.2.1.0",
       "droppedVersion": "1.6.0.0"
     },
     {
@@ -7513,7 +7513,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "6.0.0.12"
     },
     {
@@ -7905,14 +7905,14 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.2.0.1",
+      "keptVersion": "2.2.1.0",
       "droppedVersion": "1.4.2.0"
     },
     {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "4.3.4.1"
     },
     {
@@ -8003,7 +8003,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "6.0.0.68"
     },
     {
@@ -8052,7 +8052,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / OLDBAI",
-      "keptVersion": "6.1.1.3",
+      "keptVersion": "6.1.1.4",
       "droppedVersion": "6.0.0.46"
     },
     {
@@ -8232,10 +8232,10 @@
     },
     {
       "internalName": "WigglyQuest",
-      "kept": "WigglyCorp / DalamudPlugins",
-      "dropped": "McVaxius / TheDumpsterFire",
+      "kept": "McVaxius / TheDumpsterFire",
+      "dropped": "WigglyCorp / DalamudPlugins",
       "keptVersion": "7.5.34",
-      "droppedVersion": "7.5.33"
+      "droppedVersion": "7.5.34"
     },
     {
       "internalName": "Influx",
@@ -8246,10 +8246,10 @@
     },
     {
       "internalName": "QSTCompanion",
-      "kept": "WigglyCorp / DalamudPlugins",
-      "dropped": "McVaxius / TheDumpsterFire",
+      "kept": "McVaxius / TheDumpsterFire",
+      "dropped": "WigglyCorp / DalamudPlugins",
       "keptVersion": "1.1.37.0",
-      "droppedVersion": "1.1.36.0"
+      "droppedVersion": "1.1.37.0"
     },
     {
       "internalName": "Questionable",
@@ -8274,10 +8274,10 @@
     },
     {
       "internalName": "XASlave",
-      "kept": "xa-io / MyDalamudPlugins",
-      "dropped": "McVaxius / TheDumpsterFire",
+      "kept": "McVaxius / TheDumpsterFire",
+      "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.78",
-      "droppedVersion": "0.0.0.74"
+      "droppedVersion": "0.0.0.78"
     },
     {
       "internalName": "XAHudNavigator",
@@ -8309,9 +8309,9 @@
     },
     {
       "internalName": "MasterOfPuppets",
-      "kept": "pffxivtools / ffxiv-bard-plugins-linux",
-      "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.270",
+      "kept": "zunetrix / DalamudPlugins",
+      "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
+      "keptVersion": "1.15.0.272",
       "droppedVersion": "1.15.0.270"
     }
   ]
