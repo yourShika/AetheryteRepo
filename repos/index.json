@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T05:51:46.096Z",
-  "contentHash": "ceb4ab1e7d828c03",
-  "totalPlugins": 644,
-  "masterPlugins": 638,
+  "generatedAt": "2026-12-11T23:27:47.053Z",
+  "contentHash": "4a8410de09635c8a",
+  "totalPlugins": 647,
+  "masterPlugins": 641,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 353,
@@ -1060,7 +1060,7 @@
       "name": "MEGA Repository",
       "url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "status": "ok",
-      "count": 222,
+      "count": 224,
       "note": null
     },
     {
@@ -1076,7 +1076,7 @@
       "name": "MeowZWR / DalamudPlugin",
       "url": "https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/repo.json",
       "status": "ok",
-      "count": 16,
+      "count": 17,
       "note": null
     },
     {
@@ -1172,7 +1172,7 @@
       "name": "NexusFFXIV DalamudRepo",
       "url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
       "status": "ok",
-      "count": 170,
+      "count": 172,
       "note": null
     },
     {
@@ -2358,7 +2358,7 @@
       "name": "Automatisierung",
       "emoji": "🤖",
       "description": "AutoDuty, Navmesh, Retainer, Questing, Farming",
-      "count": 131,
+      "count": 132,
       "file": "repos/automation.json"
     },
     {
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 165,
+      "count": 168,
       "file": "repos/qol.json"
     },
     {
@@ -2422,7 +2422,7 @@
       "name": "Sonstiges",
       "emoji": "📦",
       "description": "Alles ohne klare Zuordnung",
-      "count": 33,
+      "count": 32,
       "file": "repos/misc.json"
     }
   ],
@@ -2452,7 +2452,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "7.5.8.6"
     },
     {
@@ -2495,13 +2495,13 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.18"
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "awgil plugin distribution",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "0.0.0.122"
     },
     {
@@ -2529,8 +2529,8 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "5.0.1.0",
-      "droppedVersion": "5.0.1.0"
+      "keptVersion": "5.0.3.0",
+      "droppedVersion": "5.0.2.0"
     },
     {
       "internalName": "AutoDuty",
@@ -2543,7 +2543,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "6.1.1.5"
     },
     {
@@ -2557,7 +2557,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "bees-repo",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "7.5.8.19"
     },
     {
@@ -2579,7 +2579,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "bees-repo",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.18"
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "Glamourer",
@@ -2613,7 +2613,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "bees-repo",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.6.1.6"
     },
     {
@@ -2655,7 +2655,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "2.2.1.0",
+      "keptVersion": "2.2.1.1",
       "droppedVersion": "2.2.1.0"
     },
     {
@@ -2781,7 +2781,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "5.0.1.0",
+      "keptVersion": "5.0.3.0",
       "droppedVersion": "1.0.6.1"
     },
     {
@@ -2795,7 +2795,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "2.3.0.3"
     },
     {
@@ -2830,7 +2830,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "0.0.0.77"
     },
     {
@@ -3271,7 +3271,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "eScape",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.6.1.6"
     },
     {
@@ -3293,7 +3293,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.18"
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "AutoDuty",
@@ -3597,18 +3597,18 @@
       "droppedVersion": "1.0.1.11"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.31",
-      "droppedVersion": "4.6.2.31"
-    },
-    {
       "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.0.13",
       "droppedVersion": "2.2.0.13"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.31",
+      "droppedVersion": "4.6.2.31"
     },
     {
       "internalName": "PandorasBox",
@@ -3618,18 +3618,18 @@
       "droppedVersion": "1.7.0.6"
     },
     {
+      "internalName": "AutoHook",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "6.1.1.6",
+      "droppedVersion": "6.1.1.6"
+    },
+    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
       "keptVersion": "0.3.0.0",
       "droppedVersion": "0.2.4.2"
-    },
-    {
-      "internalName": "AutoHook",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.5",
-      "droppedVersion": "6.1.1.5"
     },
     {
       "internalName": "Questionable",
@@ -3639,18 +3639,18 @@
       "droppedVersion": "15.756.3.64"
     },
     {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
-    },
-    {
       "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.4.0.0",
       "droppedVersion": "5.4.0.0"
+    },
+    {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.8.0",
+      "droppedVersion": "1.15.8.0"
     },
     {
       "internalName": "WrathCombo",
@@ -3660,25 +3660,25 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.1.0",
-      "droppedVersion": "2.2.1.0"
-    },
-    {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.1.0",
-      "droppedVersion": "5.0.1.0"
-    },
-    {
       "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
+    },
+    {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.1.1",
+      "droppedVersion": "2.2.1.1"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.3.0",
+      "droppedVersion": "5.0.3.0"
     },
     {
       "internalName": "Splatoon",
@@ -3740,8 +3740,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.6.1.6",
-      "droppedVersion": "2.6.1.6"
+      "keptVersion": "2.6.1.7",
+      "droppedVersion": "2.6.1.7"
     },
     {
       "internalName": "DSREyeLocator",
@@ -3943,8 +3943,8 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.19",
-      "droppedVersion": "7.5.8.19"
+      "keptVersion": "7.5.8.23",
+      "droppedVersion": "7.5.8.23"
     },
     {
       "internalName": "vfallguy",
@@ -3971,8 +3971,8 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.18",
-      "droppedVersion": "7.5.8.18"
+      "keptVersion": "7.5.8.19",
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "BossModReborn",
@@ -4000,7 +4000,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.18"
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "RebornToolbox",
@@ -4020,8 +4020,8 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.3",
-      "droppedVersion": "7.5.8.3"
+      "keptVersion": "7.5.8.5",
+      "droppedVersion": "7.5.8.5"
     },
     {
       "internalName": "NoSillyReborn",
@@ -4272,8 +4272,8 @@
       "internalName": "Snowcloak",
       "kept": "ElfShelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.0.2.0",
-      "droppedVersion": "6.0.2.0"
+      "keptVersion": "6.0.3.0",
+      "droppedVersion": "6.0.3.0"
     },
     {
       "internalName": "BigMac",
@@ -4293,8 +4293,8 @@
       "internalName": "Weave",
       "kept": "ElfShelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.99.3",
-      "droppedVersion": "0.99.3"
+      "keptVersion": "0.99.4.0",
+      "droppedVersion": "0.99.4.0"
     },
     {
       "internalName": "AetherLovePlugin",
@@ -4433,8 +4433,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.2.0",
-      "droppedVersion": "1.4.2.0"
+      "keptVersion": "1.5.0.0",
+      "droppedVersion": "1.5.0.0"
     },
     {
       "internalName": "ChatDeathRoll",
@@ -4518,14 +4518,14 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "4.0.0.11",
-      "droppedVersion": "4.0.0.10"
+      "droppedVersion": "4.0.0.11"
     },
     {
       "internalName": "HuntAlerts",
       "kept": "Asuna's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.1.13",
-      "droppedVersion": "1.4.1.13"
+      "keptVersion": "1.4.1.14",
+      "droppedVersion": "1.4.1.14"
     },
     {
       "internalName": "Hyperborea",
@@ -4552,8 +4552,8 @@
       "internalName": "Knightshopper",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.1.0.5",
-      "droppedVersion": "1.1.0.4"
+      "keptVersion": "1.1.0.7",
+      "droppedVersion": "1.1.0.7"
     },
     {
       "internalName": "LightlessSync",
@@ -4602,7 +4602,7 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.0.5",
-      "droppedVersion": "1.0.0.4"
+      "droppedVersion": "1.0.0.5"
     },
     {
       "internalName": "NecroLens",
@@ -5007,8 +5007,8 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "5.0.1.0",
-      "droppedVersion": "5.0.1.0"
+      "keptVersion": "5.0.3.0",
+      "droppedVersion": "5.0.3.0"
     },
     {
       "internalName": "AutoDailyTribes",
@@ -5042,8 +5042,8 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "6.1.1.5",
-      "droppedVersion": "6.1.1.4"
+      "keptVersion": "6.1.1.6",
+      "droppedVersion": "6.1.1.6"
     },
     {
       "internalName": "AutoHouseLottery",
@@ -5189,7 +5189,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "7.5.8.19"
     },
     {
@@ -5238,8 +5238,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.2.0",
-      "droppedVersion": "1.4.2.0"
+      "keptVersion": "1.5.0.0",
+      "droppedVersion": "1.5.0.0"
     },
     {
       "internalName": "CCAnonymizer",
@@ -5421,7 +5421,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.18"
+      "droppedVersion": "7.5.8.19"
     },
     {
       "internalName": "GatherChill",
@@ -5463,14 +5463,14 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "4.0.0.11",
-      "droppedVersion": "4.0.0.10"
+      "droppedVersion": "4.0.0.11"
     },
     {
       "internalName": "HuntAlerts",
       "kept": "Asuna's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.1.13",
-      "droppedVersion": "1.4.1.13"
+      "keptVersion": "1.4.1.14",
+      "droppedVersion": "1.4.1.14"
     },
     {
       "internalName": "HuntBuddyReborn",
@@ -5532,8 +5532,8 @@
       "internalName": "Knightshopper",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.1.0.5",
-      "droppedVersion": "1.1.0.4"
+      "keptVersion": "1.1.0.7",
+      "droppedVersion": "1.1.0.7"
     },
     {
       "internalName": "Ktisis",
@@ -5560,7 +5560,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.6.1.6"
     },
     {
@@ -5645,7 +5645,7 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.5",
-      "droppedVersion": "1.0.0.4"
+      "droppedVersion": "1.0.0.5"
     },
     {
       "internalName": "Moodles",
@@ -5728,7 +5728,7 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.3",
+      "keptVersion": "7.5.8.5",
       "droppedVersion": "7.5.8.3"
     },
     {
@@ -5758,6 +5758,13 @@
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.7.0",
       "droppedVersion": "1.0.7.0"
+    },
+    {
+      "internalName": "PrimeChat",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "0.2.1.0",
+      "droppedVersion": "0.2.1.0"
     },
     {
       "internalName": "Prioritizer",
@@ -5861,7 +5868,7 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.18",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.5.8.18"
     },
     {
@@ -5875,8 +5882,8 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.1.0",
-      "droppedVersion": "2.2.1.0"
+      "keptVersion": "2.2.1.1",
+      "droppedVersion": "2.2.1.1"
     },
     {
       "internalName": "SelectString",
@@ -5940,6 +5947,13 @@
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "3.9.2.33",
       "droppedVersion": "3.9.2.33"
+    },
+    {
+      "internalName": "SproutPlus",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "0.9.0.0",
+      "droppedVersion": "0.9.0.0"
     },
     {
       "internalName": "Squadronista",
@@ -6071,8 +6085,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "20.0.0.91",
-      "droppedVersion": "20.0.0.91"
+      "keptVersion": "20.0.0.92",
+      "droppedVersion": "20.0.0.92"
     },
     {
       "internalName": "wahventory",
@@ -6148,8 +6162,8 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NightmareXIV / Eternita-S alt repo",
-      "keptVersion": "2.6.1.6",
-      "droppedVersion": "2.6.1.6"
+      "keptVersion": "2.6.1.7",
+      "droppedVersion": "2.6.1.7"
     },
     {
       "internalName": "DSREyeLocator",
@@ -6337,21 +6351,21 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.6.0.15"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.5.3.3"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.5.4.8"
     },
     {
@@ -6442,7 +6456,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "5.0.1.0",
+      "keptVersion": "5.0.3.0",
       "droppedVersion": "4.0.2.10"
     },
     {
@@ -6456,7 +6470,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "4.3.1.10"
     },
     {
@@ -6484,7 +6498,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.19",
+      "keptVersion": "7.5.8.23",
       "droppedVersion": "0.0.0.281"
     },
     {
@@ -6666,7 +6680,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.3.2.8"
     },
     {
@@ -6778,7 +6792,7 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.18",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.1.5.38"
     },
     {
@@ -6792,7 +6806,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.2.1.0",
+      "keptVersion": "2.2.1.1",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -7107,8 +7121,8 @@
       "internalName": "Snowcloak",
       "kept": "ElfShelf",
       "dropped": "Snowcloak",
-      "keptVersion": "6.0.2.0",
-      "droppedVersion": "6.0.2.0"
+      "keptVersion": "6.0.3.0",
+      "droppedVersion": "6.0.3.0"
     },
     {
       "internalName": "BigMac",
@@ -7128,8 +7142,8 @@
       "internalName": "Weave",
       "kept": "ElfShelf",
       "dropped": "Snowcloak",
-      "keptVersion": "0.99.3",
-      "droppedVersion": "0.99.3"
+      "keptVersion": "0.99.4.0",
+      "droppedVersion": "0.99.4.0"
     },
     {
       "internalName": "FidgetSpinner",
@@ -7406,10 +7420,10 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "wah",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "wah",
       "keptVersion": "20.0.0.92",
-      "droppedVersion": "20.0.0.91"
+      "droppedVersion": "20.0.0.92"
     },
     {
       "internalName": "wahbuttons",
@@ -7478,7 +7492,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.6.0.14"
     },
     {
@@ -7513,7 +7527,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.2.1.0",
+      "keptVersion": "2.2.1.1",
       "droppedVersion": "1.6.0.0"
     },
     {
@@ -7541,7 +7555,7 @@
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "6.0.0.12"
     },
     {
@@ -7660,8 +7674,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "BoxuChan / Hako",
-      "keptVersion": "1.4.2.0",
-      "droppedVersion": "1.4.2.0"
+      "keptVersion": "1.5.0.0",
+      "droppedVersion": "1.5.0.0"
     },
     {
       "internalName": "Resonant",
@@ -7786,7 +7800,7 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "fenk19 / DalamudPluginRepo",
-      "keptVersion": "7.5.8.18",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "99.0.1.0"
     },
     {
@@ -7856,7 +7870,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "ifan0927 / FFXIVTC_Plugins_Pack",
-      "keptVersion": "5.0.1.0",
+      "keptVersion": "5.0.3.0",
       "droppedVersion": "4.0.3.59"
     },
     {
@@ -7912,14 +7926,14 @@
       "internalName": "RotationSolver",
       "kept": "CombatReborn",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "7.5.8.18",
+      "keptVersion": "7.5.8.19",
       "droppedVersion": "7.2.5.122"
     },
     {
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.5.1.13"
     },
     {
@@ -7933,14 +7947,14 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.2.1.0",
+      "keptVersion": "2.2.1.1",
       "droppedVersion": "1.4.2.0"
     },
     {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "4.3.4.1"
     },
     {
@@ -7996,7 +8010,7 @@
       "internalName": "Lifestream",
       "kept": "NightmareXIV",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "2.6.1.6",
+      "keptVersion": "2.6.1.7",
       "droppedVersion": "2.5.3.26"
     },
     {
@@ -8024,14 +8038,14 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "5.0.1.0",
+      "keptVersion": "5.0.3.0",
       "droppedVersion": "4.0.5.16"
     },
     {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "6.0.0.68"
     },
     {
@@ -8073,14 +8087,14 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / OLDBAI",
-      "keptVersion": "5.0.1.0",
+      "keptVersion": "5.0.3.0",
       "droppedVersion": "4.0.5.15"
     },
     {
       "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / OLDBAI",
-      "keptVersion": "6.1.1.5",
+      "keptVersion": "6.1.1.6",
       "droppedVersion": "6.0.0.46"
     },
     {
@@ -8316,9 +8330,9 @@
     },
     {
       "internalName": "XAZod",
-      "kept": "McVaxius / TheDumpsterFire",
-      "dropped": "xa-io / MyDalamudPlugins",
-      "keptVersion": "0.0.0.10",
+      "kept": "xa-io / MyDalamudPlugins",
+      "dropped": "McVaxius / TheDumpsterFire",
+      "keptVersion": "0.0.0.11",
       "droppedVersion": "0.0.0.10"
     },
     {
@@ -8332,8 +8346,8 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "xivhub / pluginmaster",
-      "keptVersion": "5.0.1.0",
-      "droppedVersion": "4.0.5.45"
+      "keptVersion": "5.0.3.0",
+      "droppedVersion": "5.0.2.101"
     },
     {
       "internalName": "MasterOfPuppets",
