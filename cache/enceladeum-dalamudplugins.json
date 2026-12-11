@@ -1,7 +1,7 @@
 {
   "sourceId": "enceladeum-dalamudplugins",
   "url": "https://raw.githubusercontent.com/Enceladeum/DalamudPlugins/main/repo.json",
-  "fetchedAt": "2026-12-09",
+  "fetchedAt": "2026-12-11",
   "count": 6,
   "plugins": [
     {
@@ -204,7 +204,7 @@
       "InternalName": "HDM",
       "Punchline": "Wear any monster's face. Client-side mob disguises with a searchable catalog and animation triggers.",
       "Description": "A catalog of every mob in the game (16k+ models, 15.5k named) plus the full set of humanoid NPCs (Glamourer's NPC tab). Apply any mob's or NPC's look to yourself client-side (Brio-style ModelCharaId swap + redraw, or a Glamourer paint for humans), spawn disguised puppets, trigger action timelines for theatrics, and revert cleanly. Self-apply only, like Glamourer — never enforced on other players. Built for DM/event use — no mechanics, just the face.",
-      "Changelog": "Fix: poses refitted for your race could go missing after the first launch (adjust cap, adjust tie, a held fall not holding). They now load every time.",
+      "Changelog": "Facial expressions with Hold and Clear face. Poses hold both their props (34 two-handed poses); books open, animated props play. Every pose on every race always on, cache 24 MB. Fixes for fish call, chef, lantern drawing, reading poses, and the weapon after Reset. Other HDM users see left-hand and two-handed props.",
       "Tags": [
         "disguise",
         "mob",
@@ -221,7 +221,7 @@
       "IsTestingExclusive": false,
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/Enceladeum/HDM",
-      "AssemblyVersion": "1.0.9.1",
+      "AssemblyVersion": "1.0.10.0",
       "DalamudApiLevel": 15,
       "LoadRequiredState": 0,
       "LoadSync": false,
@@ -229,7 +229,7 @@
       "LoadPriority": 0,
       "AcceptsFeedback": true,
       "DownloadCount": 0,
-      "LastUpdate": 1796757931,
+      "LastUpdate": 1796948356,
       "DownloadLinkInstall": "https://github.com/Enceladeum/HDM/releases/latest/download/latest.zip",
       "DownloadLinkUpdate": "https://github.com/Enceladeum/HDM/releases/latest/download/latest.zip",
       "DownloadLinkTesting": "https://github.com/Enceladeum/HDM/releases/latest/download/latest.zip",
