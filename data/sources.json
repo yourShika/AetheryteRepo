@@ -2621,6 +2621,14 @@
       "category": "audio",
       "priority": 15,
       "enabled": true
-    }
+    },
+    {
+      "id": "seruthei-aetherplugins",
+      "name": "Seruthei / AetherPlugins",
+      "maintainer": "Seruthei",
+      "url": "https://raw.githubusercontent.com/Seruthei/AetherPlugins/main/repo.json",
+      "category": "automation",
+      "priority": 60,
+      "enabled": true
   ]
 }
