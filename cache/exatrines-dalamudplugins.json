@@ -1,7 +1,7 @@
 {
   "sourceId": "exatrines-dalamudplugins",
   "url": "https://raw.githubusercontent.com/exatrines/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-11",
+  "fetchedAt": "2026-12-12",
   "count": 10,
   "plugins": [
     {
@@ -25,7 +25,7 @@
       ],
       "DownloadLinkInstall": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
       "DownloadLinkUpdate": "https://github.com/exatrines/Oracle/releases/download/v1.3.4/Oracle.zip",
-      "DownloadCount": 2260,
+      "DownloadCount": 2265,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "exatrines-dalamudplugins",
@@ -53,7 +53,7 @@
         "commandpanel",
         "ui"
       ],
-      "DownloadCount": 1491,
+      "DownloadCount": 1497,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "exatrines-dalamudplugins",
@@ -66,13 +66,13 @@
       "Punchline": "Plugin context menu entries, off the game menu.",
       "Description": "Moves context menu entries added through Dalamud into a panel beside the game menu.",
       "InternalName": "EnhancedContextMenu",
-      "AssemblyVersion": "1.1.1.0",
+      "AssemblyVersion": "1.1.2.0",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "RepoUrl": "https://github.com/exatrines/EnhancedContextMenu",
       "IconUrl": "https://raw.githubusercontent.com/exatrines/EnhancedContextMenu/main/EnhancedContextMenu/Data/plugin-icon.png",
-      "DownloadLinkInstall": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.1/EnhancedContextMenu.zip",
-      "DownloadLinkUpdate": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.1/EnhancedContextMenu.zip",
+      "DownloadLinkInstall": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.2/EnhancedContextMenu.zip",
+      "DownloadLinkUpdate": "https://github.com/exatrines/EnhancedContextMenu/releases/download/v1.1.2/EnhancedContextMenu.zip",
       "ImageUrls": [
         "https://raw.githubusercontent.com/exatrines/EnhancedContextMenu/main/docs/screenshots/hero-1280x720.png"
       ],
@@ -80,7 +80,7 @@
         "context menu",
         "ui"
       ],
-      "DownloadCount": 606,
+      "DownloadCount": 824,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "exatrines-dalamudplugins",
@@ -106,7 +106,7 @@
       ],
       "IconUrl": "https://raw.githubusercontent.com/exatrines/DTROverlay/main/DTROverlay/Data/plugin-icon.png",
       "ImageUrl": "",
-      "DownloadCount": 504,
+      "DownloadCount": 509,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "exatrines-dalamudplugins",
@@ -243,7 +243,7 @@
       ],
       "DownloadLinkInstall": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
       "DownloadLinkUpdate": "https://github.com/exatrines/ReplayLibrary/releases/download/v0.1.7/ReplayLibrary.zip",
-      "DownloadCount": 174,
+      "DownloadCount": 176,
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "exatrines-dalamudplugins",
