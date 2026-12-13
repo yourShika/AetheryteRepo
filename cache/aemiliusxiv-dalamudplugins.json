@@ -1,7 +1,7 @@
 {
   "sourceId": "aemiliusxiv-dalamudplugins",
   "url": "https://raw.githubusercontent.com/AemiliusXIV/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-10-14",
+  "fetchedAt": "2026-12-13",
   "count": 5,
   "plugins": [
     {
@@ -36,8 +36,8 @@
       "Author": "AemiliusXIV",
       "Name": "Party Sorter",
       "Punchline": "Drag party members to reorder your party list.",
-      "Description": "Hold Ctrl (configurable) and drag a party member onto another to reorder. Saves each group's preferred order and automatically restores it when the same members meet again — perfect for statics that want a consistent layout every pull. Supports per-group auto-apply modes, locking saved orders against accidental overwrites, and per-duty separate orders. Commands: /psorter (open settings), /psorter save (save current order to chat).",
-      "Changelog": "Maintenance release; no player-facing changes.",
+      "Description": "Hold Ctrl (configurable) and drag a party member onto another to reorder. Saves each group's preferred order and automatically restores it when the same members meet again. Supports per-group auto-apply modes, locking saved orders against accidental overwrites, and per-duty separate orders. Commands: /psorter (open Party Sorter), /psorter save (save the current order).",
+      "Changelog": "Dragging no longer moves the wrong member when a party name can't be read; the plugin waits until it can. \"By job\" groups now apply when a substitute joins on the same job, as long as most of the saved members are there. With separate orders per duty turned on, your existing saves now show as found in the window and the duty-enter toast. Hints now point to /psorter save, since dragging doesn't create a save.",
       "Tags": [
         "party",
         "ui",
@@ -49,7 +49,7 @@
         "Utility"
       ],
       "InternalName": "PartySorter",
-      "AssemblyVersion": "1.0.0.2",
+      "AssemblyVersion": "1.0.1.0",
       "RepoUrl": "https://github.com/AemiliusXIV/PartySorter",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
