@@ -99,7 +99,7 @@
       "Name": "Quiet Tips",
       "Punchline": "Hide tooltips when you don't want them, keep them when you do.",
       "Description": "Stops action, item, pop-up help and crossbar hint tooltips from cluttering the screen. Toggle each type independently for in-combat and out-of-combat, set a duty override (follow combat rules, always show, or always hide while in an instance), and keep an exception so tooltips come back automatically whenever an inventory, armoury or character window is open. Original game settings are restored when the plugin is disabled. Commands: /quiettips (open settings), /quiettips toggle|on|off.",
-      "Changelog": "Fixed a bug where logging out with the plugin active could permanently overwrite your tooltip settings with the plugin's hidden values.",
+      "Changelog": "Turning the plugin off now hands your tooltip settings straight back, so you can change them in the game's settings again without relogging. Tooltips the plugin isn't hiding keep your own setting instead of being switched on. If the game crashes while tooltips are hidden, your settings are put back the next time you log in. Tooltips also hide again properly after closing the inventory.",
       "Tags": [
         "tooltip",
         "ui",
@@ -111,7 +111,7 @@
         "Utility"
       ],
       "InternalName": "QuietTips",
-      "AssemblyVersion": "1.0.2.0",
+      "AssemblyVersion": "1.0.3.0",
       "RepoUrl": "https://github.com/AemiliusXIV/QuietTips",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
@@ -128,8 +128,8 @@
       "Author": "AemiliusXIV",
       "Name": "Clarion",
       "Punchline": "Save and apply Party Finder recruitment presets instantly.",
-      "Description": "Store a full Party Finder recruitment setup (duty, job slots, description, objective, loot rule, one player per job, language, and more) as a named preset and apply it in one go, instead of filling the form out by hand every time.\n\nFill a preset and review it, or fill and post the party in a single click. Optional auto-refresh keeps an active listing alive near the end of its hour, with the windows closed, and leaves your away status alone.\n\nOpen the Recruitment Criteria form (Recruit Members) to save or apply. Use /clarion.",
-      "Changelog": "Maintenance update for patch 7.57.",
+      "Description": "Store a full Party Finder recruitment setup (duty, job slots, description, objective, loot rule, one player per job, language, and more) as a named preset and apply it in one go, instead of filling the form out by hand every time.\n\nFill a preset and review it, or fill and post the party in a single click. Optional auto-refresh keeps an active listing alive near the end of its hour, with the windows closed, and leaves your away status alone.\n\nApplying opens Party Finder and the recruitment form for you. To save a preset, open the Recruitment Criteria form first. Use /clarion.",
+      "Changelog": "Auto-refresh no longer fires early after you open someone else's listing. Fill & recruit now stops instead of posting if the preset's duty can't be selected, and duties further down long lists like Dungeons are found. Clarion warns you in chat if auto-refresh keeps failing. Clicking Fill & recruit twice no longer posts twice, and the quick pop-up stays hidden while a refresh runs. Removed the Plugin enabled checkbox; Dalamud's own toggle does that job.",
       "Tags": [
         "party",
         "party finder",
@@ -141,7 +141,7 @@
         "Utility"
       ],
       "InternalName": "Clarion",
-      "AssemblyVersion": "0.1.0.4",
+      "AssemblyVersion": "0.1.0.5",
       "RepoUrl": "https://github.com/AemiliusXIV/Clarion",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,

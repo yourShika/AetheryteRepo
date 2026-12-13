@@ -1,7 +1,7 @@
 {
   "sourceId": "zhouhuichen741-dalamud-plugins",
   "url": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/repo.json",
-  "fetchedAt": "2026-12-08",
+  "fetchedAt": "2026-12-13",
   "count": 24,
   "plugins": [
     {
@@ -289,8 +289,8 @@
         "automation"
       ],
       "InternalName": "Saucy",
-      "AssemblyVersion": "1.6.0.0",
-      "TestingAssemblyVersion": "1.6.0.0",
+      "AssemblyVersion": "2.2.1.3",
+      "TestingAssemblyVersion": "2.2.1.3",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/Saucy/Saucy.zip",
