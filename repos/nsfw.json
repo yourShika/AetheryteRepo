@@ -99,6 +99,34 @@
     "_Category": "nsfw"
   },
   {
+    "Author": "twelvehouse",
+    "Name": "LeashPlugin",
+    "Punchline": "leash(ed by) anyone, anywhere",
+    "Description": "leash(ed by) anyone, anywhere\nNeeds Penumbra and a posable chain mod.",
+    "Tags": [
+      "leash",
+      "chain",
+      "rp",
+      "gpose",
+      "physics"
+    ],
+    "InternalName": "LeashPlugin",
+    "AssemblyVersion": "0.1.0.1",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/twelvehouse/LeashPlugin/main/images/icon.png",
+    "DownloadLinkInstall": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/twelvehouse/DalamudPlugins/raw/main/plugins/LeashPlugin/latest.zip",
+    "DownloadCount": 0,
+    "LastUpdate": "1797327730",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "_SourceId": "twelvehouse-dalamudplugins",
+    "_SourceName": "twelvehouse / DalamudPlugins",
+    "_SourceUrl": "https://raw.githubusercontent.com/twelvehouse/DalamudPlugins/main/pluginmaster.json",
+    "_Category": "nsfw"
+  },
+  {
     "Author": "Meisterlala",
     "Name": "Neko Fans NSFW 18+ Patch",
     "InternalName": "NekoLewd",

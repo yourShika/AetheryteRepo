@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-13",
+  "fetchedAt": "2026-12-15",
   "count": 24,
   "plugins": [
     {
@@ -127,8 +127,8 @@
       "Name": "DailyDuty [Bees]",
       "Punchline": "Easily Track Daily and Weekly tasks",
       "Description": "Automatically track and complete many daily and weekly tasks",
-      "Changelog": "New Tech for showing Wondrous Tails clovers in duty finder! ( Thanks @Zeffuro )",
-      "TestingChangelog": "Fix some crashes, improves stability.",
+      "Changelog": "Resolves texture management issue",
+      "TestingChangelog": "Minor fixes, this is expected to be the last testing-only update.\n\nPlease report any final issues to the discord.",
       "Tags": [
         "utility",
         "gil",
@@ -139,14 +139,14 @@
       ],
       "CategoryTags": null,
       "InternalName": "DailyDutyBees",
-      "AssemblyVersion": "6.0.5.3",
+      "AssemblyVersion": "6.1.1.4",
       "IsTestingExclusive": false,
       "RepoUrl": "https://github.com/MidoriKami/DailyDuty",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
       "DownloadCount": 69696969,
-      "LastUpdate": 1791759578,
+      "LastUpdate": 1797219400,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DailyDuty.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DailyDuty.zip",
       "LoadPriority": 0,
