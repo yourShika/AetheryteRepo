@@ -43,19 +43,19 @@ beliebig mit anderen kombinieren — die Tabelle wird bei jedem Lauf automatisch
 
 | Feed | Inhalt | Plugins | URL |
 |---|---|---:|---|
-| ⭐ **Master** | Alles außer 18+ | 643 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master.json` |
-| 🌐 **Master inkl. 18+** | Wirklich alles | 650 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master-full.json` |
-| 👗 Glamour & Charakter | Mods, Aussehen, Posing, Sync | 99 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/glamour.json` |
-| ⚔️ Kampf & Rotation | Rotationen, Boss-Timeline, Combos, PvP | 73 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/combat.json` |
-| 🤖 Automatisierung | AutoDuty, Navmesh, Retainer, Questing, Farming | 132 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/automation.json` |
-| ⚒️ Crafting & Gathering | Handwerk, Sammeln, Marktbrett | 29 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/crafting.json` |
-| ✨ Quality of Life & UI | Tweaks, Interface, Chat, Inventar, Karten | 169 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/qol.json` |
-| 🎭 Social & Roleplay | RP-Profile, Emotes, Free Company, Discord | 49 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/social.json` |
+| ⭐ **Master** | Alles außer 18+ | 649 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master.json` |
+| 🌐 **Master inkl. 18+** | Wirklich alles | 656 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master-full.json` |
+| 👗 Glamour & Charakter | Mods, Aussehen, Posing, Sync | 89 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/glamour.json` |
+| ⚔️ Kampf & Rotation | Rotationen, Boss-Timeline, Combos, PvP | 75 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/combat.json` |
+| 🤖 Automatisierung | AutoDuty, Navmesh, Retainer, Questing, Farming | 130 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/automation.json` |
+| ⚒️ Crafting & Gathering | Handwerk, Sammeln, Marktbrett | 30 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/crafting.json` |
+| ✨ Quality of Life & UI | Tweaks, Interface, Chat, Inventar, Karten | 166 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/qol.json` |
+| 🎭 Social & Roleplay | RP-Profile, Emotes, Free Company, Discord | 42 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/social.json` |
 | 🔞 Adult (18+) | Nur fuer Erwachsene – standardmaessig NICHT im Master | 7 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/nsfw.json` |
 | 🏡 Housing & Deko | Moebel, Layouts, Grundstuecke | 19 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/housing.json` |
-| 🔊 Audio & Voice | Voicechat, TTS, Musik, Sound | 20 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/audio.json` |
-| 🛠️ Developer & Data | Debugging, Datenexplorer, Editoren | 19 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/dev.json` |
-| 📦 Sonstiges | Alles ohne klare Zuordnung | 34 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/misc.json` |
+| 🔊 Audio & Voice | Voicechat, TTS, Musik, Sound | 17 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/audio.json` |
+| 🛠️ Developer & Data | Debugging, Datenexplorer, Editoren | 16 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/dev.json` |
+| 📦 Sonstiges | Alles ohne klare Zuordnung | 65 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/misc.json` |
 
 <!-- FEEDS:END -->
 
