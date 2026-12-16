@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:56:35.892Z",
-  "contentHash": "9fbcd3fd9598ca46",
+  "generatedAt": "2026-12-16T17:13:22.061Z",
+  "contentHash": "69f5e2d472dc9278",
   "totalPlugins": 656,
   "masterPlugins": 649,
   "currentApiLevel": 15,
@@ -2459,7 +2459,7 @@
       "internalName": "BossModReborn",
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
-      "keptVersion": "7.5.9.1",
+      "keptVersion": "7.5.9.2",
       "droppedVersion": "7.5.8.15"
     },
     {
@@ -2592,7 +2592,7 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
-      "keptVersion": "1.15.8.0",
+      "keptVersion": "1.15.9.0",
       "droppedVersion": "1.15.8.0"
     },
     {
@@ -3061,7 +3061,7 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "1.15.8.0",
+      "keptVersion": "1.15.9.0",
       "droppedVersion": "1.2.2.3"
     },
     {
@@ -3464,18 +3464,18 @@
       "droppedVersion": "2.2.0.13"
     },
     {
+      "internalName": "PandorasBox",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.7.0.8",
+      "droppedVersion": "1.7.0.8"
+    },
+    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "4.6.2.32",
       "droppedVersion": "4.6.2.32"
-    },
-    {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.7",
-      "droppedVersion": "1.7.0.7"
     },
     {
       "internalName": "Marketbuddy",
@@ -3502,8 +3502,8 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
     },
     {
       "internalName": "WrathCombo",
@@ -3832,7 +3832,7 @@
       "kept": "MEGA Repository",
       "dropped": "44451516-ff14 / BossmodRebornCN",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.9.1"
+      "droppedVersion": "7.5.9.2"
     },
     {
       "internalName": "ActionTimelineReborn",
@@ -3908,8 +3908,8 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "69.240",
-      "droppedVersion": "69.240"
+      "keptVersion": "69.241",
+      "droppedVersion": "69.241"
     },
     {
       "internalName": "GlamourLog",
@@ -4958,7 +4958,7 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MyDalamudPlugins",
-      "keptVersion": "1.15.8.0",
+      "keptVersion": "1.15.9.0",
       "droppedVersion": "1.2.2.1"
     },
     {
@@ -5105,8 +5105,8 @@
       "internalName": "ADS",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.8",
-      "droppedVersion": "2.1.0.8"
+      "keptVersion": "2.1.0.9",
+      "droppedVersion": "2.1.0.9"
     },
     {
       "internalName": "Aetherfit",
@@ -5385,8 +5385,8 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "69.240",
-      "droppedVersion": "69.240"
+      "keptVersion": "69.241",
+      "droppedVersion": "69.241"
     },
     {
       "internalName": "AutoMinion",
@@ -5889,8 +5889,8 @@
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.36",
-      "droppedVersion": "2.1.0.36"
+      "keptVersion": "2.1.0.37",
+      "droppedVersion": "2.1.0.37"
     },
     {
       "internalName": "Dagobert",
@@ -6848,8 +6848,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.15.0.285",
-      "droppedVersion": "1.15.0.285"
+      "keptVersion": "1.15.0.286",
+      "droppedVersion": "1.15.0.286"
     },
     {
       "internalName": "Meddle.Plugin",
@@ -7086,7 +7086,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.7.0.7"
     },
     {
@@ -7451,7 +7451,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "2.2.3.1",
-      "droppedVersion": "2.2.3.0"
+      "droppedVersion": "2.2.3.1"
     },
     {
       "internalName": "SceneKeeper",
@@ -8115,8 +8115,8 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.15.8.0",
-      "droppedVersion": "1.15.8.0"
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
     },
     {
       "internalName": "Yourcraft",
@@ -8305,7 +8305,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.16"
+      "droppedVersion": "7.5.8.17"
     },
     {
       "internalName": "BossModReborn",
@@ -8416,21 +8416,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -8535,7 +8535,7 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "69.240",
+      "keptVersion": "69.241",
       "droppedVersion": "69.55"
     },
     {
@@ -8759,7 +8759,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -8927,7 +8927,7 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.15.8.0",
+      "keptVersion": "1.15.9.0",
       "droppedVersion": "1.9.0"
     },
     {
@@ -9505,18 +9505,18 @@
       "droppedVersion": "0.1.0.8"
     },
     {
-      "internalName": "ShoutRunner",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "3.1.0.2",
-      "droppedVersion": "3.1.0.2"
-    },
-    {
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "2.0.0.6",
       "droppedVersion": "2.0.0.6"
+    },
+    {
+      "internalName": "ShoutRunner",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "3.1.0.2",
+      "droppedVersion": "3.1.0.2"
     },
     {
       "internalName": "GreetyGreeter",
@@ -9816,7 +9816,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "1.7.0.7",
+      "keptVersion": "1.7.0.8",
       "droppedVersion": "1.6.4.22"
     },
     {
@@ -11132,14 +11132,14 @@
       "internalName": "ADS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.8",
+      "keptVersion": "2.1.0.9",
       "droppedVersion": "2.1.0.9"
     },
     {
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.36",
+      "keptVersion": "2.1.0.37",
       "droppedVersion": "2.1.0.37"
     },
     {
@@ -11384,7 +11384,7 @@
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "OpaqueReptile / daemitus_MyDalamudPlugins",
-      "keptVersion": "1.15.8.0",
+      "keptVersion": "1.15.9.0",
       "droppedVersion": "1.2.2.1"
     },
     {
@@ -11433,8 +11433,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "1.15.0.285",
-      "droppedVersion": "1.15.0.286"
+      "keptVersion": "1.15.0.286",
+      "droppedVersion": "1.15.0.287"
     },
     {
       "internalName": "MidiBard2",
@@ -11776,7 +11776,7 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.285",
+      "keptVersion": "1.15.0.286",
       "droppedVersion": "1.15.0.287"
     }
   ]
