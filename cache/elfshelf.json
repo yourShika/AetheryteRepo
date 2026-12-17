@@ -1,7 +1,7 @@
 {
   "sourceId": "elfshelf",
   "url": "https://raw.githubusercontent.com/Eauldane/ElfShelf/main/repo.json",
-  "fetchedAt": "2026-12-15",
+  "fetchedAt": "2026-12-17",
   "count": 4,
   "plugins": [
     {
@@ -98,8 +98,8 @@
       "Author": "Eauldane",
       "Name": "Weave",
       "InternalName": "Weave",
-      "AssemblyVersion": "0.99.5",
-      "TestingAssemblyVersion": "0.99.5",
+      "AssemblyVersion": "0.99.5.0",
+      "TestingAssemblyVersion": "0.99.5.0",
       "Description": "Mod collections, glamours designs, and appearance automation all in one mod.",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/Eauldane/Weave",
