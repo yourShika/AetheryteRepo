@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:00:58.863Z",
-  "contentHash": "c49b50db19430968",
+  "generatedAt": "2026-12-17T19:45:03.582Z",
+  "contentHash": "83a4b6c59ca3500f",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -3464,18 +3464,18 @@
       "droppedVersion": "2.2.0.13"
     },
     {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
+    },
+    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "4.6.2.32",
       "droppedVersion": "4.6.2.32"
-    },
-    {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.64",
-      "droppedVersion": "15.756.3.64"
     },
     {
       "internalName": "PandorasBox",
@@ -3485,11 +3485,11 @@
       "droppedVersion": "1.7.0.8"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
+      "keptVersion": "15.756.3.64",
+      "droppedVersion": "15.756.3.64"
     },
     {
       "internalName": "LazyLoot",
@@ -3516,15 +3516,8 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.3.2",
-      "droppedVersion": "2.2.3.2"
-    },
-    {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
+      "keptVersion": "2.2.3.3",
+      "droppedVersion": "2.2.3.3"
     },
     {
       "internalName": "Palantir",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -4160,7 +4160,7 @@
       "internalName": "AetherLovePlugin",
       "kept": "AetherLove",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.8.0.0",
+      "keptVersion": "2.9.0.0",
       "droppedVersion": "2.8.0.0"
     },
     {
@@ -4741,7 +4741,7 @@
       "internalName": "ReMakePlacePlugin",
       "kept": "ReMakePlace",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.1.0",
+      "keptVersion": "7.5.2.0",
       "droppedVersion": "7.5.1.0"
     },
     {
@@ -5126,7 +5126,7 @@
       "internalName": "AetherLovePlugin",
       "kept": "AetherLove",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.8.0.0",
+      "keptVersion": "2.9.0.0",
       "droppedVersion": "2.8.0.0"
     },
     {
@@ -7394,7 +7394,7 @@
       "internalName": "ReMakePlacePlugin",
       "kept": "ReMakePlace",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.1.0",
+      "keptVersion": "7.5.2.0",
       "droppedVersion": "7.5.1.0"
     },
     {
@@ -7450,7 +7450,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.3.2",
+      "keptVersion": "2.2.3.3",
       "droppedVersion": "2.2.3.2"
     },
     {
@@ -8815,7 +8815,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.2.3.2",
+      "keptVersion": "2.2.3.3",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -9135,9 +9135,9 @@
     },
     {
       "internalName": "BetterDiscordRichPresence",
-      "kept": "MEGA Repository",
-      "dropped": "Raya's Repo",
-      "keptVersion": "1.2.0.0",
+      "kept": "Raya's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.2.1.0",
       "droppedVersion": "1.2.0.0"
     },
     {
@@ -9505,18 +9505,18 @@
       "droppedVersion": "0.1.0.8"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "GreetyGreeter",
@@ -9547,18 +9547,18 @@
       "droppedVersion": "2.2.0.1"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.5",
-      "droppedVersion": "0.6.0.5"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "Vali's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.5"
     },
     {
       "internalName": "XIVComboVX",
@@ -9844,7 +9844,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.2.3.2",
+      "keptVersion": "2.2.3.3",
       "droppedVersion": "2.2.1.3"
     },
     {
@@ -10072,18 +10072,18 @@
       "droppedVersion": "2.2.1.101"
     },
     {
-      "internalName": "HrothgarMakeCoin",
-      "kept": "MEGA Repository",
-      "dropped": "ArcanineLS / DalamudPluginRepo",
-      "keptVersion": "1.14.4.0",
-      "droppedVersion": "1.14.4.0"
-    },
-    {
       "internalName": "HrothgarScent",
       "kept": "MEGA Repository",
       "dropped": "ArcanineLS / DalamudPluginRepo",
       "keptVersion": "1.2.0.1",
       "droppedVersion": "1.2.0.1"
+    },
+    {
+      "internalName": "HrothgarMakeCoin",
+      "kept": "MEGA Repository",
+      "dropped": "ArcanineLS / DalamudPluginRepo",
+      "keptVersion": "1.14.4.0",
+      "droppedVersion": "1.14.4.0"
     },
     {
       "internalName": "UndercutterFFXIV",
@@ -10950,7 +10950,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.2.3.2",
+      "keptVersion": "2.2.3.3",
       "droppedVersion": "1.4.2.0"
     },
     {
@@ -11161,14 +11161,14 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.2",
-      "droppedVersion": "2.1.0.2"
+      "droppedVersion": "2.1.0.4"
     },
     {
       "internalName": "WigglyQuest",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "7.5.35",
-      "droppedVersion": "7.5.35"
+      "droppedVersion": "7.5.37"
     },
     {
       "internalName": "Influx",
