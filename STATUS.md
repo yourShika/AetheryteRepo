@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-17 05:50 UTC**
+Zuletzt aktualisiert: **2026-12-17 13:00 UTC**
 
 - Plugins im Master-Feed: **647**
 - Plugins insgesamt (inkl. 18+): **654**
@@ -475,15 +475,15 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `AutoHook` | Puni.sh (Ment) `6.1.1.7` | MEGA Repository `6.1.1.7` |
 | `Avarice` | Puni.sh (Ment) `2.2.0.13` | MEGA Repository `2.2.0.13` |
 | `AutoRetainer` | Puni.sh (Ment) `4.6.2.32` | MEGA Repository `4.6.2.32` |
-| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `Questionable` | Puni.sh (Ment) `15.756.3.64` | MEGA Repository `15.756.3.64` |
 | `PandorasBox` | Puni.sh (Ment) `1.7.0.8` | MEGA Repository `1.7.0.8` |
+| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | MEGA Repository `5.4.0.0` |
 | `YesAlready` | Puni.sh (Ment) `1.15.9.0` | MEGA Repository `1.15.9.0` |
 | `WrathCombo` | Puni.sh (Ment) `1.0.4.29` | MEGA Repository `1.0.4.29` |
-| `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
 | `Saucy` | Puni.sh (Ment) `2.2.3.2` | MEGA Repository `2.2.3.2` |
 | `Artisan` | Puni.sh (Ment) `5.0.4.0` | MEGA Repository `5.0.4.0` |
+| `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
 | `Splatoon` | Puni.sh (Ment) `3.9.2.33` | MEGA Repository `3.9.2.33` |
 | `XIVComboExpanded` | daemitus MyDalamudPlugins `2.0.6.3` | MEGA Repository `2.0.6.3` |
 | `AutoLogin` | Aida-Enna XIVPlugins `1.3.1.6` | MEGA Repository `1.3.1.6` |
@@ -1336,8 +1336,8 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ReAction` | DalamudRepoCollection `69.1.6.5` | UnknownX7 `1.3.5.1` |
 | `Fractionality` | MEGA Repository `1.0.1.5` | UnknownX7 `1.0.1.5` |
 | `DalamudRepoBrowser` | MEGA Repository `2.0.3.3` | UnknownX7 `2.0.3.3` |
-| `BlackJackButtler` | MEGA Repository `2.0.0.6` | Vali's Repo `2.0.0.6` |
 | `AetherGotchi` | MEGA Repository `0.1.0.8` | Vali's Repo `0.1.0.8` |
+| `BlackJackButtler` | MEGA Repository `2.0.0.6` | Vali's Repo `2.0.0.6` |
 | `ShoutRunner` | MEGA Repository `3.1.0.2` | Vali's Repo `3.1.0.2` |
 | `GreetyGreeter` | MEGA Repository `1.0.0.0` | Vali's Repo `1.0.0.0` |
 | `IAmReady` | MEGA Repository `1.1.0.0` | Vali's Repo `1.1.0.0` |
@@ -1647,7 +1647,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `SharkChat` | MEGA Repository `1.0.9.0` | VimaFFXIV / DalamudPlugins `1.0.9.0` |
 | `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | wasdcxz / DalamudPlugins `7.5.6.1` |
 | `Glamourer` | Glamourer `1.7.1.3` | wasdcxz / DalamudPlugins `1.7.1.3` |
-| `WigglyQuest` | MEGA Repository `7.5.35` | WigglyCorp / DalamudPlugins `7.5.35` |
+| `WigglyQuest` | MEGA Repository `7.5.35` | WigglyCorp / DalamudPlugins `7.5.37` |
 | `Influx` | MEGA Repository `7.5.4` | WigglyCorp / DalamudPlugins `7.5.4` |
 | `QSTCompanion` | MEGA Repository `1.1.38.0` | WigglyCorp / DalamudPlugins `1.1.38.0` |
 | `Questionable` | Puni.sh (Ment) `15.756.3.64` | WigglyCorp / DalamudPlugins `99.0.0.0` |

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:50:41.160Z",
-  "contentHash": "2789d87d5a8671d0",
+  "generatedAt": "2026-12-17T13:00:58.863Z",
+  "contentHash": "c49b50db19430968",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -3471,13 +3471,6 @@
       "droppedVersion": "4.6.2.32"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3490,6 +3483,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.8",
       "droppedVersion": "1.7.0.8"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "LazyLoot",
@@ -3513,13 +3513,6 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
-    },
-    {
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.4.0",
       "droppedVersion": "5.0.4.0"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -9498,18 +9498,18 @@
       "droppedVersion": "2.0.3.3"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "AetherGotchi",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "0.1.0.8",
       "droppedVersion": "0.1.0.8"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "ShoutRunner",
@@ -11679,7 +11679,7 @@
       "kept": "MEGA Repository",
       "dropped": "WigglyCorp / DalamudPlugins",
       "keptVersion": "7.5.35",
-      "droppedVersion": "7.5.35"
+      "droppedVersion": "7.5.37"
     },
     {
       "internalName": "Influx",

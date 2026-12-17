@@ -12,7 +12,7 @@
       "Tags": [],
       "InternalName": "Orbwalker",
       "RepoUrl": "https://github.com/PunishXIV/Orbwalker",
-      "DownloadCount": 95520,
+      "DownloadCount": 95557,
       "LastUpdate": 1796162486,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/12/Orbwalker/versions/1.0.1.11/update/latest.zip",
@@ -43,7 +43,7 @@
       ],
       "InternalName": "AutoHook",
       "RepoUrl": "https://github.com/PunishXIV/AutoHook",
-      "DownloadCount": 3199669,
+      "DownloadCount": 3200879,
       "LastUpdate": 1797330660,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/47/AutoHook/versions/6.1.1.7/update/latest.zip",
@@ -76,7 +76,7 @@
       ],
       "InternalName": "Avarice",
       "RepoUrl": "https://github.com/PunishXIV/Avarice",
-      "DownloadCount": 410120,
+      "DownloadCount": 410154,
       "LastUpdate": 1785546003,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/11/Avarice/versions/2.2.0.13/update/latest.zip",
@@ -107,7 +107,7 @@
       "Tags": [],
       "InternalName": "AutoRetainer",
       "RepoUrl": "https://github.com/PunishXIV/AutoRetainer",
-      "DownloadCount": 2909668,
+      "DownloadCount": 2910221,
       "LastUpdate": 1796944317,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/24/AutoRetainer/versions/4.6.2.32/update/latest.zip",
@@ -131,37 +131,6 @@
       "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
-      "Author": "Chalkos, NightmareXIV",
-      "Name": "Marketbuddy",
-      "Punchline": "Less clicks, more gil!",
-      "Description": "Helper for your day-to-day market operations.",
-      "Tags": [
-        "marketboard"
-      ],
-      "InternalName": "Marketbuddy",
-      "RepoUrl": "https://love.puni.sh/ment.json",
-      "DownloadCount": 27033,
-      "LastUpdate": 1777575334,
-      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
-      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
-      "AssemblyVersion": "0.2.4.2",
-      "ApplicableVersion": "any",
-      "DalamudApiLevel": 15,
-      "Changelog": "- 7.5",
-      "IconUrl": "https://puni.sh/api/plugins/icon/131",
-      "SourceRepo": "https://love.puni.sh/ment.json",
-      "AlternateSources": [
-        "https://love.puni.sh/ment-testing.json",
-        "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
-        "https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json"
-      ],
-      "IsHide": false,
-      "IsTestingExclusive": false,
-      "_SourceId": "williamw1979-ffxiv",
-      "_SourceName": "MEGA Repository",
-      "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
-    },
-    {
       "Author": "the Puni.sh Quest Squad",
       "Name": "Questionable",
       "Punchline": "A tiny quest helper plugin.",
@@ -174,7 +143,7 @@
       ],
       "InternalName": "Questionable",
       "RepoUrl": "https://github.com/PunishXIV/Questionable",
-      "DownloadCount": 2671359,
+      "DownloadCount": 2671664,
       "LastUpdate": 1795215779,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/94/Questionable/versions/15.756.3.64/update/latest.zip",
@@ -211,7 +180,7 @@
       ],
       "InternalName": "PandorasBox",
       "RepoUrl": "https://github.com/PunishXIV/PandorasBox",
-      "DownloadCount": 1608740,
+      "DownloadCount": 1611196,
       "LastUpdate": 1797439132,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.8/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/8/PandorasBox/versions/1.7.0.8/update/latest.zip",
@@ -235,6 +204,37 @@
       "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
+      "Author": "Chalkos, NightmareXIV",
+      "Name": "Marketbuddy",
+      "Punchline": "Less clicks, more gil!",
+      "Description": "Helper for your day-to-day market operations.",
+      "Tags": [
+        "marketboard"
+      ],
+      "InternalName": "Marketbuddy",
+      "RepoUrl": "https://love.puni.sh/ment.json",
+      "DownloadCount": 27044,
+      "LastUpdate": 1777575334,
+      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/install/latest.zip",
+      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/131/Marketbuddy/versions/0.2.4.2/update/latest.zip",
+      "AssemblyVersion": "0.2.4.2",
+      "ApplicableVersion": "any",
+      "DalamudApiLevel": 15,
+      "Changelog": "- 7.5",
+      "IconUrl": "https://puni.sh/api/plugins/icon/131",
+      "SourceRepo": "https://love.puni.sh/ment.json",
+      "AlternateSources": [
+        "https://love.puni.sh/ment-testing.json",
+        "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
+        "https://raw.githubusercontent.com/Chalkos/Marketbuddy/main/repo.json"
+      ],
+      "IsHide": false,
+      "IsTestingExclusive": false,
+      "_SourceId": "williamw1979-ffxiv",
+      "_SourceName": "MEGA Repository",
+      "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
+    },
+    {
       "Author": "Taurenkey, Gid, NightmareXIV",
       "Name": "LazyLoot",
       "Punchline": "Dungeon Loot but Lazy.",
@@ -247,7 +247,7 @@
       ],
       "InternalName": "LazyLoot",
       "RepoUrl": "https://github.com/PunishXIV/LazyLoot",
-      "DownloadCount": 261817,
+      "DownloadCount": 261884,
       "LastUpdate": 1796753221,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/9/LazyLoot/versions/5.4.0.0/update/latest.zip",
@@ -275,7 +275,7 @@
       "Tags": [],
       "InternalName": "YesAlready",
       "RepoUrl": "https://github.com/PunishXIV/YesAlready",
-      "DownloadCount": 1664248,
+      "DownloadCount": 1665837,
       "LastUpdate": 1797416259,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/26/YesAlready/versions/1.15.9.0/update/latest.zip",
@@ -310,7 +310,7 @@
       ],
       "InternalName": "WrathCombo",
       "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-      "DownloadCount": 1321542,
+      "DownloadCount": 1321661,
       "LastUpdate": 1796223532,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -334,40 +334,6 @@
       "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
-      "Author": "kawaii, Ice",
-      "Name": "Palantir",
-      "Punchline": "Lost in a deep dungeon with nothing but dry bread and water?",
-      "Description": "Palantir is a spiritual successor to PalacePal, the popular deep dungeon trap ESP plugin created by Liza Carvelli. It reveals the locations of previously recorded traps and Accursed Hoards from a crowdsourced database.",
-      "Tags": [
-        "deep dungeon",
-        "palace of the dead",
-        "heaven-on-high",
-        "eureka orthos",
-        "pilgrim's traverse"
-      ],
-      "InternalName": "Palantir",
-      "RepoUrl": "https://github.com/PunishXIV/Palantir",
-      "DownloadCount": 28020,
-      "LastUpdate": 1794057617,
-      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
-      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
-      "AssemblyVersion": "0.0.0.10",
-      "ApplicableVersion": "any",
-      "DalamudApiLevel": 15,
-      "Changelog": "IPC for bossmod",
-      "IconUrl": "https://puni.sh/api/plugins/icon/169",
-      "SourceRepo": "https://love.puni.sh/ment.json",
-      "AlternateSources": [
-        "https://love.puni.sh/ment-testing.json",
-        "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
-      ],
-      "IsHide": false,
-      "IsTestingExclusive": false,
-      "_SourceId": "williamw1979-ffxiv",
-      "_SourceName": "MEGA Repository",
-      "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
-    },
-    {
       "Author": "Taurenkey, Kage, NightmareXIV",
       "Name": "Saucy",
       "Punchline": "When working for MGP is too much effort.",
@@ -379,7 +345,7 @@
       ],
       "InternalName": "Saucy",
       "RepoUrl": "https://github.com/PunishXIV/Saucy",
-      "DownloadCount": 1365173,
+      "DownloadCount": 1368042,
       "LastUpdate": 1797453595,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.2/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/7/Saucy/versions/2.2.3.2/update/latest.zip",
@@ -409,7 +375,7 @@
       ],
       "InternalName": "Artisan",
       "RepoUrl": "https://github.com/PunishXIV/Artisan",
-      "DownloadCount": 6503745,
+      "DownloadCount": 6504688,
       "LastUpdate": 1797081853,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/6/Artisan/versions/5.0.4.0/update/latest.zip",
@@ -433,6 +399,40 @@
       "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
     },
     {
+      "Author": "kawaii, Ice",
+      "Name": "Palantir",
+      "Punchline": "Lost in a deep dungeon with nothing but dry bread and water?",
+      "Description": "Palantir is a spiritual successor to PalacePal, the popular deep dungeon trap ESP plugin created by Liza Carvelli. It reveals the locations of previously recorded traps and Accursed Hoards from a crowdsourced database.",
+      "Tags": [
+        "deep dungeon",
+        "palace of the dead",
+        "heaven-on-high",
+        "eureka orthos",
+        "pilgrim's traverse"
+      ],
+      "InternalName": "Palantir",
+      "RepoUrl": "https://github.com/PunishXIV/Palantir",
+      "DownloadCount": 28046,
+      "LastUpdate": 1794057617,
+      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/install/latest.zip",
+      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/169/Palantir/versions/0.0.0.10/update/latest.zip",
+      "AssemblyVersion": "0.0.0.10",
+      "ApplicableVersion": "any",
+      "DalamudApiLevel": 15,
+      "Changelog": "IPC for bossmod",
+      "IconUrl": "https://puni.sh/api/plugins/icon/169",
+      "SourceRepo": "https://love.puni.sh/ment.json",
+      "AlternateSources": [
+        "https://love.puni.sh/ment-testing.json",
+        "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
+      ],
+      "IsHide": false,
+      "IsTestingExclusive": false,
+      "_SourceId": "williamw1979-ffxiv",
+      "_SourceName": "MEGA Repository",
+      "_SourceUrl": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json"
+    },
+    {
       "Author": "NightmareXIV",
       "Name": "Splatoon",
       "Punchline": "Scriptable overlay engine for drawing mechanics, markers, and indicators in real-time",
@@ -443,7 +443,7 @@
       ],
       "InternalName": "Splatoon",
       "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-      "DownloadCount": 2397320,
+      "DownloadCount": 2397399,
       "LastUpdate": 1793070912,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
@@ -1733,7 +1733,7 @@
       "Tags": [],
       "InternalName": "vsatisfy",
       "RepoUrl": "https://puni.sh/api/repository/veyn",
-      "DownloadCount": 203340,
+      "DownloadCount": 203376,
       "LastUpdate": 1795646629,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/58/vsatisfy/versions/0.0.0.51/update/latest.zip",
@@ -1760,7 +1760,7 @@
       "Tags": [],
       "InternalName": "visland",
       "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-      "DownloadCount": 950637,
+      "DownloadCount": 950700,
       "LastUpdate": 1794757512,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
@@ -1814,7 +1814,7 @@
       "Tags": [],
       "InternalName": "BossMod",
       "RepoUrl": "https://github.com/awgil/ffxiv_bossmod",
-      "DownloadCount": 3050349,
+      "DownloadCount": 3051124,
       "LastUpdate": 1797275066,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/30/BossMod/versions/7.5.8.26/update/latest.zip",
@@ -1849,7 +1849,7 @@
       "Tags": [],
       "InternalName": "vfallguy",
       "RepoUrl": "https://puni.sh/api/repository/veyn",
-      "DownloadCount": 70709,
+      "DownloadCount": 70712,
       "LastUpdate": 1791755090,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/41/vfallguy/versions/0.0.0.13/update/latest.zip",
@@ -1876,7 +1876,7 @@
       "Tags": [],
       "InternalName": "vnavmesh",
       "RepoUrl": "https://puni.sh/api/repository/veyn",
-      "DownloadCount": 1996160,
+      "DownloadCount": 1996336,
       "LastUpdate": 1793814366,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/48/vnavmesh/versions/1.2.3.15/update/latest.zip",
@@ -2041,7 +2041,7 @@
       "AssemblyVersion": "7.5.8.4",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/releases/download/7.5.8.4/ActionTimelineReborn.zip",
       "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/pull/29\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ActionTimelineReborn/compare/7.5.8.3...7.5.8.4",
-      "DownloadCount": 48395,
+      "DownloadCount": 48422,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2079,7 +2079,7 @@
       "AssemblyVersion": "7.5.0.3",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn/releases/download/7.5.0.3/EasyZoomReborn.zip",
       "Changelog": "## What's Changed\r\n* Added pr buildtest by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/EasyZoomReborn/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/EasyZoomReborn/compare/7.5.0.2...7.5.0.3",
-      "DownloadCount": 64507,
+      "DownloadCount": 64514,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2126,7 +2126,7 @@
       "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
       "TestingAssemblyVersion": "7.5.8.24",
       "Changelog": "## What's Changed\r\n* RBMT color and text QOL by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/703\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.24...7.5.8.25",
-      "DownloadCount": 1296397,
+      "DownloadCount": 1297127,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2161,7 +2161,7 @@
       "AssemblyVersion": "7.5.0.0",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RebornToolbox/releases/download/7.5.0.0/RebornToolbox.zip",
       "Changelog": "## What's Changed\r\n* api15 by @Shiori-Zephyr in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/16\r\n* API 15 compatibility by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RebornToolbox/pull/17\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RebornToolbox/compare/7.4.5.0...7.5.0.0",
-      "DownloadCount": 32567,
+      "DownloadCount": 32574,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2201,7 +2201,7 @@
       "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/releases/download/7.2.5.3/ZodiacBuddyReborn.zip",
       "TestingAssemblyVersion": "7.2.5.3",
       "Changelog": "## What's Changed\r\n* Update AutoDuty IPCs by @Deathbeyond87 in https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/pull/12\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/ZodiacBuddyReborn/compare/7.5.6.0...7.5.6.1",
-      "DownloadCount": 27925,
+      "DownloadCount": 27929,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2244,7 +2244,7 @@
       "AssemblyVersion": "7.5.8.6",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/releases/download/7.5.8.6/latest.zip",
       "Changelog": "## What's Changed\r\n* Update RebornMaterial nuget for various fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/pull/42\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/PassportCheckerReborn/compare/7.5.8.5...7.5.8.6",
-      "DownloadCount": 88624,
+      "DownloadCount": 88717,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2287,7 +2287,7 @@
       "AssemblyVersion": "7.5.8.4",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/NoSillyReborn/releases/download/7.5.8.4/latest.zip",
       "Changelog": "## What's Changed\r\n* Update RebornMaterial for fixes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/NoSillyReborn/pull/9\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/NoSillyReborn/compare/7.5.8.3...7.5.8.4",
-      "DownloadCount": 10629,
+      "DownloadCount": 10648,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2325,7 +2325,7 @@
       "AssemblyVersion": "7.5.8.4",
       "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/releases/download/7.5.8.4/latest.zip",
       "Changelog": "## What's Changed\r\n* Added smaller window option, updated local hunt overlay by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/pull/4\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/HuntBuddyReborn/compare/7.5.8.3...7.5.8.4",
-      "DownloadCount": 2148,
+      "DownloadCount": 2175,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2365,7 +2365,7 @@
       "AssemblyVersion": "1.0.0.8",
       "DownloadLinkUpdate": "https://github.com/aventurescence/Understudy/releases/download/v1.0.0.8/latest.zip",
       "Changelog": "### chore: update Dalamud API level to 15 in pluginmanifest\r\n\n\n---\n*Assembly version: 1.0.0.8*\n\n\n**Full Changelog**: https://github.com/aventurescence/Understudy/compare/v1.0.0.7...v1.0.0.8",
-      "DownloadCount": 3828,
+      "DownloadCount": 3830,
       "SourceRepo": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "AlternateSources": [
         "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json"
@@ -2383,7 +2383,7 @@
       "Tags": [],
       "InternalName": "SomethingNeedDoing",
       "RepoUrl": "https://github.com/Jaksuhn/SomethingNeedDoing",
-      "DownloadCount": 872355,
+      "DownloadCount": 872408,
       "LastUpdate": 1796336787,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/25/SomethingNeedDoing/versions/15.20/update/latest.zip",
@@ -2414,7 +2414,7 @@
       ],
       "InternalName": "Automaton",
       "RepoUrl": "https://github.com/Jaksuhn/Automaton",
-      "DownloadCount": 1193534,
+      "DownloadCount": 1194568,
       "LastUpdate": 1797419705,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.241/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/34/Automaton/versions/69.241/update/latest.zip",
@@ -2443,7 +2443,7 @@
       ],
       "InternalName": "GlamourLog",
       "RepoUrl": "https://github.com/Jaksuhn/ffxiv_glamourlog",
-      "DownloadCount": 69615,
+      "DownloadCount": 69631,
       "LastUpdate": 1795285442,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/136/GlamourLog/versions/15.81/update/latest.zip",
