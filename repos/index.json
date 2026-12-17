@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T17:13:22.061Z",
-  "contentHash": "69f5e2d472dc9278",
+  "generatedAt": "2026-12-17T00:03:52.033Z",
+  "contentHash": "dceb3246a505618a",
   "totalPlugins": 656,
   "masterPlugins": 649,
   "currentApiLevel": 15,
@@ -2593,7 +2593,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "bees-repo",
       "keptVersion": "1.15.9.0",
-      "droppedVersion": "1.15.8.0"
+      "droppedVersion": "1.15.9.0"
     },
     {
       "internalName": "Brio",
@@ -3194,7 +3194,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "eScape",
-      "keptVersion": "0.0.0.403",
+      "keptVersion": "0.0.0.404",
       "droppedVersion": "0.0.0.403"
     },
     {
@@ -3457,25 +3457,18 @@
       "droppedVersion": "6.1.1.7"
     },
     {
-      "internalName": "Avarice",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
-    },
-    {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.8",
-      "droppedVersion": "1.7.0.8"
-    },
-    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "4.6.2.32",
       "droppedVersion": "4.6.2.32"
+    },
+    {
+      "internalName": "Avarice",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
     },
     {
       "internalName": "Marketbuddy",
@@ -3485,6 +3478,13 @@
       "droppedVersion": "0.2.4.2"
     },
     {
+      "internalName": "PandorasBox",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.7.0.8",
+      "droppedVersion": "1.7.0.8"
+    },
+    {
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3492,18 +3492,18 @@
       "droppedVersion": "15.756.3.64"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
-    },
-    {
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.15.9.0",
       "droppedVersion": "1.15.9.0"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "WrathCombo",
@@ -3520,18 +3520,18 @@
       "droppedVersion": "5.0.4.0"
     },
     {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.3.2",
+      "droppedVersion": "2.2.3.2"
+    },
+    {
       "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
-    },
-    {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.3.1",
-      "droppedVersion": "2.2.3.1"
     },
     {
       "internalName": "Splatoon",
@@ -4202,7 +4202,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.403",
+      "keptVersion": "0.0.0.404",
       "droppedVersion": "0.0.0.403"
     },
     {
@@ -4391,7 +4391,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.4",
+      "keptVersion": "6.1.1.9",
       "droppedVersion": "6.1.1.4"
     },
     {
@@ -4510,7 +4510,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.0.11",
+      "keptVersion": "4.0.0.12",
       "droppedVersion": "4.0.0.11"
     },
     {
@@ -4545,7 +4545,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "1.0.0.7"
     },
     {
@@ -5294,7 +5294,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.403",
+      "keptVersion": "0.0.0.404",
       "droppedVersion": "0.0.0.403"
     },
     {
@@ -5903,7 +5903,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "6.1.1.4",
+      "keptVersion": "6.1.1.9",
       "droppedVersion": "6.1.1.4"
     },
     {
@@ -6365,7 +6365,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.11",
+      "keptVersion": "4.0.0.12",
       "droppedVersion": "4.0.0.11"
     },
     {
@@ -6491,7 +6491,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "1.0.0.7"
     },
     {
@@ -7450,7 +7450,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.3.1",
+      "keptVersion": "2.2.3.2",
       "droppedVersion": "2.2.3.1"
     },
     {
@@ -8472,7 +8472,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.403",
+      "keptVersion": "0.0.0.404",
       "droppedVersion": "0.0.0.182"
     },
     {
@@ -8815,7 +8815,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.2.3.1",
+      "keptVersion": "2.2.3.2",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -9844,7 +9844,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.2.3.1",
+      "keptVersion": "2.2.3.2",
       "droppedVersion": "2.2.1.3"
     },
     {
@@ -10838,7 +10838,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "jkleinne / ascended-plugins",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "1.0.0.2"
     },
     {
@@ -10950,7 +10950,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.2.3.1",
+      "keptVersion": "2.2.3.2",
       "droppedVersion": "1.4.2.0"
     },
     {
@@ -11077,7 +11077,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.0.0.1",
-      "droppedVersion": "4.0.0.1"
+      "droppedVersion": "4.0.0.3"
     },
     {
       "internalName": "dheacon",
@@ -11112,7 +11112,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.1.0.11",
-      "droppedVersion": "3.1.0.11"
+      "droppedVersion": "3.1.0.12"
     },
     {
       "internalName": "Coppelia",
@@ -11265,7 +11265,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "0.0.0.403",
+      "keptVersion": "0.0.0.404",
       "droppedVersion": "0.0.0.307"
     },
     {
@@ -11307,7 +11307,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "1.0.0.0"
     },
     {
@@ -11321,7 +11321,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "OLDBAI213 / OLDBAI",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "0.0.78.7000"
     },
     {
@@ -11741,7 +11741,7 @@
       "internalName": "ICE",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "xivhub / pluginmaster",
-      "keptVersion": "1.0.0.7",
+      "keptVersion": "1.0.0.8",
       "droppedVersion": "1.0.0.7"
     },
     {
