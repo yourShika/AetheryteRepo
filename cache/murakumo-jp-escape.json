@@ -1,7 +1,7 @@
 {
   "sourceId": "murakumo-jp-escape",
   "url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-18",
   "count": 13,
   "plugins": [
     {
@@ -381,12 +381,12 @@
       ],
       "InternalName": "AutoDuty",
       "RepoUrl": "https://github.com/erdelf/AutoDuty",
-      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.404/install/latest.zip",
-      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.404/update/latest.zip",
-      "AssemblyVersion": "0.0.0.404",
+      "DownloadLinkInstall": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.405/install/latest.zip",
+      "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.405/update/latest.zip",
+      "AssemblyVersion": "0.0.0.405",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
-      "Changelog": "## What's Changed\r\n* Added full german translation by @CensoredFFXIV in https://github.com/erdelf/AutoDuty/pull/664\r\n* Retire Overlay text added by @erdelf in https://github.com/erdelf/AutoDuty/pull/665\r\n* (365) The Stone Vigil (Hard): new bossmodule for cannons by @erdelf in https://github.com/erdelf/AutoDuty/pull/666\r\n\r\n## New Contributors\r\n* @CensoredFFXIV made their first contribution in https://github.com/erdelf/AutoDuty/pull/664\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.403...0.0.0.404",
+      "Changelog": "## What's Changed\r\n* Queueing foreign name check fix by @erdelf in https://github.com/erdelf/AutoDuty/pull/670\r\n\r\n\r\n**Full Changelog**: https://github.com/erdelf/AutoDuty/compare/0.0.0.404...0.0.0.405",
       "TestingAssemblyVersion": "0.0.0.393",
       "DownloadLinkTesting": "https://puni.sh/api/plugins/download/54/AutoDuty/versions/0.0.0.393/install/testing.zip",
       "TestingDalamudApiLevel": "15",
