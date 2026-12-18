@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:43:11.710Z",
-  "contentHash": "5d0e747029454212",
+  "generatedAt": "2026-12-18T21:58:30.025Z",
+  "contentHash": "96828a3ad9bd51b7",
   "totalPlugins": 655,
   "masterPlugins": 648,
   "currentApiLevel": 15,
@@ -2452,7 +2452,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
-      "keptVersion": "7.5.8.28",
+      "keptVersion": "7.5.8.29",
       "droppedVersion": "7.5.8.6"
     },
     {
@@ -2501,7 +2501,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "awgil plugin distribution",
-      "keptVersion": "7.5.8.28",
+      "keptVersion": "7.5.8.29",
       "droppedVersion": "0.0.0.122"
     },
     {
@@ -2725,7 +2725,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "7.5.8.28",
+      "keptVersion": "7.5.8.29",
       "droppedVersion": "0.0.0.77"
     },
     {
@@ -3195,7 +3195,7 @@
       "kept": "erdelf",
       "dropped": "eScape",
       "keptVersion": "0.0.0.407",
-      "droppedVersion": "0.0.0.405"
+      "droppedVersion": "0.0.0.407"
     },
     {
       "internalName": "Brio",
@@ -3485,18 +3485,18 @@
       "droppedVersion": "4.6.2.32"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
-    },
-    {
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.15.9.0",
       "droppedVersion": "1.15.9.0"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "Questionable",
@@ -3513,11 +3513,11 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Artisan",
+      "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
+      "keptVersion": "2.2.3.4",
+      "droppedVersion": "2.2.3.4"
     },
     {
       "internalName": "Palantir",
@@ -3527,11 +3527,11 @@
       "droppedVersion": "0.0.0.10"
     },
     {
-      "internalName": "Saucy",
+      "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.3.4",
-      "droppedVersion": "2.2.3.4"
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -3796,8 +3796,8 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.28",
-      "droppedVersion": "7.5.8.28"
+      "keptVersion": "7.5.8.29",
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "vfallguy",
@@ -5595,7 +5595,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.28",
+      "keptVersion": "7.5.8.29",
       "droppedVersion": "7.5.8.28"
     },
     {
@@ -8507,7 +8507,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.28",
+      "keptVersion": "7.5.8.29",
       "droppedVersion": "0.0.0.281"
     },
     {
@@ -9498,13 +9498,6 @@
       "droppedVersion": "2.0.3.3"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "AetherGotchi",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
@@ -9517,6 +9510,13 @@
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "GreetyGreeter",
@@ -11777,7 +11777,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.287",
-      "droppedVersion": "1.15.0.287"
+      "droppedVersion": "1.15.0.288"
     }
   ]
 }
