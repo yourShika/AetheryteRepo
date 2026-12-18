@@ -139,7 +139,7 @@
     "DownloadLinkInstall": "https://github.com/RenNagasaki/Echorama/releases/download/0.1.0.2/Echorama.zip",
     "DownloadLinkTesting": "https://github.com/RenNagasaki/Echorama/releases/download/0.1.0.2/Echorama.zip",
     "DownloadLinkUpdate": "https://github.com/RenNagasaki/Echorama/releases/download/0.1.0.2/Echorama.zip",
-    "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/Echorama/master/Echorama.png",
+    "IconUrl": "https://raw.githubusercontent.com/RenNagasaki/Echorama/main/Echorama.png",
     "IsHide": false,
     "IsTestingExclusive": false,
     "_SourceId": "rennagasaki-mydalamudplugins",
