@@ -2245,6 +2245,15 @@
       "enabled": true
     },
     {
+      "id": "h3ats1nk-dalamudplugins",
+      "name": "H3ATS1NK / DalamudPlugins",
+      "maintainer": "H3ATS1NK",
+      "url": "https://raw.githubusercontent.com/H3ATS1NK/DalamudPlugins/main/repo.json",
+      "category": "social",
+      "priority": 60,
+      "enabled": true
+    },
+    {
       "id": "haselnussbomber-dalamudplugins",
       "name": "Haselnussbomber / DalamudPlugins",
       "maintainer": "Haselnussbomber",
