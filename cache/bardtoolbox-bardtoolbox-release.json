@@ -1,14 +1,14 @@
 {
   "sourceId": "bardtoolbox-bardtoolbox-release",
   "url": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json",
-  "fetchedAt": "2026-11-23",
+  "fetchedAt": "2026-12-19",
   "count": 1,
   "plugins": [
     {
       "Author": "BardToolbox",
       "Name": "BardToolbox",
       "InternalName": "BardToolbox",
-      "AssemblyVersion": "3.1.0.1",
+      "AssemblyVersion": "3.1.1.0",
       "Description": "",
       "ApplicableVersion": "any",
       "RepoUrl": "https://discord.gg/h9Nt5NXZWz",
@@ -77,12 +77,12 @@
       "IsHide": false,
       "IsTestingExclusive": false,
       "DownloadCount": 62310,
-      "LastUpdate": "1792091327",
+      "LastUpdate": "1795388298",
       "DownloadLinkInstall": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/latest.zip",
-      "DownloadLinkTesting": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/testing.zip",
       "DownloadLinkUpdate": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/latest.zip",
-      "TestingAssemblyVersion": "3.1.0.0",
-      "TestingDalamudApiLevel": "15",
+      "TestingAssemblyVersion": "3.1.1.0",
+      "DownloadLinkTesting": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/plugins/BardToolbox/testing.zip",
+      "TestingDalamudApiLevel": 15,
       "_SourceId": "bardtoolbox-bardtoolbox-release",
       "_SourceName": "BardToolbox / BardToolbox-Release",
       "_SourceUrl": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json"

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T17:02:59.129Z",
-  "contentHash": "8dae1184b6874792",
+  "generatedAt": "2026-12-19T21:16:46.679Z",
+  "contentHash": "64e4103de05ad180",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -2460,7 +2460,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.2",
-      "droppedVersion": "7.5.8.21"
+      "droppedVersion": "7.5.8.22"
     },
     {
       "internalName": "CustomizePlus",
@@ -2718,7 +2718,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "3.1.0.1",
+      "keptVersion": "3.1.1.0",
       "droppedVersion": "1.2.3.0"
     },
     {
@@ -3471,18 +3471,18 @@
       "droppedVersion": "4.6.2.32"
     },
     {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.8",
-      "droppedVersion": "1.7.0.8"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
       "keptVersion": "0.3.0.0",
       "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "PandorasBox",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.7.0.8",
+      "droppedVersion": "1.7.0.8"
     },
     {
       "internalName": "LazyLoot",
@@ -3513,18 +3513,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
-    },
-    {
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Palantir",
@@ -4076,8 +4076,8 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "MEGA Repository",
-      "keptVersion": "3.1.0.1",
-      "droppedVersion": "3.1.0.1"
+      "keptVersion": "3.1.1.0",
+      "droppedVersion": "3.1.1.0"
     },
     {
       "internalName": "PuppetMaster",
@@ -5490,7 +5490,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.1.0.1",
+      "keptVersion": "3.1.1.0",
       "droppedVersion": "2.2.5.4"
     },
     {
@@ -9540,13 +9540,6 @@
       "droppedVersion": "2.2.0.1"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "IAmReady",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
@@ -9559,6 +9552,13 @@
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "XIVComboVX",
@@ -11426,7 +11426,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "3.1.0.1",
+      "keptVersion": "3.1.1.0",
       "droppedVersion": "2.2.5.4"
     },
     {
@@ -11735,7 +11735,7 @@
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.13",
-      "droppedVersion": "0.0.0.13"
+      "droppedVersion": "0.0.0.14"
     },
     {
       "internalName": "ICE",
