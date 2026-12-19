@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T05:10:00.723Z",
-  "contentHash": "7697b8322ef12513",
+  "generatedAt": "2026-12-19T12:03:13.578Z",
+  "contentHash": "b61486617de202e4",
   "totalPlugins": 655,
   "masterPlugins": 648,
   "currentApiLevel": 15,
@@ -3464,6 +3464,13 @@
       "droppedVersion": "2.2.0.13"
     },
     {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.32",
+      "droppedVersion": "4.6.2.32"
+    },
+    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3478,11 +3485,11 @@
       "droppedVersion": "1.7.0.8"
     },
     {
-      "internalName": "AutoRetainer",
+      "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.2.32"
+      "keptVersion": "15.756.3.64",
+      "droppedVersion": "15.756.3.64"
     },
     {
       "internalName": "LazyLoot",
@@ -3490,13 +3497,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.4.0.0",
       "droppedVersion": "5.4.0.0"
-    },
-    {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.64",
-      "droppedVersion": "15.756.3.64"
     },
     {
       "internalName": "YesAlready",
@@ -3513,11 +3513,11 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
+      "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Artisan",
@@ -3527,11 +3527,11 @@
       "droppedVersion": "5.0.4.0"
     },
     {
-      "internalName": "Palantir",
+      "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
+      "keptVersion": "2.2.4.0",
+      "droppedVersion": "2.2.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -4391,7 +4391,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.9",
+      "keptVersion": "6.1.1.10",
       "droppedVersion": "6.1.1.9"
     },
     {
@@ -5903,7 +5903,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "6.1.1.9",
+      "keptVersion": "6.1.1.10",
       "droppedVersion": "6.1.1.9"
     },
     {
@@ -8305,7 +8305,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.19"
+      "droppedVersion": "7.5.8.21"
     },
     {
       "internalName": "BossModReborn",
@@ -8361,7 +8361,7 @@
       "kept": "NightmareXIV",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "2.6.1.10",
-      "droppedVersion": "2.6.0.15"
+      "droppedVersion": "2.6.0.16"
     },
     {
       "internalName": "Lifestream",
@@ -8395,14 +8395,14 @@
       "internalName": "NyaDraw",
       "kept": "NiGuangOwO / DalamudPlugins",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.15.1.9",
+      "keptVersion": "1.15.1.10",
       "droppedVersion": "1.13.1.8"
     },
     {
       "internalName": "NyaDraw",
       "kept": "NiGuangOwO / DalamudPlugins",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.15.1.9",
+      "keptVersion": "1.15.1.10",
       "droppedVersion": "1.14.0.35"
     },
     {
@@ -9498,18 +9498,18 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "AetherGotchi",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.1.0.8",
-      "droppedVersion": "0.1.0.8"
-    },
-    {
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "2.0.0.6",
       "droppedVersion": "2.0.0.6"
+    },
+    {
+      "internalName": "AetherGotchi",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.1.0.8",
+      "droppedVersion": "0.1.0.8"
     },
     {
       "internalName": "ShoutRunner",
@@ -9526,18 +9526,18 @@
       "droppedVersion": "1.0.0.0"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "Burnout",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.0.1",
       "droppedVersion": "1.0.0.1"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "ActiveVenueFinder",
@@ -11434,7 +11434,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.287",
-      "droppedVersion": "1.15.0.287"
+      "droppedVersion": "1.15.0.288"
     },
     {
       "internalName": "MidiBard2",
