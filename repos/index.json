@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:16:46.679Z",
-  "contentHash": "64e4103de05ad180",
+  "generatedAt": "2026-12-19T23:54:51.941Z",
+  "contentHash": "08c8f697dac11c9f",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -3464,13 +3464,6 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.2.32"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3485,18 +3478,11 @@
       "droppedVersion": "1.7.0.8"
     },
     {
-      "internalName": "LazyLoot",
+      "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
-    },
-    {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.9.0",
-      "droppedVersion": "1.15.9.0"
+      "keptVersion": "4.6.2.32",
+      "droppedVersion": "4.6.2.32"
     },
     {
       "internalName": "Questionable",
@@ -3506,11 +3492,32 @@
       "droppedVersion": "15.756.3.64"
     },
     {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Saucy",
@@ -3525,13 +3532,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.4.0",
       "droppedVersion": "5.0.4.0"
-    },
-    {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -4454,7 +4454,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.16",
+      "keptVersion": "1.0.0.17",
       "droppedVersion": "1.0.0.16"
     },
     {
@@ -6197,7 +6197,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.16",
+      "keptVersion": "1.0.0.17",
       "droppedVersion": "1.0.0.16"
     },
     {
@@ -9498,18 +9498,18 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "AetherGotchi",
@@ -9695,9 +9695,9 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "MEGA Repository",
-      "dropped": "wah",
-      "keptVersion": "20.0.0.96",
+      "kept": "wah",
+      "dropped": "MEGA Repository",
+      "keptVersion": "20.0.0.97",
       "droppedVersion": "20.0.0.96"
     },
     {
