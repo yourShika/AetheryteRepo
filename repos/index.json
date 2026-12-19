@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T12:03:13.578Z",
-  "contentHash": "b61486617de202e4",
-  "totalPlugins": 655,
-  "masterPlugins": 648,
+  "generatedAt": "2026-12-19T17:02:59.129Z",
+  "contentHash": "8dae1184b6874792",
+  "totalPlugins": 653,
+  "masterPlugins": 646,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -2180,7 +2180,7 @@
       "name": "Pistachio-dev / DalamudPluginRepository",
       "url": "https://raw.githubusercontent.com/Pistachio-dev/DalamudPluginRepository/main/repo.json",
       "status": "ok",
-      "count": 12,
+      "count": 10,
       "note": null
     },
     {
@@ -2342,7 +2342,7 @@
       "name": "Glamour & Charakter",
       "emoji": "👗",
       "description": "Mods, Aussehen, Posing, Sync",
-      "count": 89,
+      "count": 88,
       "file": "repos/glamour.json"
     },
     {
@@ -2350,7 +2350,7 @@
       "name": "Kampf & Rotation",
       "emoji": "⚔️",
       "description": "Rotationen, Boss-Timeline, Combos, PvP",
-      "count": 75,
+      "count": 74,
       "file": "repos/combat.json"
     },
     {
@@ -3471,13 +3471,6 @@
       "droppedVersion": "4.6.2.32"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3485,11 +3478,11 @@
       "droppedVersion": "1.7.0.8"
     },
     {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.64",
-      "droppedVersion": "15.756.3.64"
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "LazyLoot",
@@ -3506,18 +3499,18 @@
       "droppedVersion": "1.15.9.0"
     },
     {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.64",
+      "droppedVersion": "15.756.3.64"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
-    },
-    {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Artisan",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -9225,18 +9225,18 @@
       "droppedVersion": "1.4.8"
     },
     {
-      "internalName": "AchManager",
-      "kept": "MEGA Repository",
-      "dropped": "SHOEGAZEssb DalamudPluginRepo",
-      "keptVersion": "1.7.0.0",
-      "droppedVersion": "1.7.0.0"
-    },
-    {
       "internalName": "Dagobert",
       "kept": "MEGA Repository",
       "dropped": "SHOEGAZEssb DalamudPluginRepo",
       "keptVersion": "1.15.1.0",
       "droppedVersion": "1.15.1.0"
+    },
+    {
+      "internalName": "AchManager",
+      "kept": "MEGA Repository",
+      "dropped": "SHOEGAZEssb DalamudPluginRepo",
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "SimpleCharacterSelectPlugin",
@@ -9505,18 +9505,18 @@
       "droppedVersion": "2.0.0.6"
     },
     {
-      "internalName": "AetherGotchi",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.1.0.8",
-      "droppedVersion": "0.1.0.8"
-    },
-    {
       "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "AetherGotchi",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.1.0.8",
+      "droppedVersion": "0.1.0.8"
     },
     {
       "internalName": "GreetyGreeter",
@@ -9533,18 +9533,18 @@
       "droppedVersion": "1.0.0.1"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "ActiveVenueFinder",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "2.2.0.1",
       "droppedVersion": "2.2.0.1"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "IAmReady",
@@ -9810,7 +9810,7 @@
       "kept": "NightmareXIV",
       "dropped": "zhouhuichen741/dalamud-plugins",
       "keptVersion": "2.6.1.10",
-      "droppedVersion": "2.6.0.14"
+      "droppedVersion": "2.6.0.15"
     },
     {
       "internalName": "PandorasBox",
@@ -9838,7 +9838,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
       "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.0.8"
+      "droppedVersion": "4.6.2.30"
     },
     {
       "internalName": "Saucy",
@@ -11021,7 +11021,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.3.1.39",
-      "droppedVersion": "3.3.1.39"
+      "droppedVersion": "3.4.0.0"
     },
     {
       "internalName": "FrenRider",
@@ -11049,7 +11049,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.35",
-      "droppedVersion": "3.0.0.35"
+      "droppedVersion": "3.0.0.36"
     },
     {
       "internalName": "HelloFellowHuman",
@@ -11133,7 +11133,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.10",
-      "droppedVersion": "2.1.0.10"
+      "droppedVersion": "2.1.0.11"
     },
     {
       "internalName": "dad",
@@ -11749,7 +11749,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "xivhub / pluginmaster",
       "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.2.101"
+      "droppedVersion": "5.0.3.100"
     },
     {
       "internalName": "RepeatBuy",

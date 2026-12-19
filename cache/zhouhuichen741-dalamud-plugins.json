@@ -1,7 +1,7 @@
 {
   "sourceId": "zhouhuichen741-dalamud-plugins",
   "url": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/repo.json",
-  "fetchedAt": "2026-12-18",
+  "fetchedAt": "2026-12-19",
   "count": 24,
   "plugins": [
     {
@@ -51,7 +51,7 @@
       "Author": "NightmareXIV",
       "Name": "Lifestream",
       "InternalName": "Lifestream",
-      "AssemblyVersion": "2.6.0.14",
+      "AssemblyVersion": "2.6.0.15",
       "Description": "- 一键传送至其他服务器或都市传送网目的地\n- 点击地图上的城内以太之晶即可传送",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/NightmareXIV/Lifestream",
@@ -264,8 +264,8 @@
       "Punchline": "在舒适的床上分配任务给你的雇员.",
       "Description": "在舒适的床上分配任务给你的雇员.",
       "InternalName": "AutoRetainer",
-      "AssemblyVersion": "4.6.0.8",
-      "TestingAssemblyVersion": "4.6.0.8",
+      "AssemblyVersion": "4.6.2.30",
+      "TestingAssemblyVersion": "4.6.2.30",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "DownloadLinkInstall": "https://raw.githubusercontent.com/zhouhuichen741/dalamud-plugins/master/plugins/AutoRetainer/AutoRetainer.zip",
