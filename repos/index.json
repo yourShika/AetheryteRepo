@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T04:58:31.472Z",
-  "contentHash": "1e41f7679b0c05b6",
+  "generatedAt": "2026-12-20T12:13:10.584Z",
+  "contentHash": "62b9bf4d49422e5a",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -2459,8 +2459,8 @@
       "internalName": "BossModReborn",
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
-      "keptVersion": "7.5.9.2",
-      "droppedVersion": "7.5.8.22"
+      "keptVersion": "7.5.9.4",
+      "droppedVersion": "7.5.8.32"
     },
     {
       "internalName": "CustomizePlus",
@@ -3464,13 +3464,6 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.8",
-      "droppedVersion": "1.7.0.8"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3485,11 +3478,18 @@
       "droppedVersion": "4.6.2.32"
     },
     {
-      "internalName": "Questionable",
+      "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
+      "keptVersion": "1.7.0.8",
+      "droppedVersion": "1.7.0.8"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "YesAlready",
@@ -3499,11 +3499,11 @@
       "droppedVersion": "1.15.9.0"
     },
     {
-      "internalName": "LazyLoot",
+      "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
     },
     {
       "internalName": "WrathCombo",
@@ -3825,14 +3825,14 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.25"
+      "droppedVersion": "7.5.8.26"
     },
     {
       "internalName": "BossModReborn",
       "kept": "MEGA Repository",
       "dropped": "44451516-ff14 / BossmodRebornCN",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.9.2"
+      "droppedVersion": "7.5.9.4"
     },
     {
       "internalName": "ActionTimelineReborn",
@@ -4391,7 +4391,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.10",
+      "keptVersion": "6.1.2.2",
       "droppedVersion": "6.1.1.10"
     },
     {
@@ -4629,7 +4629,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.6",
+      "keptVersion": "1.0.0.7",
       "droppedVersion": "1.0.0.6"
     },
     {
@@ -5903,7 +5903,7 @@
       "internalName": "DailyDutyBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "6.1.1.10",
+      "keptVersion": "6.1.2.2",
       "droppedVersion": "6.1.1.10"
     },
     {
@@ -6925,7 +6925,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.6",
+      "keptVersion": "1.0.0.7",
       "droppedVersion": "1.0.0.6"
     },
     {
@@ -8305,7 +8305,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.21"
+      "droppedVersion": "7.5.8.32"
     },
     {
       "internalName": "BossModReborn",
@@ -9498,18 +9498,18 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "ShoutRunner",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "3.1.0.2",
-      "droppedVersion": "3.1.0.2"
-    },
-    {
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "2.0.0.6",
       "droppedVersion": "2.0.0.6"
+    },
+    {
+      "internalName": "ShoutRunner",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "3.1.0.2",
+      "droppedVersion": "3.1.0.2"
     },
     {
       "internalName": "AetherGotchi",
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "Saru",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "1.0.3.5",
-      "droppedVersion": "1.0.3.5"
-    },
-    {
       "internalName": "ThrowCrapOut",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "0.6.0.7",
       "droppedVersion": "0.6.0.7"
+    },
+    {
+      "internalName": "Saru",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "1.0.3.5",
+      "droppedVersion": "1.0.3.5"
     },
     {
       "internalName": "XIVComboVX",
@@ -9852,7 +9852,7 @@
       "kept": "MEGA Repository",
       "dropped": "zhouhuichen741/dalamud-plugins",
       "keptVersion": "7.5.2.0",
-      "droppedVersion": "7.5.1.4"
+      "droppedVersion": "7.5.1.6"
     },
     {
       "internalName": "AutoJailMarker",

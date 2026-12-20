@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "count": 24,
   "plugins": [
     {
@@ -127,7 +127,7 @@
       "Name": "DailyDuty [Bees]",
       "Punchline": "Easily Track Daily and Weekly tasks",
       "Description": "Automatically track the completion status of many daily and weekly tasks",
-      "Changelog": "GC teleport will now use tickets when available\n\nLikely fixes clover weirdness in duty finder",
+      "Changelog": "Fix Masked Carnivale not being marked complete *as you complete them*.\nAdded additional logging to alert when this breaks again.\n\nSpeaking to the NPC and selecting \"Enter the Masked Carnivale\" resync's the module state.\n(This was working correctly, just noting it here for those that need it)",
       "TestingChangelog": "Minor fixes, this is expected to be the last testing-only update.\n\nPlease report any final issues to the discord.",
       "Tags": [
         "utility",
@@ -139,14 +139,14 @@
       ],
       "CategoryTags": null,
       "InternalName": "DailyDutyBees",
-      "AssemblyVersion": "6.1.1.10",
+      "AssemblyVersion": "6.1.2.2",
       "IsTestingExclusive": false,
       "RepoUrl": "https://github.com/MidoriKami/DailyDuty",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
       "DownloadCount": 69696969,
-      "LastUpdate": 1797634840,
+      "LastUpdate": 1797731294,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DailyDuty.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/DailyDuty.zip",
       "LoadPriority": 0,
