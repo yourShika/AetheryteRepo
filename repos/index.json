@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:20:17.430Z",
-  "contentHash": "d840a4a5353dad10",
+  "generatedAt": "2026-12-20T21:35:53.407Z",
+  "contentHash": "7ade98057b9247ec",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -2495,7 +2495,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.25"
+      "droppedVersion": "7.5.8.26"
     },
     {
       "internalName": "BossMod",
@@ -3188,7 +3188,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.25"
+      "droppedVersion": "7.5.8.26"
     },
     {
       "internalName": "AutoDuty",
@@ -3464,6 +3464,13 @@
       "droppedVersion": "2.2.0.13"
     },
     {
+      "internalName": "PandorasBox",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.7.0.10",
+      "droppedVersion": "1.7.0.10"
+    },
+    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3471,25 +3478,11 @@
       "droppedVersion": "0.2.4.2"
     },
     {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.8",
-      "droppedVersion": "1.7.0.8"
-    },
-    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "4.6.2.32",
       "droppedVersion": "4.6.2.32"
-    },
-    {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "YesAlready",
@@ -3506,6 +3499,13 @@
       "droppedVersion": "15.756.3.65"
     },
     {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3513,11 +3513,11 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
+      "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Palantir",
@@ -3527,11 +3527,11 @@
       "droppedVersion": "0.0.0.10"
     },
     {
-      "internalName": "Artisan",
+      "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
+      "keptVersion": "2.2.4.0",
+      "droppedVersion": "2.2.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -3853,7 +3853,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.25"
+      "droppedVersion": "7.5.8.26"
     },
     {
       "internalName": "RebornToolbox",
@@ -7086,7 +7086,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.7.0.8"
     },
     {
@@ -8416,21 +8416,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -8759,7 +8759,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "Saru",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "1.0.3.5",
-      "droppedVersion": "1.0.3.5"
-    },
-    {
       "internalName": "ThrowCrapOut",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "0.6.0.7",
       "droppedVersion": "0.6.0.7"
+    },
+    {
+      "internalName": "Saru",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "1.0.3.5",
+      "droppedVersion": "1.0.3.5"
     },
     {
       "internalName": "XIVComboVX",
@@ -9816,7 +9816,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "1.7.0.8",
+      "keptVersion": "1.7.0.10",
       "droppedVersion": "1.6.4.22"
     },
     {
