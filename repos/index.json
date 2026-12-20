@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T12:13:10.584Z",
-  "contentHash": "62b9bf4d49422e5a",
+  "generatedAt": "2026-12-20T17:20:17.430Z",
+  "contentHash": "d840a4a5353dad10",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -2460,7 +2460,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.4",
-      "droppedVersion": "7.5.8.32"
+      "droppedVersion": "7.5.8.33"
     },
     {
       "internalName": "CustomizePlus",
@@ -3075,7 +3075,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "decorwdyun / DalamudPlugins",
-      "keptVersion": "0.0.0.51",
+      "keptVersion": "0.0.0.52",
       "droppedVersion": "0.0.0.37"
     },
     {
@@ -3471,18 +3471,18 @@
       "droppedVersion": "0.2.4.2"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.2.32"
-    },
-    {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.8",
       "droppedVersion": "1.7.0.8"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.32",
+      "droppedVersion": "4.6.2.32"
     },
     {
       "internalName": "LazyLoot",
@@ -3513,6 +3513,13 @@
       "droppedVersion": "1.0.4.29"
     },
     {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.4.0",
+      "droppedVersion": "2.2.4.0"
+    },
+    {
       "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3525,13 +3532,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.4.0",
       "droppedVersion": "5.0.4.0"
-    },
-    {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -3775,8 +3775,8 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.51",
-      "droppedVersion": "0.0.0.51"
+      "keptVersion": "0.0.0.52",
+      "droppedVersion": "0.0.0.52"
     },
     {
       "internalName": "visland",
@@ -3825,7 +3825,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.26"
+      "droppedVersion": "7.5.8.27"
     },
     {
       "internalName": "BossModReborn",
@@ -7940,7 +7940,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.51",
+      "keptVersion": "0.0.0.52",
       "droppedVersion": "0.0.0.51"
     },
     {
@@ -8808,7 +8808,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.51",
+      "keptVersion": "0.0.0.52",
       "droppedVersion": "0.0.0.10"
     },
     {
@@ -9498,18 +9498,18 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "AetherGotchi",
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "XIVComboVX",
@@ -11014,7 +11014,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "0.0.0.14",
-      "droppedVersion": "0.0.0.13"
+      "droppedVersion": "0.0.0.14"
     },
     {
       "internalName": "BMRVariantLoader",
@@ -11028,7 +11028,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.1.0.44",
-      "droppedVersion": "4.1.0.44"
+      "droppedVersion": "4.1.0.46"
     },
     {
       "internalName": "LootGoblin",
@@ -11056,7 +11056,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.24",
-      "droppedVersion": "2.0.0.24"
+      "droppedVersion": "2.0.0.25"
     },
     {
       "internalName": "ChocoboColourized",
@@ -11077,7 +11077,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.0.0.3",
-      "droppedVersion": "4.0.0.3"
+      "droppedVersion": "4.0.0.4"
     },
     {
       "internalName": "dheacon",
@@ -11140,7 +11140,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.37",
-      "droppedVersion": "2.1.0.37"
+      "droppedVersion": "2.1.0.38"
     },
     {
       "internalName": "mom",
@@ -11161,7 +11161,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.4",
-      "droppedVersion": "2.1.0.4"
+      "droppedVersion": "2.1.0.5"
     },
     {
       "internalName": "WigglyQuest",
@@ -11777,7 +11777,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.288",
-      "droppedVersion": "1.15.0.288"
+      "droppedVersion": "1.15.0.289"
     }
   ]
 }
