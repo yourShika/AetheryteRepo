@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:35:53.407Z",
-  "contentHash": "7ade98057b9247ec",
+  "generatedAt": "2026-12-21T05:38:29.110Z",
+  "contentHash": "78823338b093c97a",
   "totalPlugins": 653,
   "masterPlugins": 646,
   "currentApiLevel": 15,
@@ -2460,7 +2460,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.4",
-      "droppedVersion": "7.5.8.33"
+      "droppedVersion": "7.5.8.34"
     },
     {
       "internalName": "CustomizePlus",
@@ -2704,7 +2704,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "4.6.2.32",
+      "keptVersion": "4.6.2.37",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -3464,13 +3464,6 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "PandorasBox",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.10",
-      "droppedVersion": "1.7.0.10"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3481,8 +3474,15 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.2.32"
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
+    },
+    {
+      "internalName": "PandorasBox",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.7.0.10",
+      "droppedVersion": "1.7.0.10"
     },
     {
       "internalName": "YesAlready",
@@ -3492,18 +3492,18 @@
       "droppedVersion": "1.15.9.0"
     },
     {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
-    },
-    {
       "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.4.0.0",
       "droppedVersion": "5.4.0.0"
+    },
+    {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
     },
     {
       "internalName": "WrathCombo",
@@ -3670,8 +3670,8 @@
       "internalName": "Battlevest",
       "kept": "NightmareXIV",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.2.3",
-      "droppedVersion": "1.0.2.3"
+      "keptVersion": "1.0.2.8",
+      "droppedVersion": "1.0.2.8"
     },
     {
       "internalName": "Stylist",
@@ -3825,7 +3825,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.27"
+      "droppedVersion": "7.5.8.28"
     },
     {
       "internalName": "BossModReborn",
@@ -4392,7 +4392,7 @@
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
       "keptVersion": "6.1.2.2",
-      "droppedVersion": "6.1.1.10"
+      "droppedVersion": "6.1.2.2"
     },
     {
       "internalName": "Dancy",
@@ -4517,8 +4517,8 @@
       "internalName": "HonorificBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.7.5.1",
-      "droppedVersion": "1.7.5.1"
+      "keptVersion": "1.7.5.2",
+      "droppedVersion": "1.7.5.2"
     },
     {
       "internalName": "HOutfits",
@@ -4630,7 +4630,7 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.0.7",
-      "droppedVersion": "1.0.0.6"
+      "droppedVersion": "1.0.0.7"
     },
     {
       "internalName": "NaelPlugin",
@@ -5378,8 +5378,8 @@
       "internalName": "AutoMakeTimeline",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.3",
-      "droppedVersion": "1.0.0.3"
+      "keptVersion": "1.0.0.4",
+      "droppedVersion": "1.0.0.4"
     },
     {
       "internalName": "Automaton",
@@ -5420,8 +5420,8 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.6.2.32",
-      "droppedVersion": "4.6.2.32"
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
     },
     {
       "internalName": "AutoSeller",
@@ -5511,8 +5511,8 @@
       "internalName": "Battlevest",
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.2.3",
-      "droppedVersion": "1.0.2.3"
+      "keptVersion": "1.0.2.8",
+      "droppedVersion": "1.0.2.8"
     },
     {
       "internalName": "BDTHPlugin",
@@ -5889,8 +5889,8 @@
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.37",
-      "droppedVersion": "2.1.0.37"
+      "keptVersion": "2.1.0.38",
+      "droppedVersion": "2.1.0.38"
     },
     {
       "internalName": "Dagobert",
@@ -5904,7 +5904,7 @@
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "6.1.2.2",
-      "droppedVersion": "6.1.1.10"
+      "droppedVersion": "6.1.2.2"
     },
     {
       "internalName": "Dalamud.LoadingImage2",
@@ -5924,8 +5924,8 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.4",
-      "droppedVersion": "2.1.0.4"
+      "keptVersion": "2.1.0.5",
+      "droppedVersion": "2.1.0.5"
     },
     {
       "internalName": "Deliveroo",
@@ -6015,8 +6015,8 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.3",
-      "droppedVersion": "4.0.0.3"
+      "keptVersion": "4.0.0.4",
+      "droppedVersion": "4.0.0.4"
     },
     {
       "internalName": "Dropbox",
@@ -6148,8 +6148,8 @@
       "internalName": "FrenRider",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.1.0.44",
-      "droppedVersion": "4.1.0.44"
+      "keptVersion": "4.1.0.46",
+      "droppedVersion": "4.1.0.46"
     },
     {
       "internalName": "FullCopyHudLayout",
@@ -6191,7 +6191,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.25"
+      "droppedVersion": "7.5.8.26"
     },
     {
       "internalName": "GatherChill",
@@ -6358,8 +6358,8 @@
       "internalName": "HelloFellowHuman",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.24",
-      "droppedVersion": "2.0.0.24"
+      "keptVersion": "2.0.0.25",
+      "droppedVersion": "2.0.0.25"
     },
     {
       "internalName": "Henchman",
@@ -6386,8 +6386,8 @@
       "internalName": "HonorificBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.7.5.1",
-      "droppedVersion": "1.7.5.1"
+      "keptVersion": "1.7.5.2",
+      "droppedVersion": "1.7.5.2"
     },
     {
       "internalName": "Hooky",
@@ -6926,7 +6926,7 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.7",
-      "droppedVersion": "1.0.0.6"
+      "droppedVersion": "1.0.0.7"
     },
     {
       "internalName": "mom",
@@ -7087,7 +7087,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.7.0.10",
-      "droppedVersion": "1.7.0.8"
+      "droppedVersion": "1.7.0.10"
     },
     {
       "internalName": "PartyFinderEx",
@@ -7941,7 +7941,7 @@
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.0.0.52",
-      "droppedVersion": "0.0.0.51"
+      "droppedVersion": "0.0.0.52"
     },
     {
       "internalName": "wahbuttons",
@@ -7961,8 +7961,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "20.0.0.98",
-      "droppedVersion": "20.0.0.98"
+      "keptVersion": "20.0.0.100",
+      "droppedVersion": "20.0.0.100"
     },
     {
       "internalName": "wahventory",
@@ -8045,8 +8045,8 @@
       "internalName": "XAZod",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.14",
-      "droppedVersion": "0.0.0.14"
+      "keptVersion": "0.0.0.15",
+      "droppedVersion": "0.0.0.15"
     },
     {
       "internalName": "XIVAICompanion",
@@ -8248,8 +8248,8 @@
       "internalName": "Battlevest",
       "kept": "NightmareXIV",
       "dropped": "NightmareXIV / Eternita-S alt repo",
-      "keptVersion": "1.0.2.3",
-      "droppedVersion": "1.0.2.3"
+      "keptVersion": "1.0.2.8",
+      "droppedVersion": "1.0.2.8"
     },
     {
       "internalName": "Stylist",
@@ -8486,7 +8486,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "4.6.2.32",
+      "keptVersion": "4.6.2.37",
       "droppedVersion": "4.4.3.9"
     },
     {
@@ -8500,7 +8500,7 @@
       "internalName": "Battlevest",
       "kept": "NightmareXIV",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.0.2.3",
+      "keptVersion": "1.0.2.8",
       "droppedVersion": "1.0.1.5"
     },
     {
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "XIVComboVX",
@@ -9697,8 +9697,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "wah",
-      "keptVersion": "20.0.0.98",
-      "droppedVersion": "20.0.0.98"
+      "keptVersion": "20.0.0.100",
+      "droppedVersion": "20.0.0.100"
     },
     {
       "internalName": "wahbuttons",
@@ -9837,7 +9837,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "4.6.2.32",
+      "keptVersion": "4.6.2.37",
       "droppedVersion": "4.6.2.30"
     },
     {
@@ -10943,7 +10943,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "4.6.2.32",
+      "keptVersion": "4.6.2.37",
       "droppedVersion": "4.5.1.13"
     },
     {
@@ -11013,7 +11013,7 @@
       "internalName": "XAZod",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "0.0.0.14",
+      "keptVersion": "0.0.0.15",
       "droppedVersion": "0.0.0.14"
     },
     {
@@ -11027,7 +11027,7 @@
       "internalName": "FrenRider",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "4.1.0.44",
+      "keptVersion": "4.1.0.46",
       "droppedVersion": "4.1.0.46"
     },
     {
@@ -11055,7 +11055,7 @@
       "internalName": "HelloFellowHuman",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.0.0.24",
+      "keptVersion": "2.0.0.25",
       "droppedVersion": "2.0.0.25"
     },
     {
@@ -11076,7 +11076,7 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "4.0.0.3",
+      "keptVersion": "4.0.0.4",
       "droppedVersion": "4.0.0.4"
     },
     {
@@ -11139,7 +11139,7 @@
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.37",
+      "keptVersion": "2.1.0.38",
       "droppedVersion": "2.1.0.38"
     },
     {
@@ -11160,7 +11160,7 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.4",
+      "keptVersion": "2.1.0.5",
       "droppedVersion": "2.1.0.5"
     },
     {
@@ -11734,8 +11734,8 @@
       "internalName": "XAZod",
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
-      "keptVersion": "0.0.0.14",
-      "droppedVersion": "0.0.0.14"
+      "keptVersion": "0.0.0.15",
+      "droppedVersion": "0.0.0.15"
     },
     {
       "internalName": "ICE",
@@ -11777,7 +11777,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.288",
-      "droppedVersion": "1.15.0.289"
+      "droppedVersion": "1.15.0.290"
     }
   ]
 }
