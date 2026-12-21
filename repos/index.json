@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T05:38:29.110Z",
-  "contentHash": "78823338b093c97a",
-  "totalPlugins": 653,
-  "masterPlugins": 646,
+  "generatedAt": "2026-12-21T15:16:35.888Z",
+  "contentHash": "d386b7f5f6980bf4",
+  "totalPlugins": 654,
+  "masterPlugins": 647,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -1580,7 +1580,7 @@
       "name": "Valiice DalamudPluginRepo",
       "url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "note": null
     },
     {
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 164,
+      "count": 165,
       "file": "repos/qol.json"
     },
     {
@@ -3194,8 +3194,8 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "eScape",
-      "keptVersion": "0.0.0.407",
-      "droppedVersion": "0.0.0.407"
+      "keptVersion": "0.0.0.408",
+      "droppedVersion": "0.0.0.408"
     },
     {
       "internalName": "Brio",
@@ -3464,13 +3464,6 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3483,6 +3476,20 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.10",
       "droppedVersion": "1.7.0.10"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
     },
     {
       "internalName": "YesAlready",
@@ -3499,25 +3506,11 @@
       "droppedVersion": "5.4.0.0"
     },
     {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
-    },
-    {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Palantir",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -4202,7 +4202,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.407",
+      "keptVersion": "0.0.0.408",
       "droppedVersion": "0.0.0.407"
     },
     {
@@ -4335,7 +4335,7 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.6.0.0",
+      "keptVersion": "1.6.1.0",
       "droppedVersion": "1.6.0.0"
     },
     {
@@ -5294,7 +5294,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.407",
+      "keptVersion": "0.0.0.408",
       "droppedVersion": "0.0.0.407"
     },
     {
@@ -5686,7 +5686,7 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.0.0",
+      "keptVersion": "1.6.1.0",
       "droppedVersion": "1.6.0.0"
     },
     {
@@ -8305,7 +8305,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.32"
+      "droppedVersion": "7.5.8.34"
     },
     {
       "internalName": "BossModReborn",
@@ -8340,7 +8340,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.3.3.3"
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "LazyLoot",
@@ -8472,7 +8472,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.407",
+      "keptVersion": "0.0.0.408",
       "droppedVersion": "0.0.0.182"
     },
     {
@@ -9498,11 +9498,11 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "ShoutRunner",
+      "internalName": "AetherGotchi",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
-      "keptVersion": "3.1.0.2",
-      "droppedVersion": "3.1.0.2"
+      "keptVersion": "0.1.0.8",
+      "droppedVersion": "0.1.0.8"
     },
     {
       "internalName": "BlackJackButtler",
@@ -9512,11 +9512,11 @@
       "droppedVersion": "2.0.0.6"
     },
     {
-      "internalName": "AetherGotchi",
+      "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
-      "keptVersion": "0.1.0.8",
-      "droppedVersion": "0.1.0.8"
+      "keptVersion": "3.1.0.2",
+      "droppedVersion": "3.1.0.2"
     },
     {
       "internalName": "GreetyGreeter",
@@ -9533,13 +9533,6 @@
       "droppedVersion": "1.0.0.1"
     },
     {
-      "internalName": "ActiveVenueFinder",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.2.0.1",
-      "droppedVersion": "2.2.0.1"
-    },
-    {
       "internalName": "IAmReady",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
@@ -9547,11 +9540,11 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "Saru",
+      "internalName": "ActiveVenueFinder",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
-      "keptVersion": "1.0.3.5",
-      "droppedVersion": "1.0.3.5"
+      "keptVersion": "2.2.0.1",
+      "droppedVersion": "2.2.0.1"
     },
     {
       "internalName": "ThrowCrapOut",
@@ -9559,6 +9552,13 @@
       "dropped": "Vali's Repo",
       "keptVersion": "0.6.0.7",
       "droppedVersion": "0.6.0.7"
+    },
+    {
+      "internalName": "Saru",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "1.0.3.5",
+      "droppedVersion": "1.0.3.5"
     },
     {
       "internalName": "XIVComboVX",
@@ -9695,9 +9695,9 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "MEGA Repository",
-      "dropped": "wah",
-      "keptVersion": "20.0.0.100",
+      "kept": "wah",
+      "dropped": "MEGA Repository",
+      "keptVersion": "20.0.0.101",
       "droppedVersion": "20.0.0.100"
     },
     {
@@ -10194,8 +10194,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "BoxuChan / Hako",
-      "keptVersion": "1.6.0.0",
-      "droppedVersion": "1.6.0.0"
+      "keptVersion": "1.6.1.0",
+      "droppedVersion": "1.6.1.0"
     },
     {
       "internalName": "Resonant",
@@ -11265,7 +11265,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "0.0.0.407",
+      "keptVersion": "0.0.0.408",
       "droppedVersion": "0.0.0.307"
     },
     {
@@ -11434,7 +11434,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.288",
-      "droppedVersion": "1.15.0.288"
+      "droppedVersion": "1.15.0.290"
     },
     {
       "internalName": "MidiBard2",
