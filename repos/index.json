@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:44:39.836Z",
-  "contentHash": "8ef43e4022529679",
+  "generatedAt": "2026-12-22T23:04:54.586Z",
+  "contentHash": "8a31f2924244c69b",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -2495,7 +2495,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.28"
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "BossMod",
@@ -3188,13 +3188,13 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.28"
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "eScape",
-      "keptVersion": "0.0.0.408",
+      "keptVersion": "0.0.0.409",
       "droppedVersion": "0.0.0.408"
     },
     {
@@ -3464,18 +3464,18 @@
       "droppedVersion": "6.1.1.7"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.37",
-      "droppedVersion": "4.6.2.37"
-    },
-    {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.10",
       "droppedVersion": "1.7.0.10"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
     },
     {
       "internalName": "Marketbuddy",
@@ -3485,11 +3485,11 @@
       "droppedVersion": "0.2.4.2"
     },
     {
-      "internalName": "YesAlready",
+      "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.15.9.0",
-      "droppedVersion": "1.15.9.0"
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
     },
     {
       "internalName": "LazyLoot",
@@ -3499,11 +3499,11 @@
       "droppedVersion": "5.4.0.0"
     },
     {
-      "internalName": "Questionable",
+      "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
     },
     {
       "internalName": "WrathCombo",
@@ -3853,7 +3853,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.28"
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "RebornToolbox",
@@ -4202,7 +4202,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.408",
+      "keptVersion": "0.0.0.409",
       "droppedVersion": "0.0.0.408"
     },
     {
@@ -5294,7 +5294,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.408",
+      "keptVersion": "0.0.0.409",
       "droppedVersion": "0.0.0.408"
     },
     {
@@ -8472,7 +8472,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.408",
+      "keptVersion": "0.0.0.409",
       "droppedVersion": "0.0.0.182"
     },
     {
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "XIVComboVX",
@@ -11265,7 +11265,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "0.0.0.408",
+      "keptVersion": "0.0.0.409",
       "droppedVersion": "0.0.0.307"
     },
     {
