@@ -1,7 +1,7 @@
 {
   "sourceId": "niguangowo-dalamudplugins",
   "url": "https://raw.githubusercontent.com/NiGuangOwO/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "count": 35,
   "plugins": [
     {
@@ -186,7 +186,7 @@
       ],
       "InternalName": "BossModReborn",
       "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-      "AssemblyVersion": "7.5.8.34",
+      "AssemblyVersion": "7.5.8.35",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -198,7 +198,7 @@
       "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
       "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
       "DownloadCount": 0,
-      "LastUpdate": "1797856929",
+      "LastUpdate": "1797940947",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "niguangowo-dalamudplugins",

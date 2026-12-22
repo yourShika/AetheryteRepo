@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "count": 24,
   "plugins": [
     {
@@ -660,21 +660,21 @@
       "Name": "VanillaPlus [Bees]",
       "Punchline": "A collection of various game modifications",
       "Description": "This plugin is primarily focused on various UI adjustments, behavior adjustments, and adding new native elements to the game",
-      "Changelog": "Cast Bar Countdown - Fixes issue where focus target was reading the wrong data",
-      "TestingChangelog": "KTK system changes to be more async friendly and to combine addon config entries into a single file.",
+      "Changelog": "\"Upgrades everyone! Upgrades!\" - Some dude idk.\n\nSignificant improvements to UI rendering library, ui interactions should be snappy and not result in any noticeable game stutters or pauses.\n\nRestructured the UI to be more user friendly with dropdowns instead of layered tab bars.\n\nAdded indicator to module names if they are new or haven't been seen before. The indicator goes away after viewing a modules information for more than a half second.\n(For existing users this indicator will appear on all modules that you don't have enabled)\n\nAdded a filter to the Status dropdown to show only \"Unseen\" modules.\n\n## Bug Fixes\n\nBigger Config Windows - Fixed certain ui elements getting moved by mistake\n\nEnhanced Ward Navigation - Fixed bug that prevented the Next button from being clickable when actually walking through zonethinggies. (Who even walks these days)\n\nRaise Duty Portal Nameplates - Reworked main logic to have the raising properly apply to all shortcut and exit objects.\n\nForced Cutscene Sounds - Added option to disable master volume on title screen (basically when not logged in)\n\n## Enhancements\n\nBetter Select String - Now allows pressing Shift + # to hotkey entries in indexes higher than 10.\n\nBetter Teleport Window - Now shows the selected aetheryte in the preview.\n\n## New Features\n\nAdded Better Retainer List - Adds numeric hotkeys next to retainer names to quick select them.\n\nAdded Market Undercut - A simplified more basic version of PennyPincher, after viewing historical listings, will automatically insert 1 gill less into the sell window numeric input. This will undercut HQ with HQ and NQ with NQ, this feature is not configurable nor will it be. If you need more advanced options use PennyPincher.\n\nAdded DoTHelper - Helps you keep track of your skills that apply dots but showing a countdown indicator showing how long your dot has remaining on the target. This system automatically learns which skills apply dots and will adapt automatically in evercold.\n\nAdded Bigger List Windows - Makes various windows that have lists in them bigger with a configurable additional height.",
+      "TestingChangelog": "New feature Bigger List Windows - makes various windows with lists in them bigger, if you have any requests for windows that were not included let me know in the discord. Or post a request on the github.\n\nSome DoTHelper fixes. (Looking at you BRD)",
       "Tags": [
         "ui"
       ],
       "CategoryTags": null,
       "InternalName": "VanillaPlusBees",
-      "AssemblyVersion": "1.4.5.13",
+      "AssemblyVersion": "1.4.7.3",
       "IsTestingExclusive": false,
       "RepoUrl": "https://github.com/MidoriKami/VanillaPlus",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
       "DownloadCount": 69696969,
-      "LastUpdate": 1793055940,
+      "LastUpdate": 1797903503,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/VanillaPlus.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/VanillaPlus.zip",
       "LoadPriority": 0,

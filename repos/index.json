@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T06:43:07.354Z",
-  "contentHash": "be087e1af06d1dc5",
+  "generatedAt": "2026-12-22T16:44:39.836Z",
+  "contentHash": "8ef43e4022529679",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -2460,7 +2460,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.4",
-      "droppedVersion": "7.5.8.34"
+      "droppedVersion": "7.5.8.35"
     },
     {
       "internalName": "CustomizePlus",
@@ -3075,7 +3075,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "decorwdyun / DalamudPlugins",
-      "keptVersion": "0.0.0.52",
+      "keptVersion": "0.0.0.53",
       "droppedVersion": "0.0.0.37"
     },
     {
@@ -3464,13 +3464,6 @@
       "droppedVersion": "6.1.1.7"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3483,6 +3476,20 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.10",
       "droppedVersion": "1.7.0.10"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
+    },
+    {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
     },
     {
       "internalName": "LazyLoot",
@@ -3499,13 +3506,6 @@
       "droppedVersion": "15.756.3.65"
     },
     {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.9.0",
-      "droppedVersion": "1.15.9.0"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3513,18 +3513,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
-    },
-    {
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "5.0.4.0",
       "droppedVersion": "5.0.4.0"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Saucy",
@@ -3775,8 +3775,8 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.52",
-      "droppedVersion": "0.0.0.52"
+      "keptVersion": "0.0.0.53",
+      "droppedVersion": "0.0.0.53"
     },
     {
       "internalName": "visland",
@@ -3873,8 +3873,8 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.6",
-      "droppedVersion": "7.5.8.6"
+      "keptVersion": "7.5.8.7",
+      "droppedVersion": "7.5.8.7"
     },
     {
       "internalName": "NoSillyReborn",
@@ -3908,8 +3908,8 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "69.241",
-      "droppedVersion": "69.241"
+      "keptVersion": "69.242",
+      "droppedVersion": "69.242"
     },
     {
       "internalName": "GlamourLog",
@@ -4629,7 +4629,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.8",
+      "keptVersion": "1.0.0.9",
       "droppedVersion": "1.0.0.8"
     },
     {
@@ -4804,7 +4804,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.5.13",
+      "keptVersion": "1.4.7.3",
       "droppedVersion": "1.4.5.13"
     },
     {
@@ -5385,7 +5385,7 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "69.241",
+      "keptVersion": "69.242",
       "droppedVersion": "69.241"
     },
     {
@@ -6925,7 +6925,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.8",
+      "keptVersion": "1.0.0.9",
       "droppedVersion": "1.0.0.8"
     },
     {
@@ -7107,7 +7107,7 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.6",
+      "keptVersion": "7.5.8.7",
       "droppedVersion": "7.5.8.6"
     },
     {
@@ -7835,7 +7835,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.5.13",
+      "keptVersion": "1.4.7.3",
       "droppedVersion": "1.4.5.13"
     },
     {
@@ -7940,7 +7940,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.52",
+      "keptVersion": "0.0.0.53",
       "droppedVersion": "0.0.0.52"
     },
     {
@@ -8305,7 +8305,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.34"
+      "droppedVersion": "7.5.8.35"
     },
     {
       "internalName": "BossModReborn",
@@ -8535,7 +8535,7 @@
       "internalName": "Automaton",
       "kept": "Croizat's Repo",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "69.241",
+      "keptVersion": "69.242",
       "droppedVersion": "69.55"
     },
     {
@@ -8808,7 +8808,7 @@
       "internalName": "vsatisfy",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.52",
+      "keptVersion": "0.0.0.53",
       "droppedVersion": "0.0.0.10"
     },
     {
@@ -9506,9 +9506,9 @@
     },
     {
       "internalName": "BlackJackButtler",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "2.0.0.6",
+      "kept": "Vali's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.0.2.0",
       "droppedVersion": "2.0.0.6"
     },
     {
@@ -11021,7 +11021,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.4.0.1",
-      "droppedVersion": "3.4.0.1"
+      "droppedVersion": "3.5.0.2"
     },
     {
       "internalName": "FrenRider",
@@ -11077,7 +11077,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.0.0.4",
-      "droppedVersion": "4.0.0.4"
+      "droppedVersion": "4.0.0.5"
     },
     {
       "internalName": "dheacon",
@@ -11133,7 +11133,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.11",
-      "droppedVersion": "2.1.0.11"
+      "droppedVersion": "2.2.0.0"
     },
     {
       "internalName": "dad",
@@ -11161,7 +11161,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.6",
-      "droppedVersion": "2.1.0.6"
+      "droppedVersion": "2.2.0.0"
     },
     {
       "internalName": "WigglyQuest",
@@ -11434,7 +11434,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.290",
-      "droppedVersion": "1.15.0.290"
+      "droppedVersion": "1.15.0.291"
     },
     {
       "internalName": "MidiBard2",

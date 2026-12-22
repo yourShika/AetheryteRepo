@@ -1,7 +1,7 @@
 {
   "sourceId": "pffxivtools-ffxiv-bard-plugins-linux",
   "url": "https://raw.githubusercontent.com/pffxivtools/ffxiv-bard-plugins-linux/main/pluginmaster.json",
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "count": 3,
   "plugins": [
     {
@@ -89,7 +89,7 @@
       "Author": "Zune",
       "Name": "Master Of Puppets",
       "InternalName": "MasterOfPuppets",
-      "AssemblyVersion": "1.15.0.290",
+      "AssemblyVersion": "1.15.0.291",
       "DalamudApiLevel": 15,
       "Punchline": "Gremlins Control Center",
       "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.",
@@ -101,10 +101,10 @@
       "IconUrl": "https://i.imgur.com/uFq8py7.png",
       "Changelog": "Fixed Weather: fixes the time and weather drawn on a client (Settings > Optimizations, /mop weather on|off|toggle, Commands toggle); time and weather are chosen in settings (default 06:00, Clear Skies). Do not use together with Weatherman. New Settings > Optimizations tab with Render Hack, VFX and Cam Hack. NPC Target Overlay: icon buttons to broadcast Interact With My Target and Move To My Target while targeting an NPC (Settings > Overlays).",
       "DownloadCount": 0,
-      "LastUpdate": "1797832493",
-      "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.290/MasterOfPuppets-1.15.0.290.zip",
-      "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.290/MasterOfPuppets-1.15.0.290.zip",
-      "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.290/MasterOfPuppets-1.15.0.290.zip",
+      "LastUpdate": "1797922262",
+      "DownloadLinkInstall": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.291/MasterOfPuppets-1.15.0.291.zip",
+      "DownloadLinkUpdate": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.291/MasterOfPuppets-1.15.0.291.zip",
+      "DownloadLinkTesting": "https://github.com/pffxivtools/ffxiv-bard-plugins-linux/releases/download/MasterOfPuppets-1.15.0.291/MasterOfPuppets-1.15.0.291.zip",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "pffxivtools-ffxiv-bard-plugins-linux",
