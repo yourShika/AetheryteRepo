@@ -1,7 +1,7 @@
 {
   "sourceId": "murakumo-jp-escape",
   "url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-22",
   "count": 13,
   "plugins": [
     {
@@ -352,12 +352,12 @@
       "Punchline": "Simplify Gathering and Fishing to the extreme.",
       "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
       "AcceptsFeedback": true,
-      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.26/latest.zip",
-      "AssemblyVersion": "7.5.8.26",
-      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.26/latest.zip",
+      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.28/latest.zip",
+      "AssemblyVersion": "7.5.8.28",
+      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.28/latest.zip",
       "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
       "TestingAssemblyVersion": "7.5.8.24",
-      "Changelog": "## What's Changed\r\n* Update RebornMaterial to fix dialog issue by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/705\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.25...7.5.8.26",
+      "Changelog": "## What's Changed\r\n* ja.json by @KouGithub2022 in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n## New Contributors\r\n* @KouGithub2022 made their first contribution in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/709\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.27...7.5.8.28",
       "IsHide": false,
       "_SourceId": "murakumo-jp-escape",
       "_SourceName": "eScape",
