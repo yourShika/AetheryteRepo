@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T23:04:54.586Z",
-  "contentHash": "8a31f2924244c69b",
+  "generatedAt": "2026-12-23T05:59:19.265Z",
+  "contentHash": "67e88e9311b59f87",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -2543,7 +2543,7 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "AtmoOmen / DalamudPlugins",
-      "keptVersion": "1.76.3.0",
+      "keptVersion": "1.76.4.0",
       "droppedVersion": "1.76.1.0"
     },
     {
@@ -3195,7 +3195,7 @@
       "kept": "erdelf",
       "dropped": "eScape",
       "keptVersion": "0.0.0.409",
-      "droppedVersion": "0.0.0.408"
+      "droppedVersion": "0.0.0.409"
     },
     {
       "internalName": "Brio",
@@ -3229,8 +3229,8 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber",
-      "keptVersion": "1.76.3.0",
-      "droppedVersion": "1.76.3.0"
+      "keptVersion": "1.76.4.0",
+      "droppedVersion": "1.76.4.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -3450,6 +3450,13 @@
       "droppedVersion": "1.0.1.11"
     },
     {
+      "internalName": "AutoHook",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "6.1.1.7",
+      "droppedVersion": "6.1.1.7"
+    },
+    {
       "internalName": "Avarice",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3457,11 +3464,11 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "AutoHook",
-      "kept": "Puni.sh (Ment)",
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.7",
-      "droppedVersion": "6.1.1.7"
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "PandorasBox",
@@ -3478,20 +3485,6 @@
       "droppedVersion": "4.6.2.37"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
-      "internalName": "Questionable",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
-    },
-    {
       "internalName": "LazyLoot",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3506,18 +3499,18 @@
       "droppedVersion": "1.15.9.0"
     },
     {
+      "internalName": "Questionable",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
-    },
-    {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Palantir",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Splatoon",
@@ -3754,8 +3754,8 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.76.3.0",
-      "droppedVersion": "1.76.3.0"
+      "keptVersion": "1.76.4.0",
+      "droppedVersion": "1.76.4.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -3825,7 +3825,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.28"
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "BossModReborn",
@@ -4203,7 +4203,7 @@
       "kept": "erdelf",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.409",
-      "droppedVersion": "0.0.0.408"
+      "droppedVersion": "0.0.0.409"
     },
     {
       "internalName": "AutoEmotion",
@@ -4216,7 +4216,7 @@
       "internalName": "AutoFateGrind",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.25.0.0",
+      "keptVersion": "2.26.0.1",
       "droppedVersion": "2.22.0.0"
     },
     {
@@ -4265,7 +4265,7 @@
       "internalName": "AutoPvpSeriesGrind",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.18.1.0",
+      "keptVersion": "2.19.0.0",
       "droppedVersion": "2.13.1.0"
     },
     {
@@ -4630,7 +4630,7 @@
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.0.9",
-      "droppedVersion": "1.0.0.8"
+      "droppedVersion": "1.0.0.9"
     },
     {
       "internalName": "NaelPlugin",
@@ -4805,7 +4805,7 @@
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
       "keptVersion": "1.4.7.3",
-      "droppedVersion": "1.4.5.13"
+      "droppedVersion": "1.4.7.3"
     },
     {
       "internalName": "VisibilityBees",
@@ -4823,9 +4823,9 @@
     },
     {
       "internalName": "XivVoices",
-      "kept": "bees-repo",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.6.0.8",
+      "kept": "MEGA Repository",
+      "dropped": "bees-repo",
+      "keptVersion": "1.6.0.9",
       "droppedVersion": "1.6.0.8"
     },
     {
@@ -5105,8 +5105,8 @@
       "internalName": "ADS",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.11",
-      "droppedVersion": "2.1.0.11"
+      "keptVersion": "2.2.0.0",
+      "droppedVersion": "2.2.0.0"
     },
     {
       "internalName": "Aetherfit",
@@ -5295,7 +5295,7 @@
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.0.0.409",
-      "droppedVersion": "0.0.0.408"
+      "droppedVersion": "0.0.0.409"
     },
     {
       "internalName": "AutoEmotion",
@@ -5308,8 +5308,8 @@
       "internalName": "AutoFateGrind",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.25.0.0",
-      "droppedVersion": "2.25.0.0"
+      "keptVersion": "2.26.0.1",
+      "droppedVersion": "2.26.0.1"
     },
     {
       "internalName": "AutoFrontline",
@@ -5386,7 +5386,7 @@
       "kept": "Croizat's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "69.242",
-      "droppedVersion": "69.241"
+      "droppedVersion": "69.242"
     },
     {
       "internalName": "AutoMinion",
@@ -5413,8 +5413,8 @@
       "internalName": "AutoPvpSeriesGrind",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.18.1.0",
-      "droppedVersion": "2.18.1.0"
+      "keptVersion": "2.19.0.0",
+      "droppedVersion": "2.19.0.0"
     },
     {
       "internalName": "AutoRetainer",
@@ -5560,15 +5560,15 @@
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "2.0.0.6"
+      "keptVersion": "2.0.2.0",
+      "droppedVersion": "2.0.2.0"
     },
     {
       "internalName": "BMRVariantLoader",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.4.0.1",
-      "droppedVersion": "3.4.0.1"
+      "keptVersion": "3.5.0.2",
+      "droppedVersion": "3.5.0.2"
     },
     {
       "internalName": "BOCCHI",
@@ -5924,8 +5924,8 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.1.0.6",
-      "droppedVersion": "2.1.0.6"
+      "keptVersion": "2.2.0.0",
+      "droppedVersion": "2.2.0.0"
     },
     {
       "internalName": "Deliveroo",
@@ -6015,8 +6015,8 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.4",
-      "droppedVersion": "4.0.0.4"
+      "keptVersion": "4.0.0.5",
+      "droppedVersion": "4.0.0.5"
     },
     {
       "internalName": "Dropbox",
@@ -6191,7 +6191,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.28"
+      "droppedVersion": "7.5.8.29"
     },
     {
       "internalName": "GatherChill",
@@ -6323,8 +6323,8 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.76.3.0",
-      "droppedVersion": "1.76.3.0"
+      "keptVersion": "1.76.4.0",
+      "droppedVersion": "1.76.4.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -6848,8 +6848,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.15.0.290",
-      "droppedVersion": "1.15.0.290"
+      "keptVersion": "1.15.0.291",
+      "droppedVersion": "1.15.0.291"
     },
     {
       "internalName": "Meddle.Plugin",
@@ -6926,7 +6926,7 @@
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.9",
-      "droppedVersion": "1.0.0.8"
+      "droppedVersion": "1.0.0.9"
     },
     {
       "internalName": "mom",
@@ -7108,7 +7108,7 @@
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "7.5.8.7",
-      "droppedVersion": "7.5.8.6"
+      "droppedVersion": "7.5.8.7"
     },
     {
       "internalName": "PatMeHonorific",
@@ -7836,7 +7836,7 @@
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.4.7.3",
-      "droppedVersion": "1.4.5.13"
+      "droppedVersion": "1.4.7.3"
     },
     {
       "internalName": "Veilay",
@@ -7941,7 +7941,7 @@
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.0.0.53",
-      "droppedVersion": "0.0.0.52"
+      "droppedVersion": "0.0.0.53"
     },
     {
       "internalName": "wahbuttons",
@@ -8106,10 +8106,10 @@
     },
     {
       "internalName": "XivVoices",
-      "kept": "bees-repo",
+      "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.0.8",
-      "droppedVersion": "1.6.0.8"
+      "keptVersion": "1.6.0.9",
+      "droppedVersion": "1.6.0.9"
     },
     {
       "internalName": "YesAlready",
@@ -9505,18 +9505,18 @@
       "droppedVersion": "0.1.0.8"
     },
     {
-      "internalName": "BlackJackButtler",
-      "kept": "Vali's Repo",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.0.2.0",
-      "droppedVersion": "2.0.0.6"
-    },
-    {
       "internalName": "ShoutRunner",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "3.1.0.2",
       "droppedVersion": "3.1.0.2"
+    },
+    {
+      "internalName": "BlackJackButtler",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "2.0.2.0",
+      "droppedVersion": "2.0.2.0"
     },
     {
       "internalName": "GreetyGreeter",
@@ -9786,10 +9786,10 @@
     },
     {
       "internalName": "XivVoices",
-      "kept": "bees-repo",
+      "kept": "MEGA Repository",
       "dropped": "XivVoices",
-      "keptVersion": "1.6.0.8",
-      "droppedVersion": "1.6.0.8"
+      "keptVersion": "1.6.0.9",
+      "droppedVersion": "1.6.0.9"
     },
     {
       "internalName": "MogHouseCompanion",
@@ -10747,8 +10747,8 @@
       "internalName": "HaselDebug",
       "kept": "bees-repo",
       "dropped": "Haselnussbomber / DalamudPlugins",
-      "keptVersion": "1.76.3.0",
-      "droppedVersion": "1.76.3.0"
+      "keptVersion": "1.76.4.0",
+      "droppedVersion": "1.76.4.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -11020,7 +11020,7 @@
       "internalName": "BMRVariantLoader",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "3.4.0.1",
+      "keptVersion": "3.5.0.2",
       "droppedVersion": "3.5.0.2"
     },
     {
@@ -11076,7 +11076,7 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "4.0.0.4",
+      "keptVersion": "4.0.0.5",
       "droppedVersion": "4.0.0.5"
     },
     {
@@ -11132,7 +11132,7 @@
       "internalName": "ADS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.11",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -11160,7 +11160,7 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.1.0.6",
+      "keptVersion": "2.2.0.0",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -11433,7 +11433,7 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "1.15.0.290",
+      "keptVersion": "1.15.0.291",
       "droppedVersion": "1.15.0.291"
     },
     {
@@ -11776,7 +11776,7 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.290",
+      "keptVersion": "1.15.0.291",
       "droppedVersion": "1.15.0.291"
     }
   ]
