@@ -1,7 +1,7 @@
 {
   "sourceId": "aemiliusxiv-dalamudplugins",
   "url": "https://raw.githubusercontent.com/AemiliusXIV/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-13",
+  "fetchedAt": "2026-12-23",
   "count": 5,
   "plugins": [
     {
@@ -9,7 +9,7 @@
       "Name": "Orchestrion Aria",
       "Punchline": "BGM replacement with local audio support",
       "Description": "Play and replace FFXIV background music. Supports local MP3/WAV files from your PC alongside all in-game tracks, with fade transitions and volume sync.\n\nOriginally by perchbird & Meli: https://github.com/perchbirdd/OrchestrionPlugin",
-      "Changelog": "Fixed a crash when playing a random song from a playlist that mixes your local\ntracks with game BGM. Picking random from a mixed playlist no longer throws.\n\nThe \"delete original after importing\" option now only shows when imports are set\nto copy into the plugin's storage. If you import a file by reference instead, that\noriginal is your only copy, so the option stays hidden and cannot remove it.",
+      "Changelog": "Deleting a song from the Local Library now asks first, and tells you if its file goes too.\n\"Delete original\" keeps a file that another song still uses.\n\nBoth cutscene settings work for replaced songs. Your replacement comes back after the\ncutscene. If you only stop replacements, a song you started yourself keeps playing.\n\nIf a song's file is missing, you now see that in chat and in the library. Playlists skip it,\nand deleting a local song takes it out of your playlists.\n\n[Save] in chat saves the song in that message, also when another one is playing by now.\nQuick Save can be hidden in Shirogane too. Picking another playlist for it switches off\nclearing, so a list you made yourself isn't emptied when you exit.\n\nImporting shows which files were skipped and why, and a folder that can't be opened no\nlonger stops the rest.\n\nAlso fixed: the player window broke while a playlist played one of your own files, your own\nreplacement could stop halfway a song, and \"Now playing None\" still showed up in chat.\nReplaced music now stops when you switch the plugin off.",
       "Tags": [
         "music",
         "bgm",
@@ -19,7 +19,7 @@
         "Audio"
       ],
       "InternalName": "orchestrionaria",
-      "AssemblyVersion": "2.3.0.4",
+      "AssemblyVersion": "2.3.1.0",
       "RepoUrl": "https://github.com/AemiliusXIV/OrchestrionPlugin",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
