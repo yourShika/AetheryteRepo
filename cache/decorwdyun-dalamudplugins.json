@@ -1,7 +1,7 @@
 {
   "sourceId": "decorwdyun-dalamudplugins",
   "url": "https://raw.githubusercontent.com/decorwdyun/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-13",
+  "fetchedAt": "2026-12-24",
   "count": 6,
   "plugins": [
     {
@@ -20,12 +20,13 @@
         "招募过滤",
         "黑名单"
       ],
+      "Changelog": "- 修正与最新版橙月/DR的兼容性问题",
       "DalamudApiLevel": 15,
       "LastUpdate": 1796128884,
       "DownloadCount": 421221,
-      "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
-      "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.1/latest.zip",
-      "AssemblyVersion": "1.6.0.1",
+      "DownloadLinkInstall": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.2/latest.zip",
+      "DownloadLinkUpdate": "https://github.com/decorwdyun/PFRadar/releases/download/1.6.0.2/latest.zip",
+      "AssemblyVersion": "1.6.0.2",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "decorwdyun-dalamudplugins",
