@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T10:20:02.137Z",
-  "contentHash": "446b4bbe39063271",
-  "totalPlugins": 654,
-  "masterPlugins": 647,
+  "generatedAt": "2026-12-24T18:43:52.539Z",
+  "contentHash": "70b2eda61241007d",
+  "totalPlugins": 655,
+  "masterPlugins": 648,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -1916,7 +1916,7 @@
       "name": "exatrines / DalamudPlugins",
       "url": "https://raw.githubusercontent.com/exatrines/DalamudPlugins/main/pluginmaster.json",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "note": null
     },
     {
@@ -2350,7 +2350,7 @@
       "name": "Kampf & Rotation",
       "emoji": "⚔️",
       "description": "Rotationen, Boss-Timeline, Combos, PvP",
-      "count": 74,
+      "count": 75,
       "file": "repos/combat.json"
     },
     {
@@ -2718,7 +2718,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "3.1.1.0",
+      "keptVersion": "3.1.1.1",
       "droppedVersion": "1.2.3.0"
     },
     {
@@ -3464,13 +3464,6 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.37",
-      "droppedVersion": "4.6.2.37"
-    },
-    {
       "internalName": "Marketbuddy",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
@@ -3483,6 +3476,20 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.7.0.10",
       "droppedVersion": "1.7.0.10"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "YesAlready",
@@ -3499,25 +3506,11 @@
       "droppedVersion": "15.756.3.65"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
-    },
-    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.4.29",
       "droppedVersion": "1.0.4.29"
-    },
-    {
-      "internalName": "Palantir",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.10",
-      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Artisan",
@@ -3532,6 +3525,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Palantir",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.10",
+      "droppedVersion": "0.0.0.10"
     },
     {
       "internalName": "Splatoon",
@@ -4076,8 +4076,8 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "MEGA Repository",
-      "keptVersion": "3.1.1.0",
-      "droppedVersion": "3.1.1.0"
+      "keptVersion": "3.1.1.1",
+      "droppedVersion": "3.1.1.1"
     },
     {
       "internalName": "PuppetMaster",
@@ -4111,8 +4111,8 @@
       "internalName": "TimeMemoriaV3",
       "kept": "LegendsOfTheGame / TimeMemoriaV3",
       "dropped": "MEGA Repository",
-      "keptVersion": "3.17.1.15",
-      "droppedVersion": "3.17.1.15"
+      "keptVersion": "3.17.2.15",
+      "droppedVersion": "3.17.2.15"
     },
     {
       "internalName": "Snowcloak",
@@ -4699,7 +4699,7 @@
       "internalName": "QuickTransfer",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.0",
+      "keptVersion": "2.2.0.1",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -5490,7 +5490,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.1.1.0",
+      "keptVersion": "3.1.1.1",
       "droppedVersion": "2.2.5.4"
     },
     {
@@ -7303,7 +7303,7 @@
       "internalName": "QuickTransfer",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.0.0",
+      "keptVersion": "2.2.0.1",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -7751,7 +7751,7 @@
       "internalName": "TimeMemoriaV3",
       "kept": "LegendsOfTheGame / TimeMemoriaV3",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.17.1.15",
+      "keptVersion": "3.17.2.15",
       "droppedVersion": "3.17.1.15"
     },
     {
@@ -9646,9 +9646,9 @@
     },
     {
       "internalName": "VIWI",
-      "kept": "MEGA Repository",
-      "dropped": "Vera's Repo",
-      "keptVersion": "0.0.0.65",
+      "kept": "Vera's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.67",
       "droppedVersion": "0.0.0.65"
     },
     {
@@ -11000,7 +11000,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "0.0.0.79",
-      "droppedVersion": "0.0.0.78"
+      "droppedVersion": "0.0.0.79"
     },
     {
       "internalName": "XAHudNavigator",
@@ -11021,7 +11021,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.5.0.3",
-      "droppedVersion": "3.5.0.3"
+      "droppedVersion": "3.5.0.4"
     },
     {
       "internalName": "FrenRider",
@@ -11182,7 +11182,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.1.38.0",
-      "droppedVersion": "1.1.38.0"
+      "droppedVersion": "1.1.39.0"
     },
     {
       "internalName": "BozjaSuite",
@@ -11426,7 +11426,7 @@
       "internalName": "BardToolbox",
       "kept": "BardToolbox / BardToolbox-Release",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "3.1.1.0",
+      "keptVersion": "3.1.1.1",
       "droppedVersion": "2.2.5.4"
     },
     {
