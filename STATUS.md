@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-23 20:41 UTC**
+Zuletzt aktualisiert: **2026-12-24 01:28 UTC**
 
 - Plugins im Master-Feed: **647**
 - Plugins insgesamt (inkl. 18+): **654**
@@ -475,14 +475,14 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Avarice` | Puni.sh (Ment) `2.2.0.13` | MEGA Repository `2.2.0.13` |
 | `AutoHook` | Puni.sh (Ment) `6.1.1.7` | MEGA Repository `6.1.1.7` |
 | `PandorasBox` | Puni.sh (Ment) `1.7.0.10` | MEGA Repository `1.7.0.10` |
-| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `AutoRetainer` | Puni.sh (Ment) `4.6.2.37` | MEGA Repository `4.6.2.37` |
-| `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | MEGA Repository `5.4.0.0` |
+| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `YesAlready` | Puni.sh (Ment) `1.15.9.0` | MEGA Repository `1.15.9.0` |
+| `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | MEGA Repository `5.4.0.0` |
 | `Questionable` | Puni.sh (Ment) `15.756.3.65` | MEGA Repository `15.756.3.65` |
 | `WrathCombo` | Puni.sh (Ment) `1.0.4.29` | MEGA Repository `1.0.4.29` |
-| `Saucy` | Puni.sh (Ment) `2.2.4.0` | MEGA Repository `2.2.4.0` |
 | `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
+| `Saucy` | Puni.sh (Ment) `2.2.4.0` | MEGA Repository `2.2.4.0` |
 | `Artisan` | Puni.sh (Ment) `5.0.4.0` | MEGA Repository `5.0.4.0` |
 | `Splatoon` | Puni.sh (Ment) `3.9.2.34` | MEGA Repository `3.9.2.34` |
 | `XIVComboExpanded` | daemitus MyDalamudPlugins `2.0.6.3` | MEGA Repository `2.0.6.3` |
@@ -525,7 +525,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `vfallguy` | Veyn (BossMod) `0.0.0.13` | MEGA Repository `0.0.0.13` |
 | `vnavmesh` | Veyn (BossMod) `1.2.3.15` | MEGA Repository `1.2.3.15` |
 | `MBT` | Herculezz's Repo `0.0.0.16` | MEGA Repository `0.0.0.16` |
-| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.29` |
+| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.30` |
 | `BossModReborn` | MEGA Repository `99.0.1.0` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` |
 | `ActionTimelineReborn` | CombatReborn `7.5.8.4` | MEGA Repository `7.5.8.4` |
 | `EasyZoomReborn` | CombatReborn `7.5.0.3` | MEGA Repository `7.5.0.3` |
@@ -1653,7 +1653,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Questionable` | Puni.sh (Ment) `15.756.3.65` | WigglyCorp / DalamudPlugins `99.0.0.0` |
 | `AethertekPluginManager` | MEGA Repository `0.0.0.8` | xa-io / MyDalamudPlugins `0.0.0.8` |
 | `XADatabase` | MEGA Repository `0.0.0.51` | xa-io / MyDalamudPlugins `0.0.0.51` |
-| `XASlave` | MEGA Repository `0.0.0.78` | xa-io / MyDalamudPlugins `0.0.0.78` |
+| `XASlave` | MEGA Repository `0.0.0.78` | xa-io / MyDalamudPlugins `0.0.0.79` |
 | `XAHudNavigator` | MEGA Repository `0.0.0.12` | xa-io / MyDalamudPlugins `0.0.0.12` |
 | `XAZod` | MEGA Repository `0.0.0.15` | xa-io / MyDalamudPlugins `0.0.0.15` |
 | `ICE` | ICE (Island Sanctuary) `1.0.0.8` | xivhub / pluginmaster `1.0.0.7` |
@@ -1661,6 +1661,6 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `RepeatBuy` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
 | `Restocker` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
 | `GilDelta` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
-| `MasterOfPuppets` | MEGA Repository `1.15.0.291` | zunetrix / DalamudPlugins `1.15.0.291` |
+| `MasterOfPuppets` | MEGA Repository `1.15.0.291` | zunetrix / DalamudPlugins `1.15.0.292` |
 
 <sub>Automatisch erzeugt von `scripts/aggregate.mjs` – nicht von Hand bearbeiten.</sub>

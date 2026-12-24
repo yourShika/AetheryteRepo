@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T20:41:02.140Z",
-  "contentHash": "54cc29dcd2127d52",
+  "generatedAt": "2026-12-24T01:28:04.903Z",
+  "contentHash": "4dd536c9429743d1",
   "totalPlugins": 654,
   "masterPlugins": 647,
   "currentApiLevel": 15,
@@ -3471,13 +3471,6 @@
       "droppedVersion": "1.7.0.10"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
-    },
-    {
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3485,11 +3478,11 @@
       "droppedVersion": "4.6.2.37"
     },
     {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "YesAlready",
@@ -3497,6 +3490,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.15.9.0",
       "droppedVersion": "1.15.9.0"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
     },
     {
       "internalName": "Questionable",
@@ -3513,18 +3513,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
-    },
-    {
       "internalName": "Palantir",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
+    },
+    {
+      "internalName": "Saucy",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.4.0",
+      "droppedVersion": "2.2.4.0"
     },
     {
       "internalName": "Artisan",
@@ -3825,7 +3825,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.29"
+      "droppedVersion": "7.5.8.30"
     },
     {
       "internalName": "BossModReborn",
@@ -11721,7 +11721,7 @@
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.78",
-      "droppedVersion": "0.0.0.78"
+      "droppedVersion": "0.0.0.79"
     },
     {
       "internalName": "XAHudNavigator",
@@ -11777,7 +11777,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.291",
-      "droppedVersion": "1.15.0.291"
+      "droppedVersion": "1.15.0.292"
     }
   ]
 }
