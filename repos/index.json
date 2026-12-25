@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T10:29:31.420Z",
-  "contentHash": "48bc8c4cb63fbe6d",
-  "totalPlugins": 655,
-  "masterPlugins": 648,
+  "generatedAt": "2026-12-25T18:43:15.923Z",
+  "contentHash": "5706b13cd950486c",
+  "totalPlugins": 656,
+  "masterPlugins": 649,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -499,9 +499,9 @@
       "id": "junie-774-craftinglist",
       "name": "CraftingList",
       "url": "https://raw.githubusercontent.com/Junie-774/CraftingList/main/CraftingList/repo.json",
-      "status": "stale",
+      "status": "ok",
       "count": 1,
-      "note": "HTTP 503 Backend.max_conn reached"
+      "note": null
     },
     {
       "id": "seventity7-createxiv",
@@ -1283,9 +1283,9 @@
       "id": "moralfiberffxiv-penumbrasort",
       "name": "PenumbraSort",
       "url": "https://raw.githubusercontent.com/moralfiberffxiv/PenumbraSort/main/repo.json",
-      "status": "ok",
+      "status": "stale",
       "count": 1,
-      "note": null
+      "note": "HTTP 503 Backend.max_conn reached"
     },
     {
       "id": "phenrei-dalamudplugins",
@@ -1580,7 +1580,7 @@
       "name": "Valiice DalamudPluginRepo",
       "url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "note": null
     },
     {
@@ -1627,9 +1627,9 @@
       "id": "wesbosch-rebuff",
       "name": "WesBosch ReBuff",
       "url": "https://raw.githubusercontent.com/WesBosch/ReBuff/main/repo.json",
-      "status": "stale",
+      "status": "ok",
       "count": 1,
-      "note": "HTTP 503 Backend.max_conn reached"
+      "note": null
     },
     {
       "id": "workingrobot-mydalamudplugins",
@@ -1915,9 +1915,9 @@
       "id": "exatrines-dalamudplugins",
       "name": "exatrines / DalamudPlugins",
       "url": "https://raw.githubusercontent.com/exatrines/DalamudPlugins/main/pluginmaster.json",
-      "status": "stale",
+      "status": "ok",
       "count": 11,
-      "note": "HTTP 503 Backend.max_conn reached"
+      "note": null
     },
     {
       "id": "fenk19-dalamudpluginrepo",
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 165,
+      "count": 166,
       "file": "repos/qol.json"
     },
     {
@@ -3443,39 +3443,18 @@
       "droppedVersion": "1.1.0.2"
     },
     {
-      "internalName": "Orbwalker",
+      "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.1.11",
-      "droppedVersion": "1.0.1.11"
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
-      "internalName": "Avarice",
+      "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.0.13",
-      "droppedVersion": "2.2.0.13"
-    },
-    {
-      "internalName": "AutoHook",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "6.1.1.7",
-      "droppedVersion": "6.1.1.7"
-    },
-    {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.37",
-      "droppedVersion": "4.6.2.37"
-    },
-    {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
+      "keptVersion": "2.2.4.0",
+      "droppedVersion": "2.2.4.0"
     },
     {
       "internalName": "PandorasBox",
@@ -3492,6 +3471,34 @@
       "droppedVersion": "5.4.0.0"
     },
     {
+      "internalName": "Splatoon",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "3.9.2.34",
+      "droppedVersion": "3.9.2.34"
+    },
+    {
+      "internalName": "Avarice",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.2.0.13",
+      "droppedVersion": "2.2.0.13"
+    },
+    {
+      "internalName": "Orbwalker",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.0.1.11",
+      "droppedVersion": "1.0.1.11"
+    },
+    {
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
+    },
+    {
       "internalName": "YesAlready",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3499,11 +3506,11 @@
       "droppedVersion": "1.15.9.0"
     },
     {
-      "internalName": "Questionable",
+      "internalName": "AutoHook",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
+      "keptVersion": "6.1.1.7",
+      "droppedVersion": "6.1.1.7"
     },
     {
       "internalName": "WrathCombo",
@@ -3513,11 +3520,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Artisan",
+      "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
+      "keptVersion": "15.756.3.65",
+      "droppedVersion": "15.756.3.65"
+    },
+    {
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "Palantir",
@@ -3525,20 +3539,6 @@
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
-    },
-    {
-      "internalName": "Saucy",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
-    },
-    {
-      "internalName": "Splatoon",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "3.9.2.34",
-      "droppedVersion": "3.9.2.34"
     },
     {
       "internalName": "XIVComboExpanded",
@@ -3772,13 +3772,6 @@
       "droppedVersion": "2.6.0.0"
     },
     {
-      "internalName": "vsatisfy",
-      "kept": "Veyn (BossMod)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.53",
-      "droppedVersion": "0.0.0.53"
-    },
-    {
       "internalName": "visland",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
@@ -3812,6 +3805,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "1.2.3.15",
       "droppedVersion": "1.2.3.15"
+    },
+    {
+      "internalName": "vsatisfy",
+      "kept": "Veyn (BossMod)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.53",
+      "droppedVersion": "0.0.0.53"
     },
     {
       "internalName": "MBT",
@@ -5039,18 +5039,18 @@
       "droppedVersion": "0.1.0.20"
     },
     {
-      "internalName": "NalaPF",
-      "kept": "MEGA Repository",
-      "dropped": "Nala's Repo",
-      "keptVersion": "1.1.0.1",
-      "droppedVersion": "1.1.0.1"
-    },
-    {
       "internalName": "VenueScope",
       "kept": "MEGA Repository",
       "dropped": "Nala's Repo",
       "keptVersion": "1.1.1.2",
       "droppedVersion": "1.1.1.2"
+    },
+    {
+      "internalName": "NalaPF",
+      "kept": "MEGA Repository",
+      "dropped": "Nala's Repo",
+      "keptVersion": "1.1.0.1",
+      "droppedVersion": "1.1.0.1"
     },
     {
       "internalName": "Mogmail",
@@ -8959,13 +8959,6 @@
       "droppedVersion": "1.0.0.14"
     },
     {
-      "internalName": "TruthOrDare",
-      "kept": "MEGA Repository",
-      "dropped": "OOF Games",
-      "keptVersion": "1.0.0.0",
-      "droppedVersion": "1.0.0.0"
-    },
-    {
       "internalName": "ChocoboRacingGamba",
       "kept": "MEGA Repository",
       "dropped": "OOF Games",
@@ -8985,6 +8978,13 @@
       "dropped": "OOF Games",
       "keptVersion": "0.0.16.5",
       "droppedVersion": "0.0.16.5"
+    },
+    {
+      "internalName": "TruthOrDare",
+      "kept": "MEGA Repository",
+      "dropped": "OOF Games",
+      "keptVersion": "1.0.0.0",
+      "droppedVersion": "1.0.0.0"
     },
     {
       "internalName": "NeonCastbarPlugin",
@@ -9295,13 +9295,6 @@
       "droppedVersion": "0.99.6.2"
     },
     {
-      "internalName": "FidgetSpinner",
-      "kept": "MEGA Repository",
-      "dropped": "Sourpuh",
-      "keptVersion": "0.0.0.4",
-      "droppedVersion": "0.0.0.4"
-    },
-    {
       "internalName": "WaymarkStudio",
       "kept": "MEGA Repository",
       "dropped": "Sourpuh",
@@ -9314,6 +9307,13 @@
       "dropped": "Sourpuh",
       "keptVersion": "0.0.0.5",
       "droppedVersion": "0.0.0.5"
+    },
+    {
+      "internalName": "FidgetSpinner",
+      "kept": "MEGA Repository",
+      "dropped": "Sourpuh",
+      "keptVersion": "0.0.0.4",
+      "droppedVersion": "0.0.0.4"
     },
     {
       "internalName": "DozeAnywhere",
@@ -9505,13 +9505,6 @@
       "droppedVersion": "1.0.1.5"
     },
     {
-      "internalName": "ShoutRunner",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "3.1.0.2",
-      "droppedVersion": "3.1.0.2"
-    },
-    {
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
@@ -9519,18 +9512,11 @@
       "droppedVersion": "2.0.2.0"
     },
     {
-      "internalName": "AetherGotchi",
+      "internalName": "IAmReady",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
-      "keptVersion": "0.1.0.8",
-      "droppedVersion": "0.1.0.8"
-    },
-    {
-      "internalName": "GreetyGreeter",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "1.0.0.0",
-      "droppedVersion": "1.0.0.0"
+      "keptVersion": "1.1.0.0",
+      "droppedVersion": "1.1.0.0"
     },
     {
       "internalName": "Burnout",
@@ -9547,13 +9533,6 @@
       "droppedVersion": "2.2.0.1"
     },
     {
-      "internalName": "IAmReady",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "1.1.0.0",
-      "droppedVersion": "1.1.0.0"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
@@ -9566,6 +9545,27 @@
       "dropped": "Vali's Repo",
       "keptVersion": "0.6.0.7",
       "droppedVersion": "0.6.0.7"
+    },
+    {
+      "internalName": "AetherGotchi",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.1.0.8",
+      "droppedVersion": "0.1.0.8"
+    },
+    {
+      "internalName": "GreetyGreeter",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "1.0.0.0",
+      "droppedVersion": "1.0.0.0"
+    },
+    {
+      "internalName": "ShoutRunner",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "3.1.0.2",
+      "droppedVersion": "3.1.0.2"
     },
     {
       "internalName": "XIVComboVX",
@@ -11035,35 +11035,35 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.5.0.4",
-      "droppedVersion": "3.5.0.4"
+      "droppedVersion": "3.5.0.6"
     },
     {
       "internalName": "FrenRider",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.1.0.46",
-      "droppedVersion": "4.1.0.46"
+      "droppedVersion": "4.1.0.48"
     },
     {
       "internalName": "LootGoblin",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.1.1.27",
-      "droppedVersion": "1.1.1.27"
+      "droppedVersion": "1.1.1.28"
     },
     {
       "internalName": "MOGTOME",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.3.0.5",
-      "droppedVersion": "4.3.0.5"
+      "droppedVersion": "4.3.0.6"
     },
     {
       "internalName": "VERMAXION",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.37",
-      "droppedVersion": "3.0.0.37"
+      "droppedVersion": "3.0.0.38"
     },
     {
       "internalName": "HelloFellowHuman",
@@ -11154,7 +11154,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.39",
-      "droppedVersion": "2.1.0.39"
+      "droppedVersion": "2.1.0.41"
     },
     {
       "internalName": "mom",
@@ -11175,7 +11175,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.2.0.0",
-      "droppedVersion": "2.2.0.0"
+      "droppedVersion": "2.2.0.4"
     },
     {
       "internalName": "WigglyQuest",
@@ -11735,7 +11735,7 @@
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.79",
-      "droppedVersion": "0.0.0.79"
+      "droppedVersion": "0.0.0.80"
     },
     {
       "internalName": "XAHudNavigator",
@@ -11749,7 +11749,7 @@
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.15",
-      "droppedVersion": "0.0.0.15"
+      "droppedVersion": "0.0.0.16"
     },
     {
       "internalName": "ICE",
