@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T18:43:52.539Z",
-  "contentHash": "70b2eda61241007d",
+  "generatedAt": "2026-12-25T01:19:59.792Z",
+  "contentHash": "f561b46311512576",
   "totalPlugins": 655,
   "masterPlugins": 648,
   "currentApiLevel": 15,
@@ -403,9 +403,9 @@
       "id": "bardtoolbox-bardtoolbox-release",
       "name": "BardToolbox / BardToolbox-Release",
       "url": "https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json",
-      "status": "ok",
+      "status": "stale",
       "count": 1,
-      "note": null
+      "note": "HTTP 503 Backend.max_conn reached"
     },
     {
       "id": "bees-xiv-bees-repo",
@@ -435,9 +435,9 @@
       "id": "etheirys-brio",
       "name": "Brio",
       "url": "https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json",
-      "status": "ok",
+      "status": "stale",
       "count": 1,
-      "note": null
+      "note": "HTTP 503 Backend.max_conn reached"
     },
     {
       "id": "valentine-tools-brio",
@@ -1755,9 +1755,9 @@
       "id": "altaint-mydalamudplugins",
       "name": "altaint / MyDalamudPlugins",
       "url": "https://raw.githubusercontent.com/altaint/MyDalamudPlugins/main/pluginmaster.json",
-      "status": "ok",
+      "status": "stale",
       "count": 3,
-      "note": null
+      "note": "HTTP 503 Backend.max_conn reached"
     },
     {
       "id": "aniachan-anisplugins",
@@ -2125,7 +2125,7 @@
       "url": "https://raw.githubusercontent.com/nihil-string/puppys-plugins/main/pluginmaster.json",
       "status": "stale",
       "count": 7,
-      "note": "HTTP 404 Not Found"
+      "note": "HTTP 503 Backend.max_conn reached"
     },
     {
       "id": "oldbai213-ff14-dalamud-plugin-zh",
@@ -2460,7 +2460,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.4",
-      "droppedVersion": "7.5.8.36"
+      "droppedVersion": "7.5.8.37"
     },
     {
       "internalName": "CustomizePlus",
@@ -2495,7 +2495,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.30"
+      "droppedVersion": "7.5.8.31"
     },
     {
       "internalName": "BossMod",
@@ -3188,7 +3188,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.30"
+      "droppedVersion": "7.5.8.31"
     },
     {
       "internalName": "AutoDuty",
@@ -3464,11 +3464,11 @@
       "droppedVersion": "2.2.0.13"
     },
     {
-      "internalName": "Marketbuddy",
-      "kept": "DalamudRepoCollection",
+      "internalName": "AutoRetainer",
+      "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.3.0.0",
-      "droppedVersion": "0.2.4.2"
+      "keptVersion": "4.6.2.37",
+      "droppedVersion": "4.6.2.37"
     },
     {
       "internalName": "PandorasBox",
@@ -3478,25 +3478,11 @@
       "droppedVersion": "1.7.0.10"
     },
     {
-      "internalName": "AutoRetainer",
-      "kept": "Puni.sh (Ment)",
+      "internalName": "Marketbuddy",
+      "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.37",
-      "droppedVersion": "4.6.2.37"
-    },
-    {
-      "internalName": "LazyLoot",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.4.0.0",
-      "droppedVersion": "5.4.0.0"
-    },
-    {
-      "internalName": "YesAlready",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.15.9.0",
-      "droppedVersion": "1.15.9.0"
+      "keptVersion": "0.3.0.0",
+      "droppedVersion": "0.2.4.2"
     },
     {
       "internalName": "Questionable",
@@ -3506,6 +3492,20 @@
       "droppedVersion": "15.756.3.65"
     },
     {
+      "internalName": "YesAlready",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "1.15.9.0",
+      "droppedVersion": "1.15.9.0"
+    },
+    {
+      "internalName": "LazyLoot",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.4.0.0",
+      "droppedVersion": "5.4.0.0"
+    },
+    {
       "internalName": "WrathCombo",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
@@ -3513,18 +3513,18 @@
       "droppedVersion": "1.0.4.29"
     },
     {
-      "internalName": "Artisan",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
-    },
-    {
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
       "keptVersion": "2.2.4.0",
       "droppedVersion": "2.2.4.0"
+    },
+    {
+      "internalName": "Artisan",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "5.0.4.0",
+      "droppedVersion": "5.0.4.0"
     },
     {
       "internalName": "Palantir",
@@ -3825,7 +3825,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.30"
+      "droppedVersion": "7.5.8.31"
     },
     {
       "internalName": "BossModReborn",
@@ -3853,7 +3853,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.30"
+      "droppedVersion": "7.5.8.31"
     },
     {
       "internalName": "RebornToolbox",
@@ -4804,7 +4804,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.7.4",
+      "keptVersion": "1.4.7.5",
       "droppedVersion": "1.4.7.4"
     },
     {
@@ -7835,7 +7835,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.7.4",
+      "keptVersion": "1.4.7.5",
       "droppedVersion": "1.4.7.4"
     },
     {
@@ -9547,18 +9547,18 @@
       "droppedVersion": "1.1.0.0"
     },
     {
-      "internalName": "ThrowCrapOut",
-      "kept": "MEGA Repository",
-      "dropped": "Vali's Repo",
-      "keptVersion": "0.6.0.7",
-      "droppedVersion": "0.6.0.7"
-    },
-    {
       "internalName": "Saru",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
       "keptVersion": "1.0.3.5",
       "droppedVersion": "1.0.3.5"
+    },
+    {
+      "internalName": "ThrowCrapOut",
+      "kept": "MEGA Repository",
+      "dropped": "Vali's Repo",
+      "keptVersion": "0.6.0.7",
+      "droppedVersion": "0.6.0.7"
     },
     {
       "internalName": "XIVComboVX",
@@ -9648,7 +9648,7 @@
       "internalName": "VIWI",
       "kept": "Vera's Repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.67",
+      "keptVersion": "0.0.0.68",
       "droppedVersion": "0.0.0.65"
     },
     {
@@ -11777,7 +11777,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.291",
-      "droppedVersion": "1.15.0.292"
+      "droppedVersion": "1.15.0.293"
     }
   ]
 }

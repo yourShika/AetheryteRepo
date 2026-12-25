@@ -1,6 +1,6 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-24 18:43 UTC**
+Zuletzt aktualisiert: **2026-12-25 01:19 UTC**
 
 - Plugins im Master-Feed: **648**
 - Plugins insgesamt (inkl. 18+): **655**
@@ -61,11 +61,11 @@ Zuletzt aktualisiert: **2026-12-24 18:43 UTC**
 | ✅ | [Auto Emotion](https://raw.githubusercontent.com/FoxShadow10/AutoEmotion/main/repo.json) | 1 | ok |
 | ✅ | [awgil plugin distribution](https://raw.githubusercontent.com/awgil/ffxiv_plugin_distribution/master/pluginmaster.json) | 4 | ok |
 | ✅ | [Azure-Agst / DalamudRepo](https://raw.githubusercontent.com/Azure-Agst/DalamudRepo/master/repo.json) | 1 | ok |
-| ✅ | [BardToolbox / BardToolbox-Release](https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json) | 1 | ok |
+| ⚠️ | [BardToolbox / BardToolbox-Release](https://raw.githubusercontent.com/BardToolbox/BardToolbox-Release/master/pluginmaster.json) | 1 | stale – `HTTP 503 Backend.max_conn reached` |
 | ✅ | [bees-repo](https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json) | 24 | ok |
 | ✅ | [Bluefissure DalamudPlugins](https://raw.githubusercontent.com/Bluefissure/DalamudPlugins/Bluefissure/pluginmaster.json) | 6 | ok |
 | ✅ | [Body Flux](https://raw.githubusercontent.com/miragiumxiv/BodyFlux/master/pluginmaster.json) | 1 | ok |
-| ✅ | [Brio](https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json) | 1 | ok |
+| ⚠️ | [Brio](https://raw.githubusercontent.com/Etheirys/Brio/main/repo.json) | 1 | stale – `HTTP 503 Backend.max_conn reached` |
 | ✅ | [Brio](https://raw.githubusercontent.com/Valentine-Tools/Brio/main/repo.json) | 1 | ok |
 | ✅ | [CaiClone gist repo](https://gist.githubusercontent.com/CaiClone/0aad66569dbf63a9bbeec6a8e95a123f/raw/pluginmaster.json) | 1 | ok |
 | ✅ | [Caraxi / DalamudPlugins](https://raw.githubusercontent.com/Caraxi/DalamudPlugins/master/pluginmaster.json) | 177 | ok |
@@ -230,7 +230,7 @@ Zuletzt aktualisiert: **2026-12-24 18:43 UTC**
 | ✅ | [Aida-Enna / PluginRepo](https://raw.githubusercontent.com/Aida-Enna/PluginRepo/main/pluginmaster.json) | 2 | ok |
 | ✅ | [AiriTsukino / AiriPluginHub](https://raw.githubusercontent.com/AiriTsukino/AiriPluginHub/main/pluginmaster.json) | 7 | ok |
 | ✅ | [AlessHub / DalamudPlugins](https://raw.githubusercontent.com/AlessHub/DalamudPlugins/main/repo.json) | 2 | ok |
-| ✅ | [altaint / MyDalamudPlugins](https://raw.githubusercontent.com/altaint/MyDalamudPlugins/main/pluginmaster.json) | 3 | ok |
+| ⚠️ | [altaint / MyDalamudPlugins](https://raw.githubusercontent.com/altaint/MyDalamudPlugins/main/pluginmaster.json) | 3 | stale – `HTTP 503 Backend.max_conn reached` |
 | ✅ | [aniachan / anisplugins](https://raw.githubusercontent.com/aniachan/anisplugins/main/repo.json) | 4 | ok |
 | ✅ | [ArcanineLS / DalamudPluginRepo](https://raw.githubusercontent.com/ArcanineLS/DalamudPluginRepo/master/pluginmaster.json) | 2 | ok |
 | ✅ | [Aschmies / AschyQOL](https://raw.githubusercontent.com/Aschmies/AschyQOL/main/pluginmaster.json) | 7 | ok |
@@ -276,7 +276,7 @@ Zuletzt aktualisiert: **2026-12-24 18:43 UTC**
 | ✅ | [McVaxius / TheDumpsterFire](https://raw.githubusercontent.com/McVaxius/TheDumpsterFire/master/repo.json) | 35 | ok |
 | ✅ | [monnef / dalamud-plugin-repo](https://gitlab.com/monnef/dalamud-plugin-repo/-/raw/master/master.json) | 3 | ok |
 | ✅ | [NaokiEgusa / NaokiEgusaPlugins](https://raw.githubusercontent.com/NaokiEgusa/NaokiEgusaPlugins/main/pluginmaster.json) | 3 | ok |
-| ⚠️ | [nihil-string / puppys-plugins](https://raw.githubusercontent.com/nihil-string/puppys-plugins/main/pluginmaster.json) | 7 | stale – `HTTP 404 Not Found` |
+| ⚠️ | [nihil-string / puppys-plugins](https://raw.githubusercontent.com/nihil-string/puppys-plugins/main/pluginmaster.json) | 7 | stale – `HTTP 503 Backend.max_conn reached` |
 | ✅ | [OLDBAI213 / ff14-dalamud-plugin-zh](https://raw.githubusercontent.com/OLDBAI213/ff14-dalamud-plugin-zh/main/pluginmaster.json) | 9 | ok |
 | ✅ | [OLDBAI213 / OLDBAI](https://raw.githubusercontent.com/OLDBAI213/OLDBAI/Main-Branch/pluginmaster.json) | 5 | ok |
 | ⚠️ | [OOFGamesss / OOFGamesPlugins](https://raw.githubusercontent.com/OOFGamesss/OOFGamesPlugins/main/pluginmaster.json) | 3 | stale – `HTTP 404 Not Found` |
@@ -330,12 +330,12 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Glamourer` | Glamourer `1.7.1.3` | Sea of Stars `1.7.1.3` |
 | `DynamicBridge` | Sea of Stars `1.0.8.9` | NightmareXIV `1.0.8.9` |
 | `BossMod` | Veyn (BossMod) `7.5.8.29` | 44451516 / ffxiv_bossmod `7.5.8.6` |
-| `BossModReborn` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` | CombatReborn `7.5.8.36` |
+| `BossModReborn` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` | CombatReborn `7.5.8.37` |
 | `CustomizePlus` | Sea of Stars `2.2.1.3` | Aether Tools `2.2.1.3` |
 | `DailyRoutines` | AtmoOmen / DalamudPlugins `2.3.1.2` | AtmoOmen / DalamudPlugins `2.0.4.4` |
 | `DailyRoutines` | AtmoOmen / DalamudPlugins `2.3.1.2` | AtmoOmen / DalamudPlugins `1.9.3.3` |
 | `vnavmesh` | Veyn (BossMod) `1.2.3.15` | AtmoOmen / DalamudPlugins `0.9.5.0` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | CombatReborn `7.5.8.30` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | CombatReborn `7.5.8.31` |
 | `BossMod` | Veyn (BossMod) `7.5.8.29` | awgil plugin distribution `0.0.0.122` |
 | `vfaux` | Veyn (BossMod) `0.0.0.12` | awgil plugin distribution `0.0.0.4` |
 | `visland` | Veyn (BossMod) `0.0.0.153` | awgil plugin distribution `0.0.0.16` |
@@ -434,7 +434,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Lifestream` | NightmareXIV `2.6.1.10` | eScape `2.6.1.10` |
 | `TextAdvance` | NightmareXIV `3.3.0.1` | eScape `3.3.0.1` |
 | `DynamicBridge` | Sea of Stars `1.0.8.9` | eScape `1.0.8.9` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | eScape `7.5.8.30` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | eScape `7.5.8.31` |
 | `AutoDuty` | erdelf `0.0.0.409` | eScape `0.0.0.409` |
 | `Brio` | Sea of Stars `0.8.0.12` | Etheirys/WorldOfEtheirys `0.8.0.12` |
 | `HidePadlock` | Fr4nsson / MyDalamudPlugins `1.4.0.0` | Caraxi / DalamudPlugins `1.3.0.0` |
@@ -474,15 +474,15 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Orbwalker` | Puni.sh (Ment) `1.0.1.11` | MEGA Repository `1.0.1.11` |
 | `AutoHook` | Puni.sh (Ment) `6.1.1.7` | MEGA Repository `6.1.1.7` |
 | `Avarice` | Puni.sh (Ment) `2.2.0.13` | MEGA Repository `2.2.0.13` |
-| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
-| `PandorasBox` | Puni.sh (Ment) `1.7.0.10` | MEGA Repository `1.7.0.10` |
 | `AutoRetainer` | Puni.sh (Ment) `4.6.2.37` | MEGA Repository `4.6.2.37` |
-| `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | MEGA Repository `5.4.0.0` |
-| `YesAlready` | Puni.sh (Ment) `1.15.9.0` | MEGA Repository `1.15.9.0` |
+| `PandorasBox` | Puni.sh (Ment) `1.7.0.10` | MEGA Repository `1.7.0.10` |
+| `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `Questionable` | Puni.sh (Ment) `15.756.3.65` | MEGA Repository `15.756.3.65` |
+| `YesAlready` | Puni.sh (Ment) `1.15.9.0` | MEGA Repository `1.15.9.0` |
+| `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | MEGA Repository `5.4.0.0` |
 | `WrathCombo` | Puni.sh (Ment) `1.0.4.29` | MEGA Repository `1.0.4.29` |
-| `Artisan` | Puni.sh (Ment) `5.0.4.0` | MEGA Repository `5.0.4.0` |
 | `Saucy` | Puni.sh (Ment) `2.2.4.0` | MEGA Repository `2.2.4.0` |
+| `Artisan` | Puni.sh (Ment) `5.0.4.0` | MEGA Repository `5.0.4.0` |
 | `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
 | `Splatoon` | Puni.sh (Ment) `3.9.2.34` | MEGA Repository `3.9.2.34` |
 | `XIVComboExpanded` | daemitus MyDalamudPlugins `2.0.6.3` | MEGA Repository `2.0.6.3` |
@@ -525,11 +525,11 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `vfallguy` | Veyn (BossMod) `0.0.0.13` | MEGA Repository `0.0.0.13` |
 | `vnavmesh` | Veyn (BossMod) `1.2.3.15` | MEGA Repository `1.2.3.15` |
 | `MBT` | Herculezz's Repo `0.0.0.16` | MEGA Repository `0.0.0.16` |
-| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.30` |
+| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.31` |
 | `BossModReborn` | MEGA Repository `99.0.1.0` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` |
 | `ActionTimelineReborn` | CombatReborn `7.5.8.4` | MEGA Repository `7.5.8.4` |
 | `EasyZoomReborn` | CombatReborn `7.5.0.3` | MEGA Repository `7.5.0.3` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | MEGA Repository `7.5.8.30` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | MEGA Repository `7.5.8.31` |
 | `RebornToolbox` | CombatReborn `7.5.0.0` | MEGA Repository `7.5.0.0` |
 | `ZodiacBuddyReborn` | CombatReborn `7.5.6.1` | MEGA Repository `7.5.6.1` |
 | `PassportCheckerReborn` | CombatReborn `7.5.8.7` | MEGA Repository `7.5.8.7` |
@@ -665,7 +665,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `SmartPings` | Proximity Voice Chat `0.3.15.0` | MEGA Repository `0.3.15.0` |
 | `Soundy` | kcuY plugins `2.5.0.0` | MEGA Repository `2.5.0.0` |
 | `TouristMod` | Aly `1.15.1000.18` | MEGA Repository `1.15.1000.18` |
-| `VanillaPlusBees` | bees-repo `1.4.7.4` | MEGA Repository `1.4.7.4` |
+| `VanillaPlusBees` | bees-repo `1.4.7.5` | MEGA Repository `1.4.7.4` |
 | `VisibilityBees` | bees-repo `1.1.9.6` | MEGA Repository `1.1.9.6` |
 | `XIVComboExpandedest` | DalamudRepoCollection `1.4.0.6` | MEGA Repository `1.4.0.6` |
 | `XivVoices` | bees-repo `1.6.0.10` | MEGA Repository `1.6.0.10` |
@@ -1098,7 +1098,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `UndercutterFFXIV` | MEGA Repository `1.1.57.0` | NexusFFXIV DalamudRepo `1.1.57.0` |
 | `Understudy` | CombatReborn `1.0.0.8` | NexusFFXIV DalamudRepo `1.0.0.8` |
 | `UnloadErrorFuckOff` | NightmareXIV `1.0.0.10` | NexusFFXIV DalamudRepo `1.0.0.10` |
-| `VanillaPlusBees` | bees-repo `1.4.7.4` | NexusFFXIV DalamudRepo `1.4.7.4` |
+| `VanillaPlusBees` | bees-repo `1.4.7.5` | NexusFFXIV DalamudRepo `1.4.7.4` |
 | `Veilay` | MEGA Repository `0.1.3.0` | NexusFFXIV DalamudRepo `0.1.3.0` |
 | `VenueHelper` | MEGA Repository `1.5.2.0` | NexusFFXIV DalamudRepo `1.5.2.0` |
 | `VenuePlus` | MEGA Repository `0.0.6.5` | NexusFFXIV DalamudRepo `0.0.6.5` |
@@ -1343,8 +1343,8 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Burnout` | MEGA Repository `1.0.0.1` | Vali's Repo `1.0.0.1` |
 | `ActiveVenueFinder` | MEGA Repository `2.2.0.1` | Vali's Repo `2.2.0.1` |
 | `IAmReady` | MEGA Repository `1.1.0.0` | Vali's Repo `1.1.0.0` |
-| `ThrowCrapOut` | MEGA Repository `0.6.0.7` | Vali's Repo `0.6.0.7` |
 | `Saru` | MEGA Repository `1.0.3.5` | Vali's Repo `1.0.3.5` |
+| `ThrowCrapOut` | MEGA Repository `0.6.0.7` | Vali's Repo `0.6.0.7` |
 | `XIVComboVX` | MEGA Repository `9.35.3` | VariableVixen (PrincessRTFM) / MyDalamudPlugins `9.35.3` |
 | `XivEsp` | MEGA Repository `1.11.4` | VariableVixen (PrincessRTFM) / MyDalamudPlugins `1.11.4` |
 | `BetterFateList` | MEGA Repository `1.2.0` | VariableVixen (PrincessRTFM) / MyDalamudPlugins `1.2.0` |
@@ -1357,7 +1357,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Workshoppa` | Vera's Repo `9.2.0.0` | MEGA Repository `8.1` |
 | `Gearsetter` | MEGA Repository `4.3` | Vera's Repo `4.3` |
 | `Squadronista` | MEGA Repository `7.5.0.0` | Vera's Repo `7.5.0.0` |
-| `VIWI` | Vera's Repo `0.0.0.67` | MEGA Repository `0.0.0.65` |
+| `VIWI` | Vera's Repo `0.0.0.68` | MEGA Repository `0.0.0.65` |
 | `wahventory` | MEGA Repository `20.0.0.12` | wah `20.0.0.12` |
 | `WahJumps` | MEGA Repository `20.0.0.3` | wah `20.0.0.3` |
 | `PluginPresetManager` | MEGA Repository `20.0.0.4` | wah `20.0.0.4` |
@@ -1661,6 +1661,6 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `RepeatBuy` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
 | `Restocker` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
 | `GilDelta` | MEGA Repository `0.1.0.0` | yagi2 / dalamud-plugins `0.1.0.0` |
-| `MasterOfPuppets` | MEGA Repository `1.15.0.291` | zunetrix / DalamudPlugins `1.15.0.292` |
+| `MasterOfPuppets` | MEGA Repository `1.15.0.291` | zunetrix / DalamudPlugins `1.15.0.293` |
 
 <sub>Automatisch erzeugt von `scripts/aggregate.mjs` – nicht von Hand bearbeiten.</sub>

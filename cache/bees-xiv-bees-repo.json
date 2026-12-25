@@ -1,7 +1,7 @@
 {
   "sourceId": "bees-xiv-bees-repo",
   "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-25",
   "count": 24,
   "plugins": [
     {
@@ -660,21 +660,21 @@
       "Name": "VanillaPlus [Bees]",
       "Punchline": "A collection of various game modifications",
       "Description": "This plugin is primarily focused on various UI adjustments, behavior adjustments, and adding new native elements to the game",
-      "Changelog": "Fix Overlay Addons hiding by mistake.",
+      "Changelog": "Temporarily disable BetterUltimateRaidFinder, I broke it but don't have the time to fix it quite yet.",
       "TestingChangelog": "New feature Bigger List Windows - makes various windows with lists in them bigger, if you have any requests for windows that were not included let me know in the discord. Or post a request on the github.\n\nSome DoTHelper fixes. (Looking at you BRD)",
       "Tags": [
         "ui"
       ],
       "CategoryTags": null,
       "InternalName": "VanillaPlusBees",
-      "AssemblyVersion": "1.4.7.4",
+      "AssemblyVersion": "1.4.7.5",
       "IsTestingExclusive": false,
       "RepoUrl": "https://github.com/MidoriKami/VanillaPlus",
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
       "TestingDalamudApiLevel": 15,
       "DownloadCount": 69696969,
-      "LastUpdate": 1798035878,
+      "LastUpdate": 1798094746,
       "DownloadLinkInstall": "https://github.com/bees-xiv/bees-repo/releases/latest/download/VanillaPlus.zip",
       "DownloadLinkUpdate": "https://github.com/bees-xiv/bees-repo/releases/latest/download/VanillaPlus.zip",
       "LoadPriority": 0,
