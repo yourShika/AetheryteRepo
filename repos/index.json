@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T17:40:12.455Z",
-  "contentHash": "e766cf5918aabedc",
-  "totalPlugins": 657,
-  "masterPlugins": 650,
+  "generatedAt": "2026-12-26T21:48:46.314Z",
+  "contentHash": "96da63c5712c032e",
+  "totalPlugins": 658,
+  "masterPlugins": 651,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -116,7 +116,7 @@
       "name": "CombatReborn",
       "url": "https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "note": null
     },
     {
@@ -1060,7 +1060,7 @@
       "name": "MEGA Repository",
       "url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "status": "ok",
-      "count": 474,
+      "count": 475,
       "note": null
     },
     {
@@ -2358,7 +2358,7 @@
       "name": "Automatisierung",
       "emoji": "🤖",
       "description": "AutoDuty, Navmesh, Retainer, Questing, Farming",
-      "count": 131,
+      "count": 132,
       "file": "repos/automation.json"
     },
     {
@@ -2502,7 +2502,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.32"
+      "droppedVersion": "7.5.8.33"
     },
     {
       "internalName": "BossMod",
@@ -3867,7 +3867,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.32"
+      "droppedVersion": "7.5.8.33"
     },
     {
       "internalName": "RebornToolbox",
@@ -3903,6 +3903,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.5",
       "droppedVersion": "7.5.8.5"
+    },
+    {
+      "internalName": "NavReborn",
+      "kept": "CombatReborn",
+      "dropped": "MEGA Repository",
+      "keptVersion": "7.5.8.4",
+      "droppedVersion": "7.5.8.4"
     },
     {
       "internalName": "Understudy",
