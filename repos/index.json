@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:56:38.679Z",
-  "contentHash": "9b6a493a979ac9a2",
+  "generatedAt": "2026-12-26T17:40:12.455Z",
+  "contentHash": "e766cf5918aabedc",
   "totalPlugins": 657,
   "masterPlugins": 650,
   "currentApiLevel": 15,
@@ -2452,7 +2452,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "Knightmore",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.2",
       "droppedVersion": "1.9.9.9"
     },
     {
@@ -2467,7 +2467,7 @@
       "kept": "44451516-ff14 / BossmodRebornCN",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.9.4",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.39"
     },
     {
       "internalName": "CustomizePlus",
@@ -2502,7 +2502,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.31"
+      "droppedVersion": "7.5.8.32"
     },
     {
       "internalName": "BossMod",
@@ -3195,7 +3195,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.31"
+      "droppedVersion": "7.5.8.32"
     },
     {
       "internalName": "AutoDuty",
@@ -3467,8 +3467,8 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.7.0.10",
-      "droppedVersion": "1.7.0.10"
+      "keptVersion": "1.7.0.11",
+      "droppedVersion": "1.7.0.11"
     },
     {
       "internalName": "LazyLoot",
@@ -3551,8 +3551,8 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.0",
-      "droppedVersion": "2.0.0.0"
+      "keptVersion": "2.0.0.2",
+      "droppedVersion": "2.0.0.2"
     },
     {
       "internalName": "XIVComboExpanded",
@@ -3839,7 +3839,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.32"
+      "droppedVersion": "7.5.8.33"
     },
     {
       "internalName": "BossModReborn",
@@ -3852,8 +3852,8 @@
       "internalName": "ActionTimelineReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.4",
-      "droppedVersion": "7.5.8.4"
+      "keptVersion": "7.5.8.6",
+      "droppedVersion": "7.5.8.6"
     },
     {
       "internalName": "EasyZoomReborn",
@@ -3867,7 +3867,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.31"
+      "droppedVersion": "7.5.8.32"
     },
     {
       "internalName": "RebornToolbox",
@@ -3887,22 +3887,22 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.7",
-      "droppedVersion": "7.5.8.7"
+      "keptVersion": "7.5.8.8",
+      "droppedVersion": "7.5.8.8"
     },
     {
       "internalName": "NoSillyReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.4",
-      "droppedVersion": "7.5.8.4"
+      "keptVersion": "7.5.8.5",
+      "droppedVersion": "7.5.8.5"
     },
     {
       "internalName": "HuntBuddyReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.4",
-      "droppedVersion": "7.5.8.4"
+      "keptVersion": "7.5.8.5",
+      "droppedVersion": "7.5.8.5"
     },
     {
       "internalName": "Understudy",
@@ -4741,7 +4741,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "3.1.0.0",
+      "keptVersion": "3.1.0.1",
       "droppedVersion": "3.1.0.0"
     },
     {
@@ -4755,7 +4755,7 @@
       "internalName": "SelkenBox",
       "kept": "Armoire Butler / Fashion Check",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.1.2.0",
+      "keptVersion": "0.1.3.0",
       "droppedVersion": "0.1.2.0"
     },
     {
@@ -5084,7 +5084,7 @@
       "internalName": "ActionTimelineReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.4",
+      "keptVersion": "7.5.8.6",
       "droppedVersion": "7.5.8.4"
     },
     {
@@ -6470,7 +6470,7 @@
       "internalName": "HuntBuddyReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.4",
+      "keptVersion": "7.5.8.5",
       "droppedVersion": "7.5.8.4"
     },
     {
@@ -6827,7 +6827,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.0",
+      "keptVersion": "2.0.0.2",
       "droppedVersion": "2.0.0.0"
     },
     {
@@ -7023,7 +7023,7 @@
       "internalName": "NoSillyReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.4",
+      "keptVersion": "7.5.8.5",
       "droppedVersion": "7.5.8.4"
     },
     {
@@ -7107,7 +7107,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.7.0.10"
     },
     {
@@ -7128,7 +7128,7 @@
       "internalName": "PassportCheckerReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.7",
+      "keptVersion": "7.5.8.8",
       "droppedVersion": "7.5.8.7"
     },
     {
@@ -7408,7 +7408,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.1.0.0",
+      "keptVersion": "3.1.0.1",
       "droppedVersion": "3.1.0.0"
     },
     {
@@ -7506,7 +7506,7 @@
       "internalName": "SelkenBox",
       "kept": "Armoire Butler / Fashion Check",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.2.0",
+      "keptVersion": "0.1.3.0",
       "droppedVersion": "0.1.2.0"
     },
     {
@@ -8326,7 +8326,7 @@
       "kept": "MEGA Repository",
       "dropped": "NiGuangOwO / DalamudPlugins",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.39"
     },
     {
       "internalName": "BossModReborn",
@@ -8437,21 +8437,21 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.6.4.3"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.6.3.18"
     },
     {
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.6.3.24"
     },
     {
@@ -8780,7 +8780,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.6.2.2"
     },
     {
@@ -9837,7 +9837,7 @@
       "internalName": "PandorasBox",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "1.7.0.10",
+      "keptVersion": "1.7.0.11",
       "droppedVersion": "1.6.4.22"
     },
     {
@@ -11028,7 +11028,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "0.0.0.80",
-      "droppedVersion": "0.0.0.79"
+      "droppedVersion": "0.0.0.81"
     },
     {
       "internalName": "XAHudNavigator",
@@ -11042,7 +11042,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "0.0.0.16",
-      "droppedVersion": "0.0.0.15"
+      "droppedVersion": "0.0.0.16"
     },
     {
       "internalName": "BMRVariantLoader",
@@ -11056,14 +11056,14 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.1.0.48",
-      "droppedVersion": "4.1.0.48"
+      "droppedVersion": "4.1.0.49"
     },
     {
       "internalName": "LootGoblin",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.1.1.28",
-      "droppedVersion": "1.1.1.28"
+      "droppedVersion": "1.1.1.29"
     },
     {
       "internalName": "MOGTOME",
@@ -11077,7 +11077,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.38",
-      "droppedVersion": "3.0.0.38"
+      "droppedVersion": "3.0.0.39"
     },
     {
       "internalName": "HelloFellowHuman",
@@ -11161,7 +11161,7 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.2.0.2",
-      "droppedVersion": "2.2.0.2"
+      "droppedVersion": "2.2.0.4"
     },
     {
       "internalName": "dad",
@@ -11749,7 +11749,7 @@
       "kept": "MEGA Repository",
       "dropped": "xa-io / MyDalamudPlugins",
       "keptVersion": "0.0.0.80",
-      "droppedVersion": "0.0.0.80"
+      "droppedVersion": "0.0.0.81"
     },
     {
       "internalName": "XAHudNavigator",
