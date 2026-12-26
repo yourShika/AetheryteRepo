@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:43:15.923Z",
-  "contentHash": "5706b13cd950486c",
+  "generatedAt": "2026-12-26T01:10:43.092Z",
+  "contentHash": "8c0ce0ebfbd2494e",
   "totalPlugins": 656,
   "masterPlugins": 649,
   "currentApiLevel": 15,
@@ -44,7 +44,7 @@
       "name": "Puni.sh (Ment)",
       "url": "https://love.puni.sh/ment.json",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "note": null
     },
     {
@@ -1283,9 +1283,9 @@
       "id": "moralfiberffxiv-penumbrasort",
       "name": "PenumbraSort",
       "url": "https://raw.githubusercontent.com/moralfiberffxiv/PenumbraSort/main/repo.json",
-      "status": "stale",
+      "status": "ok",
       "count": 1,
-      "note": "HTTP 503 Backend.max_conn reached"
+      "note": null
     },
     {
       "id": "phenrei-dalamudplugins",
@@ -2449,6 +2449,13 @@
       "droppedVersion": "1.0.8.9"
     },
     {
+      "internalName": "MappingTheRealm",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "Knightmore",
+      "keptVersion": "2.0.0.0",
+      "droppedVersion": "1.9.9.9"
+    },
+    {
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
@@ -2683,7 +2690,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "1.0.6.1"
     },
     {
@@ -3227,9 +3234,9 @@
     },
     {
       "internalName": "HaselDebug",
-      "kept": "bees-repo",
-      "dropped": "Haselnussbomber",
-      "keptVersion": "1.76.4.0",
+      "kept": "Haselnussbomber",
+      "dropped": "bees-repo",
+      "keptVersion": "1.76.5.0",
       "droppedVersion": "1.76.4.0"
     },
     {
@@ -3446,15 +3453,15 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.0.4.0",
-      "droppedVersion": "5.0.4.0"
+      "keptVersion": "5.0.5.0",
+      "droppedVersion": "5.0.5.0"
     },
     {
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.2.4.0",
-      "droppedVersion": "2.2.4.0"
+      "keptVersion": "2.3.0.0",
+      "droppedVersion": "2.3.0.0"
     },
     {
       "internalName": "PandorasBox",
@@ -3523,8 +3530,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "15.756.3.65",
-      "droppedVersion": "15.756.3.65"
+      "keptVersion": "16.1.0.1",
+      "droppedVersion": "16.1.0.1"
     },
     {
       "internalName": "Marketbuddy",
@@ -3539,6 +3546,13 @@
       "dropped": "MEGA Repository",
       "keptVersion": "0.0.0.10",
       "droppedVersion": "0.0.0.10"
+    },
+    {
+      "internalName": "MappingTheRealm",
+      "kept": "Puni.sh (Ment)",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.0.0.0",
+      "droppedVersion": "2.0.0.0"
     },
     {
       "internalName": "XIVComboExpanded",
@@ -3752,10 +3766,10 @@
     },
     {
       "internalName": "HaselDebug",
-      "kept": "bees-repo",
+      "kept": "Haselnussbomber",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.76.4.0",
-      "droppedVersion": "1.76.4.0"
+      "keptVersion": "1.76.5.0",
+      "droppedVersion": "1.76.5.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -4314,7 +4328,7 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "MEGA Repository",
-      "keptVersion": "5.0.0.0",
+      "keptVersion": "5.1.0.1",
       "droppedVersion": "5.0.0.0"
     },
     {
@@ -4510,7 +4524,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.0.12",
+      "keptVersion": "4.0.0.14",
       "droppedVersion": "4.0.0.12"
     },
     {
@@ -4566,7 +4580,7 @@
       "internalName": "Knightshopper",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.1.0.7",
+      "keptVersion": "1.1.0.9",
       "droppedVersion": "1.1.0.7"
     },
     {
@@ -4598,13 +4612,6 @@
       "droppedVersion": "0.2.0.0"
     },
     {
-      "internalName": "MappingTheRealm",
-      "kept": "Knightmore",
-      "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.24",
-      "droppedVersion": "1.0.0.24"
-    },
-    {
       "internalName": "MarauderMap",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
@@ -4629,7 +4636,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.9",
+      "keptVersion": "1.0.0.10",
       "droppedVersion": "1.0.0.9"
     },
     {
@@ -4734,7 +4741,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.1",
+      "keptVersion": "3.1.0.0",
       "droppedVersion": "2.0.0.1"
     },
     {
@@ -5231,7 +5238,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "5.0.4.0"
     },
     {
@@ -5574,7 +5581,7 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "5.0.0.0",
+      "keptVersion": "5.1.0.1",
       "droppedVersion": "5.0.0.0"
     },
     {
@@ -6321,9 +6328,9 @@
     },
     {
       "internalName": "HaselDebug",
-      "kept": "bees-repo",
+      "kept": "Haselnussbomber",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.76.4.0",
+      "keptVersion": "1.76.5.0",
       "droppedVersion": "1.76.4.0"
     },
     {
@@ -6365,7 +6372,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.12",
+      "keptVersion": "4.0.0.14",
       "droppedVersion": "4.0.0.12"
     },
     {
@@ -6554,7 +6561,7 @@
       "internalName": "Knightshopper",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.1.0.7",
+      "keptVersion": "1.1.0.9",
       "droppedVersion": "1.1.0.7"
     },
     {
@@ -6811,9 +6818,9 @@
     },
     {
       "internalName": "MappingTheRealm",
-      "kept": "Knightmore",
+      "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.24",
+      "keptVersion": "2.0.0.0",
       "droppedVersion": "1.0.0.24"
     },
     {
@@ -6932,7 +6939,7 @@
       "internalName": "MogVault",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.9",
+      "keptVersion": "1.0.0.10",
       "droppedVersion": "1.0.0.9"
     },
     {
@@ -7296,7 +7303,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "15.756.3.65",
+      "keptVersion": "16.1.0.1",
       "droppedVersion": "15.756.3.65"
     },
     {
@@ -7394,7 +7401,7 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.1",
+      "keptVersion": "3.1.0.0",
       "droppedVersion": "2.0.0.1"
     },
     {
@@ -7457,7 +7464,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.2.4.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "2.2.4.0"
     },
     {
@@ -8290,21 +8297,21 @@
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "5.0.0.0",
+      "keptVersion": "5.1.0.1",
       "droppedVersion": "3.3.4.0"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "5.0.0.0",
+      "keptVersion": "5.1.0.1",
       "droppedVersion": "0.69.1.12"
     },
     {
       "internalName": "BOCCHI",
       "kept": "OhKannaDuh",
       "dropped": "NiGuangOwO / DalamudPlugins",
-      "keptVersion": "5.0.0.0",
+      "keptVersion": "5.1.0.1",
       "droppedVersion": "2.1.1.4"
     },
     {
@@ -8472,7 +8479,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "4.0.2.10"
     },
     {
@@ -8787,7 +8794,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "15.756.3.65",
+      "keptVersion": "16.1.0.1",
       "droppedVersion": "4.13"
     },
     {
@@ -8822,7 +8829,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "2.2.4.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "1.4.1.1"
     },
     {
@@ -9702,9 +9709,9 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "MEGA Repository",
-      "dropped": "wah",
-      "keptVersion": "20.0.0.101",
+      "kept": "wah",
+      "dropped": "MEGA Repository",
+      "keptVersion": "20.0.0.123",
       "droppedVersion": "20.0.0.101"
     },
     {
@@ -9851,7 +9858,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "2.2.4.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "2.2.1.3"
     },
     {
@@ -10759,10 +10766,10 @@
     },
     {
       "internalName": "HaselDebug",
-      "kept": "bees-repo",
+      "kept": "Haselnussbomber",
       "dropped": "Haselnussbomber / DalamudPlugins",
-      "keptVersion": "1.76.4.0",
-      "droppedVersion": "1.76.4.0"
+      "keptVersion": "1.76.5.0",
+      "droppedVersion": "1.76.5.0"
     },
     {
       "internalName": "HaselTweaks",
@@ -10796,7 +10803,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "ifan0927 / FFXIVTC_Plugins_Pack",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "4.0.3.59"
     },
     {
@@ -10964,7 +10971,7 @@
       "internalName": "Saucy",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "2.2.4.0",
+      "keptVersion": "2.3.0.0",
       "droppedVersion": "1.4.2.0"
     },
     {
@@ -11272,7 +11279,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "15.756.3.65",
+      "keptVersion": "16.1.0.1",
       "droppedVersion": "5.31"
     },
     {
@@ -11293,7 +11300,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / ff14-dalamud-plugin-zh",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "4.0.5.16"
     },
     {
@@ -11342,7 +11349,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "OLDBAI213 / OLDBAI",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "4.0.5.15"
     },
     {
@@ -11713,7 +11720,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "15.756.3.65",
+      "keptVersion": "16.1.0.1",
       "droppedVersion": "99.0.0.0"
     },
     {
@@ -11762,7 +11769,7 @@
       "internalName": "Artisan",
       "kept": "Puni.sh (Ment)",
       "dropped": "xivhub / pluginmaster",
-      "keptVersion": "5.0.4.0",
+      "keptVersion": "5.0.5.0",
       "droppedVersion": "5.0.3.100"
     },
     {
