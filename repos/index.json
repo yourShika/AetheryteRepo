@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:14:34.320Z",
-  "contentHash": "36018ae5df8c6486",
+  "generatedAt": "2026-12-27T19:45:45.256Z",
+  "contentHash": "53b12afa6e24ddb2",
   "totalPlugins": 659,
   "masterPlugins": 652,
   "currentApiLevel": 15,
@@ -2452,14 +2452,14 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "Knightmore",
-      "keptVersion": "2.0.0.4",
+      "keptVersion": "2.0.0.5",
       "droppedVersion": "1.9.9.9"
     },
     {
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
-      "keptVersion": "7.5.8.29",
+      "keptVersion": "7.5.8.30",
       "droppedVersion": "7.5.8.6"
     },
     {
@@ -2502,13 +2502,13 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.33"
+      "droppedVersion": "7.5.8.34"
     },
     {
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "awgil plugin distribution",
-      "keptVersion": "7.5.8.29",
+      "keptVersion": "7.5.8.30",
       "droppedVersion": "0.0.0.122"
     },
     {
@@ -2732,7 +2732,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "7.5.8.29",
+      "keptVersion": "7.5.8.30",
       "droppedVersion": "0.0.0.77"
     },
     {
@@ -3195,7 +3195,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.33"
+      "droppedVersion": "7.5.8.34"
     },
     {
       "internalName": "AutoDuty",
@@ -3551,8 +3551,8 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.4",
-      "droppedVersion": "2.0.0.4"
+      "keptVersion": "2.0.0.5",
+      "droppedVersion": "2.0.0.5"
     },
     {
       "internalName": "XIVComboExpanded",
@@ -3716,32 +3716,25 @@
       "droppedVersion": "1.7.4.2"
     },
     {
-      "internalName": "DalamudRepoBrowser",
-      "kept": "MEGA Repository",
-      "dropped": "DalamudRepoCollection",
-      "keptVersion": "2.0.3.3",
-      "droppedVersion": "2.0.2.1"
-    },
-    {
-      "internalName": "OOBlugin",
-      "kept": "MEGA Repository",
-      "dropped": "DalamudPluginRepo",
-      "keptVersion": "1.1.2.11",
-      "droppedVersion": "1.1.2.7"
-    },
-    {
-      "internalName": "NoClippy",
-      "kept": "bees-repo",
-      "dropped": "MEGA Repository",
-      "keptVersion": "0.5.0.24",
-      "droppedVersion": "0.5.0.24"
-    },
-    {
       "internalName": "ReAction",
       "kept": "DalamudRepoCollection",
       "dropped": "MEGA Repository",
       "keptVersion": "69.1.6.5",
       "droppedVersion": "1.3.5.1"
+    },
+    {
+      "internalName": "Fractionality",
+      "kept": "MEGA Repository",
+      "dropped": "DalamudPluginRepo",
+      "keptVersion": "1.0.1.5",
+      "droppedVersion": "1.0.1.3"
+    },
+    {
+      "internalName": "DalamudRepoBrowser",
+      "kept": "MEGA Repository",
+      "dropped": "DalamudRepoCollection",
+      "keptVersion": "2.0.3.3",
+      "droppedVersion": "2.0.2.1"
     },
     {
       "internalName": "Cammy",
@@ -3751,11 +3744,18 @@
       "droppedVersion": "2.1.1.2"
     },
     {
-      "internalName": "Fractionality",
+      "internalName": "NoClippy",
+      "kept": "bees-repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.5.0.24",
+      "droppedVersion": "0.5.0.24"
+    },
+    {
+      "internalName": "OOBlugin",
       "kept": "MEGA Repository",
       "dropped": "DalamudPluginRepo",
-      "keptVersion": "1.0.1.5",
-      "droppedVersion": "1.0.1.3"
+      "keptVersion": "1.1.2.11",
+      "droppedVersion": "1.1.2.7"
     },
     {
       "internalName": "ARControl",
@@ -3803,8 +3803,8 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.29",
-      "droppedVersion": "7.5.8.29"
+      "keptVersion": "7.5.8.30",
+      "droppedVersion": "7.5.8.30"
     },
     {
       "internalName": "vfallguy",
@@ -3867,7 +3867,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.33"
+      "droppedVersion": "7.5.8.34"
     },
     {
       "internalName": "RebornToolbox",
@@ -4531,7 +4531,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.0.0.14",
+      "keptVersion": "4.0.0.15",
       "droppedVersion": "4.0.0.14"
     },
     {
@@ -4762,7 +4762,7 @@
       "internalName": "SelkenBox",
       "kept": "Armoire Butler / Fashion Check",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.1.3.0",
+      "keptVersion": "0.1.4.0",
       "droppedVersion": "0.1.3.0"
     },
     {
@@ -5623,7 +5623,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.29",
+      "keptVersion": "7.5.8.30",
       "droppedVersion": "7.5.8.29"
     },
     {
@@ -6400,7 +6400,7 @@
       "internalName": "Henchman",
       "kept": "Knightmore",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.14",
+      "keptVersion": "4.0.0.15",
       "droppedVersion": "4.0.0.14"
     },
     {
@@ -6848,7 +6848,7 @@
       "internalName": "MappingTheRealm",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.4",
+      "keptVersion": "2.0.0.5",
       "droppedVersion": "2.0.0.4"
     },
     {
@@ -7534,7 +7534,7 @@
       "internalName": "SelkenBox",
       "kept": "Armoire Butler / Fashion Check",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.3.0",
+      "keptVersion": "0.1.4.0",
       "droppedVersion": "0.1.3.0"
     },
     {
@@ -8556,7 +8556,7 @@
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.8.29",
+      "keptVersion": "7.5.8.30",
       "droppedVersion": "0.0.0.281"
     },
     {
@@ -9274,18 +9274,18 @@
       "droppedVersion": "1.4.8"
     },
     {
-      "internalName": "AchManager",
-      "kept": "MEGA Repository",
-      "dropped": "SHOEGAZEssb DalamudPluginRepo",
-      "keptVersion": "1.7.0.0",
-      "droppedVersion": "1.7.0.0"
-    },
-    {
       "internalName": "Dagobert",
       "kept": "MEGA Repository",
       "dropped": "SHOEGAZEssb DalamudPluginRepo",
       "keptVersion": "1.15.1.0",
       "droppedVersion": "1.15.1.0"
+    },
+    {
+      "internalName": "AchManager",
+      "kept": "MEGA Repository",
+      "dropped": "SHOEGAZEssb DalamudPluginRepo",
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "SimpleCharacterSelectPlugin",
@@ -9505,32 +9505,25 @@
       "droppedVersion": "0.0.1.0"
     },
     {
-      "internalName": "DalamudRepoBrowser",
-      "kept": "MEGA Repository",
-      "dropped": "UnknownX7",
-      "keptVersion": "2.0.3.3",
-      "droppedVersion": "2.0.3.3"
-    },
-    {
-      "internalName": "OOBlugin",
-      "kept": "MEGA Repository",
-      "dropped": "UnknownX7",
-      "keptVersion": "1.1.2.11",
-      "droppedVersion": "1.1.2.11"
-    },
-    {
-      "internalName": "NoClippy",
-      "kept": "bees-repo",
-      "dropped": "UnknownX7",
-      "keptVersion": "0.5.0.24",
-      "droppedVersion": "0.5.0.24"
-    },
-    {
       "internalName": "ReAction",
       "kept": "DalamudRepoCollection",
       "dropped": "UnknownX7",
       "keptVersion": "69.1.6.5",
       "droppedVersion": "1.3.5.1"
+    },
+    {
+      "internalName": "Fractionality",
+      "kept": "MEGA Repository",
+      "dropped": "UnknownX7",
+      "keptVersion": "1.0.1.5",
+      "droppedVersion": "1.0.1.5"
+    },
+    {
+      "internalName": "DalamudRepoBrowser",
+      "kept": "MEGA Repository",
+      "dropped": "UnknownX7",
+      "keptVersion": "2.0.3.3",
+      "droppedVersion": "2.0.3.3"
     },
     {
       "internalName": "Cammy",
@@ -9540,11 +9533,18 @@
       "droppedVersion": "2.1.1.2"
     },
     {
-      "internalName": "Fractionality",
+      "internalName": "NoClippy",
+      "kept": "bees-repo",
+      "dropped": "UnknownX7",
+      "keptVersion": "0.5.0.24",
+      "droppedVersion": "0.5.0.24"
+    },
+    {
+      "internalName": "OOBlugin",
       "kept": "MEGA Repository",
       "dropped": "UnknownX7",
-      "keptVersion": "1.0.1.5",
-      "droppedVersion": "1.0.1.5"
+      "keptVersion": "1.1.2.11",
+      "droppedVersion": "1.1.2.11"
     },
     {
       "internalName": "BlackJackButtler",
@@ -9695,9 +9695,9 @@
     },
     {
       "internalName": "VIWI",
-      "kept": "MEGA Repository",
-      "dropped": "Vera's Repo",
-      "keptVersion": "0.0.0.68",
+      "kept": "Vera's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.0.69",
       "droppedVersion": "0.0.0.68"
     },
     {
@@ -11077,56 +11077,56 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.5.0.6",
-      "droppedVersion": "3.5.0.6"
+      "droppedVersion": "4.1.0.3"
     },
     {
       "internalName": "FrenRider",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.1.0.49",
-      "droppedVersion": "4.1.0.49"
+      "droppedVersion": "4.4.0.0"
     },
     {
       "internalName": "LootGoblin",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.1.1.29",
-      "droppedVersion": "1.1.1.29"
+      "droppedVersion": "1.1.1.30"
     },
     {
       "internalName": "MOGTOME",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.3.0.6",
-      "droppedVersion": "4.3.0.6"
+      "droppedVersion": "4.5.0.0"
     },
     {
       "internalName": "VERMAXION",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.39",
-      "droppedVersion": "3.0.0.39"
+      "droppedVersion": "3.2.0.0"
     },
     {
       "internalName": "HelloFellowHuman",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.25",
-      "droppedVersion": "2.0.0.25"
+      "droppedVersion": "2.0.0.26"
     },
     {
       "internalName": "ChocoboColourized",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.19",
-      "droppedVersion": "2.0.0.19"
+      "droppedVersion": "2.0.0.20"
     },
     {
       "internalName": "DhogGPT",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.21",
-      "droppedVersion": "2.0.0.21"
+      "droppedVersion": "2.0.0.22"
     },
     {
       "internalName": "DPS",
@@ -11140,84 +11140,84 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.20",
-      "droppedVersion": "3.0.0.20"
+      "droppedVersion": "3.0.0.21"
     },
     {
       "internalName": "Krangler",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.22",
-      "droppedVersion": "2.0.0.22"
+      "droppedVersion": "2.0.0.23"
     },
     {
       "internalName": "ChokeAbo",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.30",
-      "droppedVersion": "2.0.0.30"
+      "droppedVersion": "2.0.0.31"
     },
     {
       "internalName": "TTSL",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.0.0.21",
-      "droppedVersion": "1.0.0.21"
+      "droppedVersion": "1.0.0.22"
     },
     {
       "internalName": "botology",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.1.0.12",
-      "droppedVersion": "3.1.0.12"
+      "droppedVersion": "3.2.0.1"
     },
     {
       "internalName": "Coppelia",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.0.0.22",
-      "droppedVersion": "3.0.0.22"
+      "droppedVersion": "3.2.0.0"
     },
     {
       "internalName": "footballer",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.0.0.26",
-      "droppedVersion": "2.0.0.26"
+      "droppedVersion": "2.0.0.27"
     },
     {
       "internalName": "ADS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.2.0.4",
-      "droppedVersion": "2.2.0.4"
+      "droppedVersion": "2.4.0.0"
     },
     {
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.1.0.41",
-      "droppedVersion": "2.1.0.41"
+      "droppedVersion": "2.2.0.1"
     },
     {
       "internalName": "mom",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "5.1.0.1",
-      "droppedVersion": "5.1.0.1"
+      "droppedVersion": "5.1.0.2"
     },
     {
       "internalName": "DhogNav",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.1.0.1",
-      "droppedVersion": "3.1.0.1"
+      "droppedVersion": "3.1.0.2"
     },
     {
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.2.0.4",
-      "droppedVersion": "2.2.0.4"
+      "droppedVersion": "2.3.0.2"
     },
     {
       "internalName": "WigglyQuest",
@@ -11833,7 +11833,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.293",
-      "droppedVersion": "1.15.0.294"
+      "droppedVersion": "1.15.0.295"
     }
   ]
 }
