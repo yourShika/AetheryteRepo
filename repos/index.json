@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:43:06.423Z",
-  "contentHash": "60f3aa13abc643f1",
+  "generatedAt": "2026-12-27T13:14:34.320Z",
+  "contentHash": "36018ae5df8c6486",
   "totalPlugins": 659,
   "masterPlugins": 652,
   "currentApiLevel": 15,
@@ -2711,7 +2711,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "DalamudRepoCollection",
-      "keptVersion": "4.6.2.41",
+      "keptVersion": "4.6.2.42",
       "droppedVersion": "2.2.0.0"
     },
     {
@@ -3502,8 +3502,8 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "4.6.2.41",
-      "droppedVersion": "4.6.2.41"
+      "keptVersion": "4.6.2.42",
+      "droppedVersion": "4.6.2.42"
     },
     {
       "internalName": "YesAlready",
@@ -3530,8 +3530,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "16.1.0.3",
-      "droppedVersion": "16.1.0.3"
+      "keptVersion": "16.1.0.4",
+      "droppedVersion": "16.1.0.4"
     },
     {
       "internalName": "Marketbuddy",
@@ -4818,7 +4818,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.7.6",
+      "keptVersion": "1.4.7.9",
       "droppedVersion": "1.4.7.6"
     },
     {
@@ -5448,7 +5448,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.6.2.41",
+      "keptVersion": "4.6.2.42",
       "droppedVersion": "4.6.2.41"
     },
     {
@@ -7338,7 +7338,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "16.1.0.3",
+      "keptVersion": "16.1.0.4",
       "droppedVersion": "16.1.0.3"
     },
     {
@@ -7884,7 +7884,7 @@
       "internalName": "VanillaPlusBees",
       "kept": "bees-repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.7.6",
+      "keptVersion": "1.4.7.9",
       "droppedVersion": "1.4.7.6"
     },
     {
@@ -8535,7 +8535,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "4.6.2.41",
+      "keptVersion": "4.6.2.42",
       "droppedVersion": "4.4.3.9"
     },
     {
@@ -8829,7 +8829,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "16.1.0.3",
+      "keptVersion": "16.1.0.4",
       "droppedVersion": "4.13"
     },
     {
@@ -9886,7 +9886,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "zhouhuichen741/dalamud-plugins",
-      "keptVersion": "4.6.2.41",
+      "keptVersion": "4.6.2.42",
       "droppedVersion": "4.6.2.30"
     },
     {
@@ -10999,7 +10999,7 @@
       "internalName": "AutoRetainer",
       "kept": "Puni.sh (Ment)",
       "dropped": "Lzsony / dalamud-plugins-tw",
-      "keptVersion": "4.6.2.41",
+      "keptVersion": "4.6.2.42",
       "droppedVersion": "4.5.1.13"
     },
     {
@@ -11314,7 +11314,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "16.1.0.3",
+      "keptVersion": "16.1.0.4",
       "droppedVersion": "5.31"
     },
     {
@@ -11490,7 +11490,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.293",
-      "droppedVersion": "1.15.0.293"
+      "droppedVersion": "1.15.0.294"
     },
     {
       "internalName": "MidiBard2",
@@ -11755,7 +11755,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "16.1.0.3",
+      "keptVersion": "16.1.0.4",
       "droppedVersion": "99.0.0.0"
     },
     {
