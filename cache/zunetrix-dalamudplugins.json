@@ -1,14 +1,14 @@
 {
   "sourceId": "zunetrix-dalamudplugins",
   "url": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2026-12-27",
   "count": 4,
   "plugins": [
     {
       "Author": "Zune",
       "Name": "Master Of Puppets",
       "InternalName": "MasterOfPuppets",
-      "AssemblyVersion": "1.15.0.293",
+      "AssemblyVersion": "1.15.0.294",
       "DalamudApiLevel": 15,
       "Punchline": "Gremlins Control Center",
       "Description": "FFXIV plugin that lets you create and send custom actions (similar to in-game macros), either locally or via chat-based broadcast. It supports broadcasting actions to multiple clients locally, or through in-game chat channels such as Party, Linkshell, and Cross-World Linkshell. Use it to trigger custom actions like emotes, minions, mounts, fashion changes, and more.",
@@ -18,11 +18,11 @@
         "utility"
       ],
       "IconUrl": "https://i.imgur.com/uFq8py7.png",
-      "Changelog": "Auto login: waits for the character data to load before searching the worlds, and searches a second time if a world did not finish loading. Fixes cases where it went through every world without finding a character that was there.",
+      "Changelog": "Bars: show or hide the bars on this client with /mop bars on|off|toggle, or a single one with /mop bars off \"My Bar\". Commands: quotes are needed only for a value with spaces, so /mop performance on nameplates works without them.",
       "DownloadCount": 0,
-      "LastUpdate": "1798137934",
-      "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.293/MasterOfPuppets-1.15.0.293.zip",
-      "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.293/MasterOfPuppets-1.15.0.293.zip",
+      "LastUpdate": "1798323074",
+      "DownloadLinkInstall": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
+      "DownloadLinkUpdate": "https://github.com/zunetrix/MasterOfPuppets/releases/download/v1.15.0.294/MasterOfPuppets-1.15.0.294.zip",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "zunetrix-dalamudplugins",
