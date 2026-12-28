@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T19:45:45.256Z",
-  "contentHash": "53b12afa6e24ddb2",
+  "generatedAt": "2026-12-28T01:05:00.726Z",
+  "contentHash": "ca8828afd8c115fb",
   "totalPlugins": 659,
   "masterPlugins": 652,
   "currentApiLevel": 15,
@@ -2502,7 +2502,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.34"
+      "droppedVersion": "7.5.8.35"
     },
     {
       "internalName": "BossMod",
@@ -3530,8 +3530,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "16.1.0.4",
-      "droppedVersion": "16.1.0.4"
+      "keptVersion": "16.1.0.5",
+      "droppedVersion": "16.1.0.5"
     },
     {
       "internalName": "Marketbuddy",
@@ -3839,7 +3839,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.33"
+      "droppedVersion": "7.5.8.35"
     },
     {
       "internalName": "BossModReborn",
@@ -3867,7 +3867,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.34"
+      "droppedVersion": "7.5.8.35"
     },
     {
       "internalName": "RebornToolbox",
@@ -5082,9 +5082,9 @@
     },
     {
       "internalName": "FCCH",
-      "kept": "MEGA Repository",
-      "dropped": "Nexai's Repo",
-      "keptVersion": "2.8.0.0",
+      "kept": "Nexai's Repo",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.9.0.0",
       "droppedVersion": "2.8.0.0"
     },
     {
@@ -6125,9 +6125,9 @@
     },
     {
       "internalName": "FCCH",
-      "kept": "MEGA Repository",
+      "kept": "Nexai's Repo",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.8.0.0",
+      "keptVersion": "2.9.0.0",
       "droppedVersion": "2.8.0.0"
     },
     {
@@ -7338,7 +7338,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "16.1.0.4",
+      "keptVersion": "16.1.0.5",
       "droppedVersion": "16.1.0.3"
     },
     {
@@ -8829,7 +8829,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "16.1.0.4",
+      "keptVersion": "16.1.0.5",
       "droppedVersion": "4.13"
     },
     {
@@ -11314,7 +11314,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "16.1.0.4",
+      "keptVersion": "16.1.0.5",
       "droppedVersion": "5.31"
     },
     {
@@ -11755,7 +11755,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "16.1.0.4",
+      "keptVersion": "16.1.0.5",
       "droppedVersion": "99.0.0.0"
     },
     {
