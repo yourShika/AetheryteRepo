@@ -1,7 +1,7 @@
 {
   "sourceId": "kirisamevanilla-github-io-ffxiv-dalamudrepo-json",
   "url": "https://kirisamevanilla.github.io/ffxiv/dalamudrepo.json",
-  "fetchedAt": "2026-10-26",
+  "fetchedAt": "2026-12-28",
   "count": 7,
   "plugins": [
     {
@@ -47,7 +47,7 @@
       ],
       "RepoUrl": "https://github.com/SparkBarry/Radar",
       "IconUrl": "https://raw.githubusercontent.com/SparkBarry/Radar/main/Radar.png",
-      "AssemblyVersion": "2.1.1.7",
+      "AssemblyVersion": "2.2.0.0",
       "ApplicableVersion": "any",
       "IsHide": false,
       "IsTestingExclusive": false,
