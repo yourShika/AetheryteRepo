@@ -1,9 +1,9 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
+Zuletzt aktualisiert: **2026-12-29 23:36 UTC**
 
-- Plugins im Master-Feed: **651**
-- Plugins insgesamt (inkl. 18+): **658**
+- Plugins im Master-Feed: **652**
+- Plugins insgesamt (inkl. 18+): **659**
 - Quellen: **291**
 - Aktuelles Dalamud-API-Level: **15** (aufgenommen ab 13)
 - Als veraltet aussortiert: **352** → `repos/legacy.json`
@@ -26,7 +26,7 @@ Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
 | ✅ | [erdelf](https://puni.sh/api/repository/erdelf) | 2 | ok |
 | ✅ | [NightmareXIV](https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json) | 15 | ok |
 | ✅ | [CombatReborn](https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json) | 12 | ok |
-| ✅ | [Knightmore](https://puni.sh/api/repository/knightmore) | 4 | ok |
+| ✅ | [Knightmore](https://puni.sh/api/repository/knightmore) | 3 | ok |
 | ⚠️ | [XeldarAlz](https://raw.githubusercontent.com/XeldarAlz/DalamudPlugins/main/repo.json) | 16 | stale – `HTTP 404 Not Found` |
 | ✅ | [ReMakePlace](https://raw.githubusercontent.com/RemakePlace/plugin/master/ReMakePlacePlugin.json) | 1 | ok |
 | ⚠️ | [baanderson40](https://raw.githubusercontent.com/baanderson40/dalamud_plugins/master/repo.json) | 2 | stale – `HTTP 404 Not Found` |
@@ -143,7 +143,7 @@ Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
 | ✅ | [Maxunit / MyDalamudPlugins](https://raw.githubusercontent.com/Maxunit/MyDalamudPlugins/master/pluginmaster.json) | 3 | ok |
 | ✅ | [MCDFExport](https://raw.githubusercontent.com/NanaKhide/MCDExport/master/repo.json) | 1 | ok |
 | ✅ | [Meddle](https://raw.githubusercontent.com/PassiveModding/Meddle/main/repo.json) | 1 | ok |
-| ✅ | [MEGA Repository](https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json) | 475 | ok |
+| ✅ | [MEGA Repository](https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json) | 476 | ok |
 | ✅ | [Meisterlala / NekoFans](https://raw.githubusercontent.com/Meisterlala/NekoFans/master/repo.json) | 2 | ok |
 | ✅ | [MeowZWR / DalamudPlugin](https://raw.githubusercontent.com/MeowZWR/DalamudPlugin/main/repo.json) | 17 | ok |
 | ✅ | [MidiBard 2](https://raw.githubusercontent.com/reckhou/DalamudPlugins-Ori/api6/pluginmaster.json) | 1 | ok |
@@ -157,7 +157,7 @@ Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
 | ✅ | [Nala's Repo](https://puni.sh/api/repository/nala) | 2 | ok |
 | ✅ | [Namazu Sync](https://raw.githubusercontent.com/Friendly-Namazu/dalamud-repo/main/repo.json) | 1 | ok |
 | ✅ | [Nexai's Repo](https://puni.sh/api/repository/nexai) | 2 | ok |
-| ✅ | [NexusFFXIV DalamudRepo](https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json) | 442 | ok |
+| ✅ | [NexusFFXIV DalamudRepo](https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json) | 443 | ok |
 | ✅ | [NeXzRo/Repo](https://nexzro.github.io/Repo/repo.json) | 2 | ok |
 | ✅ | [NightmareXIV / Eternita-S alt repo](https://raw.githubusercontent.com/Eternita-S/MyDalamudPlugins/main/pluginmaster.json) | 15 | ok |
 | ✅ | [NiGuangOwO / DalamudPlugins](https://raw.githubusercontent.com/NiGuangOwO/DalamudPlugins/main/pluginmaster.json) | 35 | ok |
@@ -309,7 +309,7 @@ Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
 | Kategorie | Plugins | Feed |
 |---|---:|---|
 | 👗 Glamour & Charakter | 88 | `repos/glamour.json` |
-| ⚔️ Kampf & Rotation | 75 | `repos/combat.json` |
+| ⚔️ Kampf & Rotation | 76 | `repos/combat.json` |
 | 🤖 Automatisierung | 132 | `repos/automation.json` |
 | ⚒️ Crafting & Gathering | 30 | `repos/crafting.json` |
 | ✨ Quality of Life & UI | 166 | `repos/qol.json` |
@@ -329,14 +329,13 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Penumbra` | Penumbra `1.7.2.1` | Sea of Stars `1.7.2.1` |
 | `Glamourer` | Glamourer `1.7.1.3` | Sea of Stars `1.7.1.3` |
 | `DynamicBridge` | Sea of Stars `1.0.8.9` | NightmareXIV `1.0.8.9` |
-| `MappingTheRealm` | Puni.sh (Ment) `2.0.0.6` | Knightmore `1.9.9.9` |
 | `BossMod` | Veyn (BossMod) `7.5.8.30` | 44451516 / ffxiv_bossmod `7.5.8.6` |
 | `BossModReborn` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` | CombatReborn `7.5.8.39` |
 | `CustomizePlus` | Sea of Stars `2.2.1.3` | Aether Tools `2.2.1.3` |
 | `DailyRoutines` | AtmoOmen / DalamudPlugins `2.3.1.2` | AtmoOmen / DalamudPlugins `2.0.4.4` |
 | `DailyRoutines` | AtmoOmen / DalamudPlugins `2.3.1.2` | AtmoOmen / DalamudPlugins `1.9.3.3` |
 | `vnavmesh` | Veyn (BossMod) `1.2.3.15` | AtmoOmen / DalamudPlugins `0.9.5.0` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | CombatReborn `7.5.8.37` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | CombatReborn `7.5.8.39` |
 | `BossMod` | Veyn (BossMod) `7.5.8.30` | awgil plugin distribution `0.0.0.122` |
 | `vfaux` | Veyn (BossMod) `0.0.0.12` | awgil plugin distribution `0.0.0.4` |
 | `visland` | Veyn (BossMod) `0.0.0.153` | awgil plugin distribution `0.0.0.16` |
@@ -435,7 +434,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Lifestream` | NightmareXIV `2.6.1.10` | eScape `2.6.1.10` |
 | `TextAdvance` | NightmareXIV `3.3.0.1` | eScape `3.3.0.1` |
 | `DynamicBridge` | Sea of Stars `1.0.8.9` | eScape `1.0.8.9` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | eScape `7.5.8.37` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | eScape `7.5.8.38` |
 | `AutoDuty` | erdelf `0.0.0.409` | eScape `0.0.0.409` |
 | `Brio` | Sea of Stars `0.8.0.12` | Etheirys/WorldOfEtheirys `0.8.0.12` |
 | `HidePadlock` | Fr4nsson / MyDalamudPlugins `1.4.0.0` | Caraxi / DalamudPlugins `1.3.0.0` |
@@ -483,7 +482,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `YesAlready` | Puni.sh (Ment) `1.15.9.0` | MEGA Repository `1.15.9.0` |
 | `AutoHook` | Puni.sh (Ment) `6.1.1.7` | MEGA Repository `6.1.1.7` |
 | `WrathCombo` | Puni.sh (Ment) `1.0.4.29` | MEGA Repository `1.0.4.29` |
-| `Questionable` | Puni.sh (Ment) `16.1.0.8` | MEGA Repository `16.1.0.8` |
+| `Questionable` | Puni.sh (Ment) `16.1.0.9` | MEGA Repository `16.1.0.9` |
 | `Marketbuddy` | DalamudRepoCollection `0.3.0.0` | MEGA Repository `0.2.4.2` |
 | `Palantir` | Puni.sh (Ment) `0.0.0.10` | MEGA Repository `0.0.0.10` |
 | `MappingTheRealm` | Puni.sh (Ment) `2.0.0.6` | MEGA Repository `2.0.0.6` |
@@ -506,7 +505,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ObjectExplorer` | NightmareXIV `1.0.0.11` | MEGA Repository `1.0.0.11` |
 | `StandalonePluginManager` | NightmareXIV `1.0.0.5` | MEGA Repository `1.0.0.5` |
 | `Battlevest` | NightmareXIV `1.0.2.8` | MEGA Repository `1.0.2.8` |
-| `Stylist` | NightmareXIV `2.0.0.5` | MEGA Repository `2.0.0.5` |
+| `Stylist` | NightmareXIV `2.0.0.6` | MEGA Repository `2.0.0.6` |
 | `MinionRoulette` | InitialDet / MyDalamudPlugins `1.2.0.3` | MEGA Repository `1.2.0.3` |
 | `MidiBard2` | MEGA Repository `3.2.5.6` | DalamudRepoCollection `2.2.3.1` |
 | `BDTHPlugin` | eScape `1.7.4.2` | MEGA Repository `1.7.4.2` |
@@ -527,17 +526,17 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `vnavmesh` | Veyn (BossMod) `1.2.3.15` | MEGA Repository `1.2.3.15` |
 | `vsatisfy` | Veyn (BossMod) `0.0.0.53` | MEGA Repository `0.0.0.53` |
 | `MBT` | Herculezz's Repo `0.0.0.16` | MEGA Repository `0.0.0.16` |
-| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.35` |
+| `RotationSolver` | MEGA Repository `99.0.1.0` | CombatReborn `7.5.8.36` |
 | `BossModReborn` | MEGA Repository `99.0.1.0` | 44451516-ff14 / BossmodRebornCN `7.5.9.4` |
 | `ActionTimelineReborn` | CombatReborn `7.5.8.6` | MEGA Repository `7.5.8.6` |
 | `EasyZoomReborn` | CombatReborn `7.5.0.3` | MEGA Repository `7.5.0.3` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | MEGA Repository `7.5.8.37` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | MEGA Repository `7.5.8.39` |
 | `RebornToolbox` | CombatReborn `7.5.0.0` | MEGA Repository `7.5.0.0` |
 | `ZodiacBuddyReborn` | CombatReborn `7.5.6.1` | MEGA Repository `7.5.6.1` |
 | `PassportCheckerReborn` | CombatReborn `7.5.8.8` | MEGA Repository `7.5.8.8` |
 | `NoSillyReborn` | CombatReborn `7.5.8.5` | MEGA Repository `7.5.8.5` |
 | `HuntBuddyReborn` | CombatReborn `7.5.8.5` | MEGA Repository `7.5.8.5` |
-| `NavReborn` | CombatReborn `7.5.8.4` | MEGA Repository `7.5.8.4` |
+| `NavReborn` | CombatReborn `7.5.8.5` | MEGA Repository `7.5.8.5` |
 | `Understudy` | CombatReborn `1.0.0.8` | MEGA Repository `1.0.0.8` |
 | `SomethingNeedDoing` | Croizat's Repo `15.20` | MEGA Repository `15.20` |
 | `Automaton` | Croizat's Repo `69.242` | MEGA Repository `69.242` |
@@ -601,7 +600,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `BOCCHI` | OhKannaDuh `5.1.0.2` | MEGA Repository `5.1.0.2` |
 | `BodyFlux` | Body Flux `0.8.3.2` | MEGA Repository `0.8.3.2` |
 | `Buildingway` | Abyeon's Repo `1.0.1.6` | MEGA Repository `1.0.1.6` |
-| `CatTweaks` | Hako / 箱 `1.6.1.0` | MEGA Repository `1.6.1.0` |
+| `CatTweaks` | Hako / 箱 `1.7.0.0` | MEGA Repository `1.7.0.0` |
 | `ChatDeathRoll` | anya-hichu/DalamudPluginRepo `0.0.6.0` | MEGA Repository `0.0.6.0` |
 | `ChatGPTPlugin` | Eisenhuth / TrustworthyDalamudPlugins `1.1.2.6` | MEGA Repository `1.0.0.0` |
 | `ChilledLeves` | ICE (Island Sanctuary) `1.0.2.9` | MEGA Repository `1.0.2.9` |
@@ -726,7 +725,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ARControl` | a1hena/PluginRepository `14.2` | NexusFFXIV DalamudRepo `8.7` |
 | `ARControlPRTest2` | MEGA Repository `0.0.0.0` | NexusFFXIV DalamudRepo `0.0.0.0` |
 | `ARDiscard` | MEGA Repository `8.5` | NexusFFXIV DalamudRepo `8.5` |
-| `ArmoireAutoFill` | MEGA Repository `0.5.7.6` | NexusFFXIV DalamudRepo `0.5.7.6` |
+| `ArmoireAutoFill` | MEGA Repository `0.5.7.7` | NexusFFXIV DalamudRepo `0.5.7.7` |
 | `ArmouryCleaner` | MEGA Repository `1.0.18.0` | NexusFFXIV DalamudRepo `1.0.18.0` |
 | `Artisan` | Puni.sh (Ment) `5.0.5.0` | NexusFFXIV DalamudRepo `5.0.5.0` |
 | `ArtisansMaterialBoard` | MEGA Repository `1.0.0.1` | NexusFFXIV DalamudRepo `1.0.0.1` |
@@ -754,7 +753,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Automaton` | Croizat's Repo `69.242` | NexusFFXIV DalamudRepo `69.242` |
 | `AutoMinion` | Asuna's Repo `1.1.0.10` | NexusFFXIV DalamudRepo `1.1.0.10` |
 | `AutoPillion` | Aida-Enna XIVPlugins `1.0.0.6` | NexusFFXIV DalamudRepo `1.0.0.6` |
-| `AutoPotion` | MEGA Repository `0.2.5.10` | NexusFFXIV DalamudRepo `0.2.5.10` |
+| `AutoPotion` | MEGA Repository `0.2.5.11` | NexusFFXIV DalamudRepo `0.2.5.11` |
 | `AutoPvpSeriesGrind` | MEGA Repository `2.19.0.1` | NexusFFXIV DalamudRepo `2.19.0.1` |
 | `AutoRetainer` | Puni.sh (Ment) `4.6.2.43` | NexusFFXIV DalamudRepo `4.6.2.43` |
 | `AutoSeller` | MEGA Repository `1.9.0.0` | NexusFFXIV DalamudRepo `1.9.0.0` |
@@ -776,7 +775,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `BetterDiscordRichPresence` | MEGA Repository `1.2.1.0` | NexusFFXIV DalamudRepo `1.2.1.0` |
 | `BetterTargetingSystemPvP` | MEGA Repository `7.5.0.4` | NexusFFXIV DalamudRepo `7.5.0.4` |
 | `BigMac` | ElfShelf `1.2.0.0` | NexusFFXIV DalamudRepo `1.2.0.0` |
-| `BlackJackButtler` | MEGA Repository `2.0.2.0` | NexusFFXIV DalamudRepo `2.0.2.0` |
+| `BlackJackButtler` | MEGA Repository `2.0.3.0` | NexusFFXIV DalamudRepo `2.0.3.0` |
 | `BMRVariantLoader` | MEGA Repository `4.1.1.0` | NexusFFXIV DalamudRepo `4.1.1.0` |
 | `BOCCHI` | OhKannaDuh `5.1.0.2` | NexusFFXIV DalamudRepo `5.1.0.2` |
 | `BodyFlux` | Body Flux `0.8.3.2` | NexusFFXIV DalamudRepo `0.8.3.2` |
@@ -794,7 +793,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Callouts` | MEGA Repository `1.4.0.0` | NexusFFXIV DalamudRepo `1.4.0.0` |
 | `Cammy` | bees-repo `2.1.1.2` | NexusFFXIV DalamudRepo `2.1.1.2` |
 | `CarbunclePartner` | MEGA Repository `1.5.0.0` | NexusFFXIV DalamudRepo `1.5.0.0` |
-| `CatTweaks` | Hako / 箱 `1.6.1.0` | NexusFFXIV DalamudRepo `1.6.1.0` |
+| `CatTweaks` | Hako / 箱 `1.7.0.0` | NexusFFXIV DalamudRepo `1.7.0.0` |
 | `CCAnonymizer` | MEGA Repository `0.4.1.1` | NexusFFXIV DalamudRepo `0.4.1.1` |
 | `ChatDeathRoll` | anya-hichu/DalamudPluginRepo `0.0.6.0` | NexusFFXIV DalamudRepo `0.0.6.0` |
 | `ChatGPTPlugin` | Eisenhuth / TrustworthyDalamudPlugins `1.1.2.6` | NexusFFXIV DalamudRepo `1.0.0.0` |
@@ -820,6 +819,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `CrystalSync` | kcuY plugins `1.8.0.0` | NexusFFXIV DalamudRepo `1.8.0.0` |
 | `CrystariumBoutique` | MEGA Repository `0.1.5.0` | NexusFFXIV DalamudRepo `0.1.5.0` |
 | `CurrencyBoard` | MEGA Repository `1.0.0.1` | NexusFFXIV DalamudRepo `1.0.0.1` |
+| `CurrencyTrackerReborn` | MEGA Repository `1.7.0.0` | NexusFFXIV DalamudRepo `1.7.0.0` |
 | `CursorTrailIndicators` | MEGA Repository `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
 | `CustomizePlus` | Sea of Stars `2.2.1.3` | NexusFFXIV DalamudRepo `2.2.1.101` |
 | `CutsceneTranscripts` | MEGA Repository `0.1.3.0` | NexusFFXIV DalamudRepo `0.1.3.0` |
@@ -828,7 +828,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `DailyDutyBees` | bees-repo `6.1.2.10` | NexusFFXIV DalamudRepo `6.1.2.10` |
 | `Dalamud.LoadingImage2` | MEGA Repository `1.0.0.23` | NexusFFXIV DalamudRepo `1.0.0.23` |
 | `Dancy` | kcuY plugins `0.3.0.0` | NexusFFXIV DalamudRepo `0.3.0.0` |
-| `DDuck` | MEGA Repository `2.3.2.0` | NexusFFXIV DalamudRepo `2.3.2.0` |
+| `DDuck` | MEGA Repository `2.3.2.1` | NexusFFXIV DalamudRepo `2.3.2.1` |
 | `Deliveroo` | MEGA Repository `7.5.0.2` | NexusFFXIV DalamudRepo `7.5.0.2` |
 | `DeterministicPose` | anya-hichu/DalamudPluginRepo `0.0.5.0` | NexusFFXIV DalamudRepo `0.0.5.0` |
 | `devLibra` | MEGA Repository `1.0.1.3` | NexusFFXIV DalamudRepo `1.0.1.3` |
@@ -841,7 +841,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `DMUMits` | MEGA Repository `0.1.0.20` | NexusFFXIV DalamudRepo `0.1.0.20` |
 | `DMUP4DebuffHelper` | MEGA Repository `0.1.0.18` | NexusFFXIV DalamudRepo `0.1.0.18` |
 | `DozeAnywhere` | MEGA Repository `15.0.0.0` | NexusFFXIV DalamudRepo `15.0.0.0` |
-| `DPS` | MEGA Repository `4.0.0.5` | NexusFFXIV DalamudRepo `4.0.0.5` |
+| `DPS` | MEGA Repository `4.0.0.6` | NexusFFXIV DalamudRepo `4.0.0.6` |
 | `Dropbox` | kawaii's repo `1.0.2.15` | NexusFFXIV DalamudRepo `1.0.2.15` |
 | `DSREyeLocator` | NightmareXIV `2.0.1.10` | NexusFFXIV DalamudRepo `2.0.1.10` |
 | `DTROverlay` | MEGA Repository `2.1.0.0` | NexusFFXIV DalamudRepo `2.1.0.0` |
@@ -866,7 +866,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `FyteClub` | FyteClub `5.0.14` | NexusFFXIV DalamudRepo `5.0.14` |
 | `GambaAssistant` | MEGA Repository `0.1.9.1` | NexusFFXIV DalamudRepo `0.1.9.1` |
 | `GambaWhere` | MEGA Repository `1.0.9.0` | NexusFFXIV DalamudRepo `1.0.9.0` |
-| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | NexusFFXIV DalamudRepo `7.5.8.37` |
+| `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | NexusFFXIV DalamudRepo `7.5.8.39` |
 | `GatherChill` | ICE (Island Sanctuary) `1.0.0.21` | NexusFFXIV DalamudRepo `1.0.0.21` |
 | `Gearsetter` | MEGA Repository `4.3` | NexusFFXIV DalamudRepo `4.3` |
 | `GilDelta` | MEGA Repository `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
@@ -879,7 +879,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `GlamourSorter` | MEGA Repository `1.3.0.19` | NexusFFXIV DalamudRepo `1.3.0.19` |
 | `GlamourThis` | Glamour This `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
 | `GlamShuffle` | Glam Shuffle `1.0.0.8` | NexusFFXIV DalamudRepo `1.0.0.8` |
-| `GluttonyCombo` | MEGA Repository `1.0.4.350` | NexusFFXIV DalamudRepo `1.0.4.350` |
+| `GluttonyCombo` | MEGA Repository `1.0.4.351` | NexusFFXIV DalamudRepo `1.0.4.351` |
 | `Goetia` | MEGA Repository `1.1.2.0` | NexusFFXIV DalamudRepo `1.1.2.0` |
 | `GposeCameraSaver` | Gpose Camera Saver `1.0.1.0` | NexusFFXIV DalamudRepo `1.0.1.0` |
 | `GposeCast` | Gpose Cast `0.9.0.7` | NexusFFXIV DalamudRepo `0.9.0.7` |
@@ -922,20 +922,20 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Krangler` | MEGA Repository `2.0.0.23` | NexusFFXIV DalamudRepo `2.0.0.23` |
 | `Ktisis` | Sea of Stars `0.4.1.2` | NexusFFXIV DalamudRepo `0.4.1.2` |
 | `Kupopop` | MEGA Repository `1.2.1.0` | NexusFFXIV DalamudRepo `1.2.1.0` |
-| `LazyCrafter` | MEGA Repository `0.1.7.13` | NexusFFXIV DalamudRepo `0.1.7.13` |
-| `LazyCrucible` | MEGA Repository `0.1.9.24` | NexusFFXIV DalamudRepo `0.1.9.24` |
-| `LazyCurrencySpender` | MEGA Repository `1.3.1.8` | NexusFFXIV DalamudRepo `1.3.1.8` |
-| `LazyFateAutomation` | MEGA Repository `0.0.3.14` | NexusFFXIV DalamudRepo `0.0.3.14` |
-| `LazyFishSitter` | MEGA Repository `0.1.5.7` | NexusFFXIV DalamudRepo `0.1.5.7` |
-| `LazyFoodBuff` | MEGA Repository `0.1.5.6` | NexusFFXIV DalamudRepo `0.1.5.6` |
-| `LazyGearCollector` | MEGA Repository `0.0.2.5` | NexusFFXIV DalamudRepo `0.0.2.5` |
-| `LazyHub` | MEGA Repository `0.1.1.1` | NexusFFXIV DalamudRepo `0.1.1.1` |
+| `LazyCrafter` | MEGA Repository `0.1.7.20` | NexusFFXIV DalamudRepo `0.1.7.20` |
+| `LazyCrucible` | MEGA Repository `0.1.9.26` | NexusFFXIV DalamudRepo `0.1.9.26` |
+| `LazyCurrencySpender` | MEGA Repository `1.3.1.10` | NexusFFXIV DalamudRepo `1.3.1.10` |
+| `LazyFateAutomation` | MEGA Repository `0.0.3.18` | NexusFFXIV DalamudRepo `0.0.3.18` |
+| `LazyFishSitter` | MEGA Repository `0.1.5.10` | NexusFFXIV DalamudRepo `0.1.5.10` |
+| `LazyFoodBuff` | MEGA Repository `0.1.5.7` | NexusFFXIV DalamudRepo `0.1.5.7` |
+| `LazyGearCollector` | MEGA Repository `0.0.2.7` | NexusFFXIV DalamudRepo `0.0.2.7` |
+| `LazyHub` | MEGA Repository `0.1.1.40` | NexusFFXIV DalamudRepo `0.1.1.40` |
 | `LazyHunt` | MEGA Repository `0.0.0.0` | NexusFFXIV DalamudRepo `0.0.0.0` |
 | `LazyLoot` | Puni.sh (Ment) `5.4.0.0` | NexusFFXIV DalamudRepo `5.4.0.0` |
-| `LazyMarketCompanion` | MEGA Repository `0.2.8.26` | NexusFFXIV DalamudRepo `0.2.8.26` |
-| `LazyRetainerLive` | MEGA Repository `0.1.0.7` | NexusFFXIV DalamudRepo `0.1.0.7` |
-| `LazySkywardTracker` | MEGA Repository `0.0.3.7` | NexusFFXIV DalamudRepo `0.0.3.7` |
-| `LazyWTMath` | MEGA Repository `3.2.3.8` | NexusFFXIV DalamudRepo `3.2.3.8` |
+| `LazyMarketCompanion` | MEGA Repository `0.2.8.32` | NexusFFXIV DalamudRepo `0.2.8.32` |
+| `LazyRetainerLive` | MEGA Repository `0.1.0.9` | NexusFFXIV DalamudRepo `0.1.0.9` |
+| `LazySkywardTracker` | MEGA Repository `0.0.3.9` | NexusFFXIV DalamudRepo `0.0.3.9` |
+| `LazyWTMath` | MEGA Repository `3.2.3.41` | NexusFFXIV DalamudRepo `3.2.3.41` |
 | `LeashPlugin` | MEGA Repository `0.1.0.1` | NexusFFXIV DalamudRepo `0.1.0.1` |
 | `Ledger` | ElfShelf `2.0.0.0` | NexusFFXIV DalamudRepo `2.0.0.0` |
 | `Lifestream` | NightmareXIV `2.6.1.10` | NexusFFXIV DalamudRepo `2.6.1.10` |
@@ -979,7 +979,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `MSQGauge` | MEGA Repository `15.0.0.0` | NexusFFXIV DalamudRepo `15.0.0.0` |
 | `NaelPlugin` | Eisenhuth / TrustworthyDalamudPlugins `1.5.0.4` | NexusFFXIV DalamudRepo `1.1.2.0` |
 | `NalaPF` | MEGA Repository `1.1.0.1` | NexusFFXIV DalamudRepo `1.1.0.1` |
-| `NavReborn` | CombatReborn `7.5.8.4` | NexusFFXIV DalamudRepo `7.5.8.4` |
+| `NavReborn` | CombatReborn `7.5.8.5` | NexusFFXIV DalamudRepo `7.5.8.5` |
 | `NearCameraVisible` | MEGA Repository `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
 | `NecroLens` | Jukka's repo `1.0.8.12` | NexusFFXIV DalamudRepo `1.0.8.12` |
 | `NoClippy` | bees-repo `0.5.0.24` | NexusFFXIV DalamudRepo `0.5.0.24` |
@@ -1022,10 +1022,10 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ProximityVoiceChat` | Proximity Voice Chat `0.5.16.0` | NexusFFXIV DalamudRepo `0.5.16.0` |
 | `PullReady` | MEGA Repository `1.0.0.1` | NexusFFXIV DalamudRepo `1.0.0.1` |
 | `PvpAutoLb` | MEGA Repository `1.6.0.0` | NexusFFXIV DalamudRepo `1.6.0.0` |
-| `PvPSolver` | MEGA Repository `0.1.2.18` | NexusFFXIV DalamudRepo `0.1.2.18` |
-| `QSTCompanion` | MEGA Repository `1.1.39.0` | NexusFFXIV DalamudRepo `1.1.39.0` |
+| `PvPSolver` | MEGA Repository `0.1.2.48` | NexusFFXIV DalamudRepo `0.1.2.48` |
+| `QSTCompanion` | MEGA Repository `1.1.40.0` | NexusFFXIV DalamudRepo `1.1.40.0` |
 | `Quack` | anya-hichu/DalamudPluginRepo `0.1.5.0` | NexusFFXIV DalamudRepo `0.1.5.0` |
-| `Questionable` | Puni.sh (Ment) `16.1.0.8` | NexusFFXIV DalamudRepo `16.1.0.8` |
+| `Questionable` | Puni.sh (Ment) `16.1.0.9` | NexusFFXIV DalamudRepo `16.1.0.9` |
 | `QuestNav` | MEGA Repository `1.1.21.0` | NexusFFXIV DalamudRepo `1.1.21.0` |
 | `QuickTransfer` | Kage `2.2.0.2` | NexusFFXIV DalamudRepo `2.2.0.2` |
 | `QuietTips` | MEGA Repository `1.0.3.0` | NexusFFXIV DalamudRepo `1.0.3.0` |
@@ -1082,7 +1082,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `StarfallStudio` | MEGA Repository `0.2.37` | NexusFFXIV DalamudRepo `0.2.37` |
 | `StingyShopper` | MEGA Repository `0.0.0.0` | NexusFFXIV DalamudRepo `0.0.0.0` |
 | `StratOverlay` | MEGA Repository `1.0.0.1` | NexusFFXIV DalamudRepo `1.0.0.1` |
-| `Stylist` | NightmareXIV `2.0.0.5` | NexusFFXIV DalamudRepo `2.0.0.5` |
+| `Stylist` | NightmareXIV `2.0.0.6` | NexusFFXIV DalamudRepo `2.0.0.6` |
 | `Sundouleia` | MEGA Repository `1.2.5.2` | NexusFFXIV DalamudRepo `1.2.5.2` |
 | `SupermarketSweep` | MEGA Repository `1.0.6.7` | NexusFFXIV DalamudRepo `1.0.6.7` |
 | `Tabnado` | MEGA Repository `1.7.0.0` | NexusFFXIV DalamudRepo `1.7.0.0` |
@@ -1097,7 +1097,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `TouristMod` | Aly `1.15.1000.18` | NexusFFXIV DalamudRepo `1.15.1000.18` |
 | `TripleTriadTracker` | MEGA Repository `0.0.0.2` | NexusFFXIV DalamudRepo `0.0.0.2` |
 | `TruePing` | MEGA Repository `0.1.2.0` | NexusFFXIV DalamudRepo `0.1.2.0` |
-| `TruthOrDare` | MEGA Repository `1.0.0.0` | NexusFFXIV DalamudRepo `1.0.0.0` |
+| `TruthOrDare` | MEGA Repository `2.0.1.1` | NexusFFXIV DalamudRepo `2.0.1.1` |
 | `TTSL` | MEGA Repository `1.0.0.22` | NexusFFXIV DalamudRepo `1.0.0.22` |
 | `TyrianTargeting` | MEGA Repository `0.2.21.0` | NexusFFXIV DalamudRepo `0.2.21.0` |
 | `UndercutterFFXIV` | MEGA Repository `1.1.57.0` | NexusFFXIV DalamudRepo `1.1.57.0` |
@@ -1163,7 +1163,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ObjectExplorer` | NightmareXIV `1.0.0.11` | NightmareXIV / Eternita-S alt repo `1.0.0.11` |
 | `StandalonePluginManager` | NightmareXIV `1.0.0.5` | NightmareXIV / Eternita-S alt repo `1.0.0.5` |
 | `Battlevest` | NightmareXIV `1.0.2.8` | NightmareXIV / Eternita-S alt repo `1.0.2.8` |
-| `Stylist` | NightmareXIV `2.0.0.5` | NightmareXIV / Eternita-S alt repo `2.0.0.5` |
+| `Stylist` | NightmareXIV `2.0.0.6` | NightmareXIV / Eternita-S alt repo `2.0.0.6` |
 | `AetheryteLinkInChat` | NiGuangOwO / DalamudPlugins `7.5.2.2` | MEGA Repository `7.5.2.0` |
 | `AetheryteLinkInChat` | NiGuangOwO / DalamudPlugins `7.5.2.2` | NiGuangOwO / DalamudPlugins `7.3.0.0` |
 | `AetheryteLinkInChat` | NiGuangOwO / DalamudPlugins `7.5.2.2` | NiGuangOwO / DalamudPlugins `7.3.1.41` |
@@ -1238,7 +1238,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `PandorasBox` | Puni.sh (Ment) `1.7.0.12` | nite-cat / the-giga-repo `1.6.2.2` |
 | `Penumbra` | Penumbra `1.7.2.1` | nite-cat / the-giga-repo `1.3.2.0` |
 | `Prioritizer` | NightmareXIV `2.0.1.4` | nite-cat / the-giga-repo `2.0.1.0` |
-| `Questionable` | Puni.sh (Ment) `16.1.0.8` | nite-cat / the-giga-repo `4.13` |
+| `Questionable` | Puni.sh (Ment) `16.1.0.9` | nite-cat / the-giga-repo `4.13` |
 | `ReAction` | DalamudRepoCollection `69.1.6.5` | nite-cat / the-giga-repo `1.3.4.0` |
 | `RebornToolbox` | CombatReborn `7.5.0.0` | nite-cat / the-giga-repo `7.1.1.1` |
 | `RotationSolver` | MEGA Repository `99.0.1.0` | nite-cat / the-giga-repo `7.1.5.38` |
@@ -1266,7 +1266,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ChocoboRacingGamba` | MEGA Repository `1.0.7.0` | OOF Games `1.0.7.0` |
 | `GambaWhere` | MEGA Repository `1.0.9.0` | OOF Games `1.0.9.0` |
 | `MiniGamesEmporium` | MEGA Repository `0.0.16.5` | OOF Games `0.0.16.5` |
-| `TruthOrDare` | MEGA Repository `1.0.0.0` | OOF Games `1.0.0.0` |
+| `TruthOrDare` | MEGA Repository `2.0.1.1` | OOF Games `2.0.1.1` |
 | `NeonCastbarPlugin` | oorzkws/DalamudPlugins `7.0.1.0` | DalamudRepoCollection `1.4.2.1` |
 | `AutoVisor` | Ottermandias / AutoVisor `1.4.4.1` | DalamudRepoCollection `1.2.3.0` |
 | `Lemegeton` | Paissa Heavy Industries `1.0.8.7` | nite-cat / the-giga-repo `1.0.6.2` |
@@ -1341,7 +1341,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ReAction` | DalamudRepoCollection `69.1.6.5` | UnknownX7 `1.3.5.1` |
 | `Cammy` | bees-repo `2.1.1.2` | UnknownX7 `2.1.1.2` |
 | `Fractionality` | MEGA Repository `1.0.1.5` | UnknownX7 `1.0.1.5` |
-| `BlackJackButtler` | MEGA Repository `2.0.2.0` | Vali's Repo `2.0.2.0` |
+| `BlackJackButtler` | MEGA Repository `2.0.3.0` | Vali's Repo `2.0.3.0` |
 | `IAmReady` | MEGA Repository `1.1.0.0` | Vali's Repo `1.1.0.0` |
 | `Burnout` | MEGA Repository `1.0.0.1` | Vali's Repo `1.0.0.1` |
 | `ActiveVenueFinder` | MEGA Repository `2.2.0.1` | Vali's Repo `2.2.0.1` |
@@ -1440,7 +1440,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Cammy` | bees-repo `2.1.1.2` | Ayoubsn93 / ne `2.1.0.11` |
 | `DalamudRepoBrowser` | MEGA Repository `2.0.3.3` | Ayoubsn93 / ne `2.0.3.3` |
 | `Skippy` | Hako / 箱 `2.3.2.0` | BoxuChan / Hako `2.3.2.0` |
-| `CatTweaks` | Hako / 箱 `1.6.1.0` | BoxuChan / Hako `1.6.1.0` |
+| `CatTweaks` | Hako / 箱 `1.7.0.0` | BoxuChan / Hako `1.7.0.0` |
 | `Resonant` | DalamudRepoCollection `0.0.0.6` | Cloa / resonant `0.0.0.6` |
 | `Penumbra` | Penumbra `1.7.2.1` | cycleapple / DalamudPlugins-TW `1.5.1.26` |
 | `SimpleHeels` | Sea of Stars `0.11.1.14` | cycleapple / DalamudPlugins-TW `0.10.7.5` |
@@ -1454,23 +1454,23 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `DutyAnnouncer` | DalamudRepoCollection `1.0.2.0` | Cyenia / DalamudPlugins `1.7.5.0` |
 | `SpiritbondWatcher` | DalamudRepoCollection `1.1.0.0` | Cyenia / DalamudPlugins `1.7.5.0` |
 | `JobIcons2` | DalamudRepoCollection `6.2.0.2` | Cyenia / DalamudPlugins `6.5.8.0` |
-| `PvPSolver` | MEGA Repository `0.1.2.18` | dajoey / lalalazy `0.1.2.18` |
-| `AutoPotion` | MEGA Repository `0.2.5.10` | dajoey / lalalazy `0.2.5.10` |
-| `ArmoireAutoFill` | MEGA Repository `0.5.7.6` | dajoey / lalalazy `0.5.7.6` |
-| `GluttonyCombo` | MEGA Repository `1.0.4.350` | dajoey / lalalazy `1.0.4.350` |
-| `LazyWTMath` | MEGA Repository `3.2.3.8` | dajoey / lalalazy `3.2.3.8` |
-| `LazyCurrencySpender` | MEGA Repository `1.3.1.8` | dajoey / lalalazy `1.3.1.8` |
-| `LazyFateAutomation` | MEGA Repository `0.0.3.14` | dajoey / lalalazy `0.0.3.14` |
-| `LazySkywardTracker` | MEGA Repository `0.0.3.7` | dajoey / lalalazy `0.0.3.7` |
-| `LazyFoodBuff` | MEGA Repository `0.1.5.6` | dajoey / lalalazy `0.1.5.6` |
-| `LazyGearCollector` | MEGA Repository `0.0.2.5` | dajoey / lalalazy `0.0.2.5` |
-| `LazyCrafter` | MEGA Repository `0.1.7.13` | dajoey / lalalazy `0.1.7.13` |
-| `LazyMarketCompanion` | MEGA Repository `0.2.8.26` | dajoey / lalalazy `0.2.8.26` |
-| `LazyFishSitter` | MEGA Repository `0.1.5.7` | dajoey / lalalazy `0.1.5.7` |
-| `LazyRetainerLive` | MEGA Repository `0.1.0.7` | dajoey / lalalazy `0.1.0.7` |
+| `PvPSolver` | MEGA Repository `0.1.2.48` | dajoey / lalalazy `0.1.2.48` |
+| `AutoPotion` | MEGA Repository `0.2.5.11` | dajoey / lalalazy `0.2.5.11` |
+| `ArmoireAutoFill` | MEGA Repository `0.5.7.7` | dajoey / lalalazy `0.5.7.7` |
+| `GluttonyCombo` | MEGA Repository `1.0.4.351` | dajoey / lalalazy `1.0.4.351` |
+| `LazyWTMath` | MEGA Repository `3.2.3.41` | dajoey / lalalazy `3.2.3.41` |
+| `LazyCurrencySpender` | MEGA Repository `1.3.1.10` | dajoey / lalalazy `1.3.1.10` |
+| `LazyFateAutomation` | MEGA Repository `0.0.3.18` | dajoey / lalalazy `0.0.3.18` |
+| `LazySkywardTracker` | MEGA Repository `0.0.3.9` | dajoey / lalalazy `0.0.3.9` |
+| `LazyFoodBuff` | MEGA Repository `0.1.5.7` | dajoey / lalalazy `0.1.5.7` |
+| `LazyGearCollector` | MEGA Repository `0.0.2.7` | dajoey / lalalazy `0.0.2.7` |
+| `LazyCrafter` | MEGA Repository `0.1.7.20` | dajoey / lalalazy `0.1.7.20` |
+| `LazyMarketCompanion` | MEGA Repository `0.2.8.32` | dajoey / lalalazy `0.2.8.32` |
+| `LazyFishSitter` | MEGA Repository `0.1.5.10` | dajoey / lalalazy `0.1.5.10` |
+| `LazyRetainerLive` | MEGA Repository `0.1.0.9` | dajoey / lalalazy `0.1.0.9` |
 | `ARControlPRTest2` | MEGA Repository `0.0.0.0` | dajoey / lalalazy `0.0.0.0` |
-| `LazyCrucible` | MEGA Repository `0.1.9.24` | dajoey / lalalazy `0.1.9.24` |
-| `LazyHub` | MEGA Repository `0.1.1.1` | dajoey / lalalazy `0.1.1.1` |
+| `LazyCrucible` | MEGA Repository `0.1.9.26` | dajoey / lalalazy `0.1.9.26` |
+| `LazyHub` | MEGA Repository `0.1.1.40` | dajoey / lalalazy `0.1.1.40` |
 | `LazyHunt` | MEGA Repository `0.0.0.0` | dajoey / lalalazy `0.0.0.0` |
 | `InventoryTools` | Caraxi / DalamudPlugins `1.1.0.6` | dal4kr / Dalamud.Resources `4242.14.1.2` |
 | `BossModReborn` | MEGA Repository `99.0.1.0` | dal4kr / Dalamud.Resources `7.4.5.14` |
@@ -1567,7 +1567,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `HelloFellowHuman` | MEGA Repository `2.0.0.26` | McVaxius / TheDumpsterFire `2.0.0.26` |
 | `ChocoboColourized` | MEGA Repository `2.0.0.20` | McVaxius / TheDumpsterFire `2.0.0.20` |
 | `DhogGPT` | MEGA Repository `2.0.0.22` | McVaxius / TheDumpsterFire `2.0.0.22` |
-| `DPS` | MEGA Repository `4.0.0.5` | McVaxius / TheDumpsterFire `4.0.0.6` |
+| `DPS` | MEGA Repository `4.0.0.6` | McVaxius / TheDumpsterFire `4.0.0.6` |
 | `dheacon` | MEGA Repository `3.0.0.21` | McVaxius / TheDumpsterFire `3.0.0.21` |
 | `Krangler` | MEGA Repository `2.0.0.23` | McVaxius / TheDumpsterFire `2.0.0.23` |
 | `ChokeAbo` | MEGA Repository `2.0.0.31` | McVaxius / TheDumpsterFire `2.0.0.31` |
@@ -1579,10 +1579,10 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `dad` | MEGA Repository `2.2.0.3` | McVaxius / TheDumpsterFire `2.2.0.3` |
 | `mom` | MEGA Repository `5.1.0.2` | McVaxius / TheDumpsterFire `5.1.0.2` |
 | `DhogNav` | MEGA Repository `3.1.0.2` | McVaxius / TheDumpsterFire `3.1.0.2` |
-| `DDuck` | MEGA Repository `2.3.2.0` | McVaxius / TheDumpsterFire `2.3.2.1` |
+| `DDuck` | MEGA Repository `2.3.2.1` | McVaxius / TheDumpsterFire `2.3.2.1` |
 | `WigglyQuest` | MEGA Repository `7.5.37` | McVaxius / TheDumpsterFire `7.5.37` |
 | `Influx` | MEGA Repository `7.5.4` | McVaxius / TheDumpsterFire `7.5.4` |
-| `QSTCompanion` | MEGA Repository `1.1.39.0` | McVaxius / TheDumpsterFire `1.1.40.0` |
+| `QSTCompanion` | MEGA Repository `1.1.40.0` | McVaxius / TheDumpsterFire `1.1.40.0` |
 | `BozjaSuite` | MEGA Repository `0.1.1.0` | McVaxius / TheDumpsterFire `0.1.1.0` |
 | `ZodiacHelper` | MEGA Repository `0.9.1.0` | McVaxius / TheDumpsterFire `0.9.1.0` |
 | `AnimaHelper` | MEGA Repository `0.1.1.0` | McVaxius / TheDumpsterFire `0.1.1.0` |
@@ -1593,7 +1593,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `BossModReborn` | MEGA Repository `99.0.1.0` | nihil-string / puppys-plugins `0.0.0.9` |
 | `TextAdvance` | NightmareXIV `3.3.0.1` | nihil-string / puppys-plugins `3.2.4.12` |
 | `Lifestream` | NightmareXIV `2.6.1.10` | nihil-string / puppys-plugins `2.5.3.26` |
-| `Questionable` | Puni.sh (Ment) `16.1.0.8` | nihil-string / puppys-plugins `5.31` |
+| `Questionable` | Puni.sh (Ment) `16.1.0.9` | nihil-string / puppys-plugins `5.31` |
 | `AutoDuty` | erdelf `0.0.0.409` | nihil-string / puppys-plugins `0.0.0.307` |
 | `Splatoon` | Puni.sh (Ment) `3.9.2.34` | nihil-string / puppys-plugins `3.7.0.12` |
 | `Artisan` | Puni.sh (Ment) `5.0.5.0` | OLDBAI213 / ff14-dalamud-plugin-zh `4.0.5.16` |
@@ -1655,8 +1655,8 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Glamourer` | Glamourer `1.7.1.3` | wasdcxz / DalamudPlugins `1.7.1.3` |
 | `WigglyQuest` | MEGA Repository `7.5.37` | WigglyCorp / DalamudPlugins `7.5.37` |
 | `Influx` | MEGA Repository `7.5.4` | WigglyCorp / DalamudPlugins `7.5.4` |
-| `QSTCompanion` | MEGA Repository `1.1.39.0` | WigglyCorp / DalamudPlugins `1.1.40.0` |
-| `Questionable` | Puni.sh (Ment) `16.1.0.8` | WigglyCorp / DalamudPlugins `99.0.0.0` |
+| `QSTCompanion` | MEGA Repository `1.1.40.0` | WigglyCorp / DalamudPlugins `1.1.40.0` |
+| `Questionable` | Puni.sh (Ment) `16.1.0.9` | WigglyCorp / DalamudPlugins `99.0.0.0` |
 | `AethertekPluginManager` | MEGA Repository `0.0.0.8` | xa-io / MyDalamudPlugins `0.0.0.8` |
 | `XADatabase` | MEGA Repository `0.0.0.51` | xa-io / MyDalamudPlugins `0.0.0.51` |
 | `XASlave` | MEGA Repository `0.0.0.81` | xa-io / MyDalamudPlugins `0.0.0.81` |

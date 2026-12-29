@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T17:15:20.132Z",
-  "contentHash": "7032d6f4ae20cb4e",
-  "totalPlugins": 658,
-  "masterPlugins": 651,
+  "generatedAt": "2026-12-29T23:36:37.237Z",
+  "contentHash": "56e03b24dbebd3a1",
+  "totalPlugins": 659,
+  "masterPlugins": 652,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -124,7 +124,7 @@
       "name": "Knightmore",
       "url": "https://puni.sh/api/repository/knightmore",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "note": null
     },
     {
@@ -1060,7 +1060,7 @@
       "name": "MEGA Repository",
       "url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "status": "ok",
-      "count": 475,
+      "count": 476,
       "note": null
     },
     {
@@ -1172,7 +1172,7 @@
       "name": "NexusFFXIV DalamudRepo",
       "url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
       "status": "ok",
-      "count": 442,
+      "count": 443,
       "note": null
     },
     {
@@ -2350,7 +2350,7 @@
       "name": "Kampf & Rotation",
       "emoji": "⚔️",
       "description": "Rotationen, Boss-Timeline, Combos, PvP",
-      "count": 75,
+      "count": 76,
       "file": "repos/combat.json"
     },
     {
@@ -2449,13 +2449,6 @@
       "droppedVersion": "1.0.8.9"
     },
     {
-      "internalName": "MappingTheRealm",
-      "kept": "Puni.sh (Ment)",
-      "dropped": "Knightmore",
-      "keptVersion": "2.0.0.6",
-      "droppedVersion": "1.9.9.9"
-    },
-    {
       "internalName": "BossMod",
       "kept": "Veyn (BossMod)",
       "dropped": "44451516 / ffxiv_bossmod",
@@ -2502,7 +2495,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "CombatReborn",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.39"
     },
     {
       "internalName": "BossMod",
@@ -3195,7 +3188,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "eScape",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.38"
     },
     {
       "internalName": "AutoDuty",
@@ -3530,8 +3523,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "16.1.0.8",
-      "droppedVersion": "16.1.0.8"
+      "keptVersion": "16.1.0.9",
+      "droppedVersion": "16.1.0.9"
     },
     {
       "internalName": "Marketbuddy",
@@ -3691,8 +3684,8 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "MEGA Repository",
-      "keptVersion": "2.0.0.5",
-      "droppedVersion": "2.0.0.5"
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "MinionRoulette",
@@ -3839,7 +3832,7 @@
       "kept": "MEGA Repository",
       "dropped": "CombatReborn",
       "keptVersion": "99.0.1.0",
-      "droppedVersion": "7.5.8.35"
+      "droppedVersion": "7.5.8.36"
     },
     {
       "internalName": "BossModReborn",
@@ -3867,7 +3860,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "MEGA Repository",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.39"
     },
     {
       "internalName": "RebornToolbox",
@@ -3908,8 +3901,8 @@
       "internalName": "NavReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.4",
-      "droppedVersion": "7.5.8.4"
+      "keptVersion": "7.5.8.5",
+      "droppedVersion": "7.5.8.5"
     },
     {
       "internalName": "Understudy",
@@ -4356,8 +4349,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.6.1.0",
-      "droppedVersion": "1.6.1.0"
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "ChatDeathRoll",
@@ -5231,8 +5224,8 @@
       "internalName": "ArmoireAutoFill",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.5.7.6",
-      "droppedVersion": "0.5.7.6"
+      "keptVersion": "0.5.7.7",
+      "droppedVersion": "0.5.7.7"
     },
     {
       "internalName": "ArmouryCleaner",
@@ -5427,8 +5420,8 @@
       "internalName": "AutoPotion",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.2.5.10",
-      "droppedVersion": "0.2.5.10"
+      "keptVersion": "0.2.5.11",
+      "droppedVersion": "0.2.5.11"
     },
     {
       "internalName": "AutoPvpSeriesGrind",
@@ -5581,8 +5574,8 @@
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.2.0",
-      "droppedVersion": "2.0.2.0"
+      "keptVersion": "2.0.3.0",
+      "droppedVersion": "2.0.3.0"
     },
     {
       "internalName": "BMRVariantLoader",
@@ -5707,8 +5700,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.1.0",
-      "droppedVersion": "1.6.1.0"
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "CCAnonymizer",
@@ -5886,6 +5879,13 @@
       "droppedVersion": "1.0.0.1"
     },
     {
+      "internalName": "CurrencyTrackerReborn",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
+    },
+    {
       "internalName": "CursorTrailIndicators",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
@@ -5945,8 +5945,8 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.3.2.0",
-      "droppedVersion": "2.3.2.0"
+      "keptVersion": "2.3.2.1",
+      "droppedVersion": "2.3.2.1"
     },
     {
       "internalName": "Deliveroo",
@@ -6036,8 +6036,8 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "4.0.0.5",
-      "droppedVersion": "4.0.0.5"
+      "keptVersion": "4.0.0.6",
+      "droppedVersion": "4.0.0.6"
     },
     {
       "internalName": "Dropbox",
@@ -6212,7 +6212,7 @@
       "kept": "AtmoOmen / DalamudPlugins",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "7.5.8.1501",
-      "droppedVersion": "7.5.8.37"
+      "droppedVersion": "7.5.8.39"
     },
     {
       "internalName": "GatherChill",
@@ -6302,8 +6302,8 @@
       "internalName": "GluttonyCombo",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.4.350",
-      "droppedVersion": "1.0.4.350"
+      "keptVersion": "1.0.4.351",
+      "droppedVersion": "1.0.4.351"
     },
     {
       "internalName": "Goetia",
@@ -6603,57 +6603,57 @@
       "internalName": "LazyCrafter",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.7.13",
-      "droppedVersion": "0.1.7.13"
+      "keptVersion": "0.1.7.20",
+      "droppedVersion": "0.1.7.20"
     },
     {
       "internalName": "LazyCrucible",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.9.24",
-      "droppedVersion": "0.1.9.24"
+      "keptVersion": "0.1.9.26",
+      "droppedVersion": "0.1.9.26"
     },
     {
       "internalName": "LazyCurrencySpender",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.3.1.8",
-      "droppedVersion": "1.3.1.8"
+      "keptVersion": "1.3.1.10",
+      "droppedVersion": "1.3.1.10"
     },
     {
       "internalName": "LazyFateAutomation",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.3.14",
-      "droppedVersion": "0.0.3.14"
+      "keptVersion": "0.0.3.18",
+      "droppedVersion": "0.0.3.18"
     },
     {
       "internalName": "LazyFishSitter",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "0.1.5.10",
+      "droppedVersion": "0.1.5.10"
+    },
+    {
+      "internalName": "LazyFoodBuff",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.1.5.7",
       "droppedVersion": "0.1.5.7"
     },
     {
-      "internalName": "LazyFoodBuff",
-      "kept": "MEGA Repository",
-      "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.5.6",
-      "droppedVersion": "0.1.5.6"
-    },
-    {
       "internalName": "LazyGearCollector",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.2.5",
-      "droppedVersion": "0.0.2.5"
+      "keptVersion": "0.0.2.7",
+      "droppedVersion": "0.0.2.7"
     },
     {
       "internalName": "LazyHub",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.1.1",
-      "droppedVersion": "0.1.1.1"
+      "keptVersion": "0.1.1.40",
+      "droppedVersion": "0.1.1.40"
     },
     {
       "internalName": "LazyHunt",
@@ -6673,29 +6673,29 @@
       "internalName": "LazyMarketCompanion",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.2.8.26",
-      "droppedVersion": "0.2.8.26"
+      "keptVersion": "0.2.8.32",
+      "droppedVersion": "0.2.8.32"
     },
     {
       "internalName": "LazyRetainerLive",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.0.7",
-      "droppedVersion": "0.1.0.7"
+      "keptVersion": "0.1.0.9",
+      "droppedVersion": "0.1.0.9"
     },
     {
       "internalName": "LazySkywardTracker",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.3.7",
-      "droppedVersion": "0.0.3.7"
+      "keptVersion": "0.0.3.9",
+      "droppedVersion": "0.0.3.9"
     },
     {
       "internalName": "LazyWTMath",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.2.3.8",
-      "droppedVersion": "3.2.3.8"
+      "keptVersion": "3.2.3.41",
+      "droppedVersion": "3.2.3.41"
     },
     {
       "internalName": "LeashPlugin",
@@ -7002,8 +7002,8 @@
       "internalName": "NavReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.4",
-      "droppedVersion": "7.5.8.4"
+      "keptVersion": "7.5.8.5",
+      "droppedVersion": "7.5.8.5"
     },
     {
       "internalName": "NearCameraVisible",
@@ -7303,15 +7303,15 @@
       "internalName": "PvPSolver",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.1.2.18",
-      "droppedVersion": "0.1.2.18"
+      "keptVersion": "0.1.2.48",
+      "droppedVersion": "0.1.2.48"
     },
     {
       "internalName": "QSTCompanion",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.1.39.0",
-      "droppedVersion": "1.1.39.0"
+      "keptVersion": "1.1.40.0",
+      "droppedVersion": "1.1.40.0"
     },
     {
       "internalName": "Quack",
@@ -7324,8 +7324,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "16.1.0.8",
-      "droppedVersion": "16.1.0.8"
+      "keptVersion": "16.1.0.9",
+      "droppedVersion": "16.1.0.9"
     },
     {
       "internalName": "QuestNav",
@@ -7723,8 +7723,8 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.0.0.5",
-      "droppedVersion": "2.0.0.5"
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "Sundouleia",
@@ -7828,8 +7828,8 @@
       "internalName": "TruthOrDare",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.0",
-      "droppedVersion": "1.0.0.0"
+      "keptVersion": "2.0.1.1",
+      "droppedVersion": "2.0.1.1"
     },
     {
       "internalName": "TTSL",
@@ -8290,8 +8290,8 @@
       "internalName": "Stylist",
       "kept": "NightmareXIV",
       "dropped": "NightmareXIV / Eternita-S alt repo",
-      "keptVersion": "2.0.0.5",
-      "droppedVersion": "2.0.0.5"
+      "keptVersion": "2.0.0.6",
+      "droppedVersion": "2.0.0.6"
     },
     {
       "internalName": "AetheryteLinkInChat",
@@ -8815,7 +8815,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "16.1.0.8",
+      "keptVersion": "16.1.0.9",
       "droppedVersion": "4.13"
     },
     {
@@ -9011,8 +9011,8 @@
       "internalName": "TruthOrDare",
       "kept": "MEGA Repository",
       "dropped": "OOF Games",
-      "keptVersion": "1.0.0.0",
-      "droppedVersion": "1.0.0.0"
+      "keptVersion": "2.0.1.1",
+      "droppedVersion": "2.0.1.1"
     },
     {
       "internalName": "NeonCastbarPlugin",
@@ -9536,8 +9536,8 @@
       "internalName": "BlackJackButtler",
       "kept": "MEGA Repository",
       "dropped": "Vali's Repo",
-      "keptVersion": "2.0.2.0",
-      "droppedVersion": "2.0.2.0"
+      "keptVersion": "2.0.3.0",
+      "droppedVersion": "2.0.3.0"
     },
     {
       "internalName": "IAmReady",
@@ -10229,8 +10229,8 @@
       "internalName": "CatTweaks",
       "kept": "Hako / 箱",
       "dropped": "BoxuChan / Hako",
-      "keptVersion": "1.6.1.0",
-      "droppedVersion": "1.6.1.0"
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "Resonant",
@@ -10327,99 +10327,99 @@
       "internalName": "PvPSolver",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.2.18",
-      "droppedVersion": "0.1.2.18"
+      "keptVersion": "0.1.2.48",
+      "droppedVersion": "0.1.2.48"
     },
     {
       "internalName": "AutoPotion",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.2.5.10",
-      "droppedVersion": "0.2.5.10"
+      "keptVersion": "0.2.5.11",
+      "droppedVersion": "0.2.5.11"
     },
     {
       "internalName": "ArmoireAutoFill",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.5.7.6",
-      "droppedVersion": "0.5.7.6"
+      "keptVersion": "0.5.7.7",
+      "droppedVersion": "0.5.7.7"
     },
     {
       "internalName": "GluttonyCombo",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "1.0.4.350",
-      "droppedVersion": "1.0.4.350"
+      "keptVersion": "1.0.4.351",
+      "droppedVersion": "1.0.4.351"
     },
     {
       "internalName": "LazyWTMath",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "3.2.3.8",
-      "droppedVersion": "3.2.3.8"
+      "keptVersion": "3.2.3.41",
+      "droppedVersion": "3.2.3.41"
     },
     {
       "internalName": "LazyCurrencySpender",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "1.3.1.8",
-      "droppedVersion": "1.3.1.8"
+      "keptVersion": "1.3.1.10",
+      "droppedVersion": "1.3.1.10"
     },
     {
       "internalName": "LazyFateAutomation",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.0.3.14",
-      "droppedVersion": "0.0.3.14"
+      "keptVersion": "0.0.3.18",
+      "droppedVersion": "0.0.3.18"
     },
     {
       "internalName": "LazySkywardTracker",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.0.3.7",
-      "droppedVersion": "0.0.3.7"
+      "keptVersion": "0.0.3.9",
+      "droppedVersion": "0.0.3.9"
     },
     {
       "internalName": "LazyFoodBuff",
-      "kept": "MEGA Repository",
-      "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.5.6",
-      "droppedVersion": "0.1.5.6"
-    },
-    {
-      "internalName": "LazyGearCollector",
-      "kept": "MEGA Repository",
-      "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.0.2.5",
-      "droppedVersion": "0.0.2.5"
-    },
-    {
-      "internalName": "LazyCrafter",
-      "kept": "MEGA Repository",
-      "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.7.13",
-      "droppedVersion": "0.1.7.13"
-    },
-    {
-      "internalName": "LazyMarketCompanion",
-      "kept": "MEGA Repository",
-      "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.2.8.26",
-      "droppedVersion": "0.2.8.26"
-    },
-    {
-      "internalName": "LazyFishSitter",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
       "keptVersion": "0.1.5.7",
       "droppedVersion": "0.1.5.7"
     },
     {
+      "internalName": "LazyGearCollector",
+      "kept": "MEGA Repository",
+      "dropped": "dajoey / lalalazy",
+      "keptVersion": "0.0.2.7",
+      "droppedVersion": "0.0.2.7"
+    },
+    {
+      "internalName": "LazyCrafter",
+      "kept": "MEGA Repository",
+      "dropped": "dajoey / lalalazy",
+      "keptVersion": "0.1.7.20",
+      "droppedVersion": "0.1.7.20"
+    },
+    {
+      "internalName": "LazyMarketCompanion",
+      "kept": "MEGA Repository",
+      "dropped": "dajoey / lalalazy",
+      "keptVersion": "0.2.8.32",
+      "droppedVersion": "0.2.8.32"
+    },
+    {
+      "internalName": "LazyFishSitter",
+      "kept": "MEGA Repository",
+      "dropped": "dajoey / lalalazy",
+      "keptVersion": "0.1.5.10",
+      "droppedVersion": "0.1.5.10"
+    },
+    {
       "internalName": "LazyRetainerLive",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.0.7",
-      "droppedVersion": "0.1.0.7"
+      "keptVersion": "0.1.0.9",
+      "droppedVersion": "0.1.0.9"
     },
     {
       "internalName": "ARControlPRTest2",
@@ -10432,15 +10432,15 @@
       "internalName": "LazyCrucible",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.9.24",
-      "droppedVersion": "0.1.9.24"
+      "keptVersion": "0.1.9.26",
+      "droppedVersion": "0.1.9.26"
     },
     {
       "internalName": "LazyHub",
       "kept": "MEGA Repository",
       "dropped": "dajoey / lalalazy",
-      "keptVersion": "0.1.1.1",
-      "droppedVersion": "0.1.1.1"
+      "keptVersion": "0.1.1.40",
+      "droppedVersion": "0.1.1.40"
     },
     {
       "internalName": "LazyHunt",
@@ -11118,7 +11118,7 @@
       "internalName": "DPS",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "4.0.0.5",
+      "keptVersion": "4.0.0.6",
       "droppedVersion": "4.0.0.6"
     },
     {
@@ -11202,7 +11202,7 @@
       "internalName": "DDuck",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "2.3.2.0",
+      "keptVersion": "2.3.2.1",
       "droppedVersion": "2.3.2.1"
     },
     {
@@ -11223,7 +11223,7 @@
       "internalName": "QSTCompanion",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
-      "keptVersion": "1.1.39.0",
+      "keptVersion": "1.1.40.0",
       "droppedVersion": "1.1.40.0"
     },
     {
@@ -11300,7 +11300,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "16.1.0.8",
+      "keptVersion": "16.1.0.9",
       "droppedVersion": "5.31"
     },
     {
@@ -11734,14 +11734,14 @@
       "internalName": "QSTCompanion",
       "kept": "MEGA Repository",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "1.1.39.0",
+      "keptVersion": "1.1.40.0",
       "droppedVersion": "1.1.40.0"
     },
     {
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "16.1.0.8",
+      "keptVersion": "16.1.0.9",
       "droppedVersion": "99.0.0.0"
     },
     {
