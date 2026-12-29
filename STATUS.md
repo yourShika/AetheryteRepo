@@ -1,12 +1,12 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-29 07:04 UTC**
+Zuletzt aktualisiert: **2026-12-29 17:15 UTC**
 
-- Plugins im Master-Feed: **650**
-- Plugins insgesamt (inkl. 18+): **657**
+- Plugins im Master-Feed: **651**
+- Plugins insgesamt (inkl. 18+): **658**
 - Quellen: **291**
 - Aktuelles Dalamud-API-Level: **15** (aufgenommen ab 13)
-- Als veraltet aussortiert: **353** → `repos/legacy.json`
+- Als veraltet aussortiert: **352** → `repos/legacy.json`
 
 ## Quellen
 
@@ -310,7 +310,7 @@ Zuletzt aktualisiert: **2026-12-29 07:04 UTC**
 |---|---:|---|
 | 👗 Glamour & Charakter | 88 | `repos/glamour.json` |
 | ⚔️ Kampf & Rotation | 75 | `repos/combat.json` |
-| 🤖 Automatisierung | 131 | `repos/automation.json` |
+| 🤖 Automatisierung | 132 | `repos/automation.json` |
 | ⚒️ Crafting & Gathering | 30 | `repos/crafting.json` |
 | ✨ Quality of Life & UI | 166 | `repos/qol.json` |
 | 🎭 Social & Roleplay | 42 | `repos/social.json` |
@@ -441,9 +441,9 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `HidePadlock` | Fr4nsson / MyDalamudPlugins `1.4.0.0` | Caraxi / DalamudPlugins `1.3.0.0` |
 | `EasySort` | Frogworks-Interactive / PluginRepository `0.0.0.5` | DalamudRepoCollection `0.0.0.4` |
 | `HypnotoadPlugin` | GiR-Zippo / Hypnotoad-Plugin `0.0.3.2` | DalamudRepoCollection `0.0.1.1` |
-| `HaselDebug` | bees-repo `1.76.5.0` | Haselnussbomber `0.0.0.0` |
-| `HaselTweaks` | bees-repo `50.0.6.0` | Haselnussbomber `0.0.0.0` |
-| `LeveHelper` | DalamudRepoCollection `0.1.3` | Haselnussbomber `0.0.0.0` |
+| `HaselDebug` | bees-repo `1.76.5.0` | Haselnussbomber `1.76.5.0` |
+| `HaselTweaks` | bees-repo `50.0.6.0` | Haselnussbomber `50.0.6.0` |
+| `LeveHelper` | Haselnussbomber `2.6.0.0` | DalamudRepoCollection `0.1.3` |
 | `Divination.AetheryteLinkInChat` | DalamudRepoCollection `0.1.0.100` | horoscope-dev / Dalamud.DivinationPluginRepo `0.1.0.100` |
 | `Divination.Calculator` | DalamudRepoCollection `0.1.0.45` | horoscope-dev / Dalamud.DivinationPluginRepo `0.1.0.45` |
 | `Divination.Debugger` | DalamudRepoCollection `0.1.0.71` | horoscope-dev / Dalamud.DivinationPluginRepo `0.1.0.71` |
@@ -519,7 +519,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ARControl` | a1hena/PluginRepository `14.2` | MEGA Repository `8.7` |
 | `HaselDebug` | bees-repo `1.76.5.0` | MEGA Repository `1.76.5.0` |
 | `HaselTweaks` | bees-repo `50.0.6.0` | MEGA Repository `50.0.6.0` |
-| `LeveHelper` | DalamudRepoCollection `0.1.3` | MEGA Repository `0.0.0.0` |
+| `LeveHelper` | Haselnussbomber `2.6.0.0` | MEGA Repository `2.6.0.0` |
 | `visland` | Veyn (BossMod) `0.0.0.153` | MEGA Repository `0.0.0.153` |
 | `vfaux` | Veyn (BossMod) `0.0.0.12` | MEGA Repository `0.0.0.12` |
 | `BossMod` | Veyn (BossMod) `7.5.8.30` | MEGA Repository `7.5.8.30` |
@@ -672,8 +672,8 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `XIVComboExpandedest` | DalamudRepoCollection `1.4.0.6` | MEGA Repository `1.4.0.6` |
 | `XivVoices` | bees-repo `1.6.0.10` | MEGA Repository `1.6.0.10` |
 | `NekoLewd` | Meisterlala / NekoFans `1.0.11` | DalamudRepoCollection `1.0.1` |
-| `Penumbra` | Penumbra `1.7.2.1` | MeowZWR / DalamudPlugin `1.7.2.4` |
-| `Glamourer` | Glamourer `1.7.1.3` | MeowZWR / DalamudPlugin `1.7.1.7` |
+| `Penumbra` | Penumbra `1.7.2.1` | MeowZWR / DalamudPlugin `1.7.2.5` |
+| `Glamourer` | Glamourer `1.7.1.3` | MeowZWR / DalamudPlugin `1.7.1.8` |
 | `SimpleHeels` | Sea of Stars `0.11.1.14` | MeowZWR / DalamudPlugin `0.11.1.15` |
 | `CustomizePlus` | Sea of Stars `2.2.1.3` | MeowZWR / DalamudPlugin `2.2.1.3` |
 | `Brio` | Sea of Stars `0.8.0.12` | MeowZWR / DalamudPlugin `0.8.0.13` |
@@ -1520,9 +1520,9 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `VMCPlugin` | MEGA Repository `0.0.5.0` | GiR-Zippo / PluginMaster `0.0.5.0` |
 | `Macrology` | MEGA Repository `1.0.5.0` | GiR-Zippo / PluginMaster `1.0.5.0` |
 | `visland` | Veyn (BossMod) `0.0.0.153` | Glaives-of-Eorzea / FFXIV.Plugin.Distribution `0.0.0.153` |
-| `HaselDebug` | bees-repo `1.76.5.0` | Haselnussbomber / DalamudPlugins `0.0.0.0` |
-| `HaselTweaks` | zhouhuichen741/dalamud-plugins `50.0.6.1` | Haselnussbomber / DalamudPlugins `0.0.0.0` |
-| `LeveHelper` | DalamudRepoCollection `0.1.3` | Haselnussbomber / DalamudPlugins `0.0.0.0` |
+| `HaselDebug` | bees-repo `1.76.5.0` | Haselnussbomber / DalamudPlugins `1.76.5.0` |
+| `HaselTweaks` | zhouhuichen741/dalamud-plugins `50.0.6.1` | Haselnussbomber / DalamudPlugins `50.0.6.0` |
+| `LeveHelper` | Haselnussbomber `2.6.0.0` | Haselnussbomber / DalamudPlugins `2.6.0.0` |
 | `Visibility` | Caraxi / DalamudPlugins `1.1.1.5` | HoshinoCorp / DalamudPlugins `1.1.9.1` |
 | `AntiAfkKick-Dalamud` | MeowZWR / DalamudPlugin `2.1.0.12` | ifan0927 / FFXIVTC_Plugins_Pack `2.1.0.6` |
 | `Artisan` | Puni.sh (Ment) `5.0.5.0` | ifan0927 / FFXIVTC_Plugins_Pack `4.0.3.59` |
@@ -1567,7 +1567,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `HelloFellowHuman` | MEGA Repository `2.0.0.26` | McVaxius / TheDumpsterFire `2.0.0.26` |
 | `ChocoboColourized` | MEGA Repository `2.0.0.20` | McVaxius / TheDumpsterFire `2.0.0.20` |
 | `DhogGPT` | MEGA Repository `2.0.0.22` | McVaxius / TheDumpsterFire `2.0.0.22` |
-| `DPS` | MEGA Repository `4.0.0.5` | McVaxius / TheDumpsterFire `4.0.0.5` |
+| `DPS` | MEGA Repository `4.0.0.5` | McVaxius / TheDumpsterFire `4.0.0.6` |
 | `dheacon` | MEGA Repository `3.0.0.21` | McVaxius / TheDumpsterFire `3.0.0.21` |
 | `Krangler` | MEGA Repository `2.0.0.23` | McVaxius / TheDumpsterFire `2.0.0.23` |
 | `ChokeAbo` | MEGA Repository `2.0.0.31` | McVaxius / TheDumpsterFire `2.0.0.31` |
@@ -1579,10 +1579,10 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `dad` | MEGA Repository `2.2.0.3` | McVaxius / TheDumpsterFire `2.2.0.3` |
 | `mom` | MEGA Repository `5.1.0.2` | McVaxius / TheDumpsterFire `5.1.0.2` |
 | `DhogNav` | MEGA Repository `3.1.0.2` | McVaxius / TheDumpsterFire `3.1.0.2` |
-| `DDuck` | MEGA Repository `2.3.2.0` | McVaxius / TheDumpsterFire `2.3.2.0` |
+| `DDuck` | MEGA Repository `2.3.2.0` | McVaxius / TheDumpsterFire `2.3.2.1` |
 | `WigglyQuest` | MEGA Repository `7.5.37` | McVaxius / TheDumpsterFire `7.5.37` |
 | `Influx` | MEGA Repository `7.5.4` | McVaxius / TheDumpsterFire `7.5.4` |
-| `QSTCompanion` | MEGA Repository `1.1.39.0` | McVaxius / TheDumpsterFire `1.1.39.0` |
+| `QSTCompanion` | MEGA Repository `1.1.39.0` | McVaxius / TheDumpsterFire `1.1.40.0` |
 | `BozjaSuite` | MEGA Repository `0.1.1.0` | McVaxius / TheDumpsterFire `0.1.1.0` |
 | `ZodiacHelper` | MEGA Repository `0.9.1.0` | McVaxius / TheDumpsterFire `0.9.1.0` |
 | `AnimaHelper` | MEGA Repository `0.1.1.0` | McVaxius / TheDumpsterFire `0.1.1.0` |
