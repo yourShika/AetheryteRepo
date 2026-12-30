@@ -1,7 +1,7 @@
 {
   "sourceId": "murakumo-jp-escape",
   "url": "https://raw.githubusercontent.com/Murakumo-JP/eScape/main/repo.json",
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2026-12-30",
   "count": 13,
   "plugins": [
     {
@@ -352,12 +352,12 @@
       "Punchline": "Simplify Gathering and Fishing to the extreme.",
       "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
       "AcceptsFeedback": true,
-      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.38/latest.zip",
-      "AssemblyVersion": "7.5.8.38",
-      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.38/latest.zip",
+      "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
+      "AssemblyVersion": "7.5.8.40",
+      "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
       "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
       "TestingAssemblyVersion": "7.5.8.24",
-      "Changelog": "## What's Changed\r\n* Fix for MTR and NavReborn nav issues by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/723\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.37...7.5.8.38",
+      "Changelog": "## What's Changed\r\n* Fixes for vendor navigation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/726\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.39...7.5.8.40",
       "IsHide": false,
       "_SourceId": "murakumo-jp-escape",
       "_SourceName": "eScape",
