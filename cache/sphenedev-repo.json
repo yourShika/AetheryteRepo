@@ -1,14 +1,14 @@
 {
   "sourceId": "sphenedev-repo",
   "url": "https://raw.githubusercontent.com/SpheneDev/repo/main/plogonmaster.json",
-  "fetchedAt": "2026-08-15",
+  "fetchedAt": "2026-12-30",
   "count": 3,
   "plugins": [
     {
       "Author": "SpheneDev",
       "Name": "Sphene",
       "InternalName": "Sphene",
-      "AssemblyVersion": "1.1.16.0",
+      "AssemblyVersion": "2.0.0.1",
       "Description": "Through the power of Living Memory, this plugin harmonizes your Penumbra modifications and Glamourer configurations across all connected souls, ensuring endless synchronization in your shared digital realm.",
       "ApplicableVersion": "any",
       "RepoUrl": "https://github.com/SpheneDev/SpheneClient",
@@ -19,8 +19,8 @@
       "LoadPriority": 0,
       "IconUrl": "https://raw.githubusercontent.com/SpheneDev/repo/main/images/Sphene.png",
       "Punchline": "Become Endless. Return to Living Memory.",
-      "DownloadLinkInstall": "https://github.com/SpheneDev/SpheneClient/releases/download/v1.1.16.0/latest.zip",
-      "DownloadLinkUpdate": "https://github.com/SpheneDev/SpheneClient/releases/download/v1.1.16.0/latest.zip",
+      "DownloadLinkInstall": "https://github.com/SpheneDev/SpheneClient/releases/download/v2.0.0.1/latest.zip",
+      "DownloadLinkUpdate": "https://github.com/SpheneDev/SpheneClient/releases/download/v2.0.0.1/latest.zip",
       "DownloadLinkTesting": "https://github.com/SpheneDev/SpheneClient/releases/download/v1.1.15.11/latest.zip",
       "TestingChangelog": "Note: Testing Build is not stable. Use at your own risk.(Added Features may only work on Testserver)",
       "TestingAssemblyVersion": "1.1.15.11",

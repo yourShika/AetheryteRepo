@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T06:22:29.253Z",
-  "contentHash": "1d1aa5c1d1e5e694",
-  "totalPlugins": 659,
-  "masterPlugins": 652,
+  "generatedAt": "2026-12-30T17:00:01.055Z",
+  "contentHash": "506f0ea358fe0b9f",
+  "totalPlugins": 658,
+  "masterPlugins": 651,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -147,9 +147,9 @@
       "id": "baanderson40",
       "name": "baanderson40",
       "url": "https://raw.githubusercontent.com/baanderson40/dalamud_plugins/master/repo.json",
-      "status": "stale",
-      "count": 2,
-      "note": "HTTP 404 Not Found"
+      "status": "ok",
+      "count": 1,
+      "note": null
     },
     {
       "id": "ohkannaduh",
@@ -411,9 +411,9 @@
       "id": "bees-xiv-bees-repo",
       "name": "bees-repo",
       "url": "https://raw.githubusercontent.com/bees-xiv/bees-repo/main/repo.json",
-      "status": "ok",
+      "status": "stale",
       "count": 24,
-      "note": null
+      "note": "HTTP 404 Not Found"
     },
     {
       "id": "bluefissure-dalamudplugins",
@@ -2358,7 +2358,7 @@
       "name": "Automatisierung",
       "emoji": "🤖",
       "description": "AutoDuty, Navmesh, Retainer, Questing, Farming",
-      "count": 132,
+      "count": 131,
       "file": "repos/automation.json"
     },
     {
@@ -3201,7 +3201,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "eScape",
-      "keptVersion": "0.0.0.409",
+      "keptVersion": "0.0.0.410",
       "droppedVersion": "0.0.0.409"
     },
     {
@@ -4223,7 +4223,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.0.0.409",
+      "keptVersion": "0.0.0.410",
       "droppedVersion": "0.0.0.409"
     },
     {
@@ -5315,7 +5315,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.0.409",
+      "keptVersion": "0.0.0.410",
       "droppedVersion": "0.0.0.409"
     },
     {
@@ -8514,7 +8514,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "0.0.0.409",
+      "keptVersion": "0.0.0.410",
       "droppedVersion": "0.0.0.182"
     },
     {
@@ -9359,9 +9359,9 @@
     },
     {
       "internalName": "Sphene",
-      "kept": "MEGA Repository",
-      "dropped": "Sphene",
-      "keptVersion": "1.1.16.0",
+      "kept": "Sphene",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.0.0.1",
       "droppedVersion": "1.1.16.0"
     },
     {
@@ -9737,9 +9737,9 @@
     },
     {
       "internalName": "WahTools",
-      "kept": "MEGA Repository",
-      "dropped": "wah",
-      "keptVersion": "20.0.0.130",
+      "kept": "wah",
+      "dropped": "MEGA Repository",
+      "keptVersion": "20.0.0.131",
       "droppedVersion": "20.0.0.130"
     },
     {
@@ -11070,35 +11070,35 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.1.1.0",
-      "droppedVersion": "4.1.1.0"
+      "droppedVersion": "4.1.1.8"
     },
     {
       "internalName": "FrenRider",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.4.0.0",
-      "droppedVersion": "4.4.0.0"
+      "droppedVersion": "4.4.0.5"
     },
     {
       "internalName": "LootGoblin",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "1.1.1.30",
-      "droppedVersion": "1.1.1.30"
+      "droppedVersion": "1.1.1.31"
     },
     {
       "internalName": "MOGTOME",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "4.5.0.1",
-      "droppedVersion": "4.5.0.1"
+      "droppedVersion": "4.5.0.2"
     },
     {
       "internalName": "VERMAXION",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "3.2.0.0",
-      "droppedVersion": "3.2.0.0"
+      "droppedVersion": "3.2.0.1"
     },
     {
       "internalName": "HelloFellowHuman",
@@ -11182,21 +11182,21 @@
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.4.0.0",
-      "droppedVersion": "2.4.0.0"
+      "droppedVersion": "2.4.0.2"
     },
     {
       "internalName": "dad",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "2.2.0.3",
-      "droppedVersion": "2.2.0.3"
+      "droppedVersion": "2.2.0.4"
     },
     {
       "internalName": "mom",
       "kept": "MEGA Repository",
       "dropped": "McVaxius / TheDumpsterFire",
       "keptVersion": "5.1.0.2",
-      "droppedVersion": "5.1.0.2"
+      "droppedVersion": "5.1.0.3"
     },
     {
       "internalName": "DhogNav",
@@ -11314,7 +11314,7 @@
       "internalName": "AutoDuty",
       "kept": "erdelf",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "0.0.0.409",
+      "keptVersion": "0.0.0.410",
       "droppedVersion": "0.0.0.307"
     },
     {
@@ -11483,7 +11483,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.295",
-      "droppedVersion": "1.15.0.295"
+      "droppedVersion": "1.15.0.296"
     },
     {
       "internalName": "MidiBard2",
