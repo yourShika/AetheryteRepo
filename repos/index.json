@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T17:10:49.631Z",
-  "contentHash": "484532f28e322336",
-  "totalPlugins": 666,
-  "masterPlugins": 659,
+  "generatedAt": "2026-12-31T23:36:21.448Z",
+  "contentHash": "57b7e3ab1f79945a",
+  "totalPlugins": 667,
+  "masterPlugins": 660,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -1580,7 +1580,7 @@
       "name": "Valiice DalamudPluginRepo",
       "url": "https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "note": null
     },
     {
@@ -2382,7 +2382,7 @@
       "name": "Social & Roleplay",
       "emoji": "🎭",
       "description": "RP-Profile, Emotes, Free Company, Discord",
-      "count": 42,
+      "count": 43,
       "file": "repos/social.json"
     },
     {
@@ -4489,7 +4489,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.0.0.21",
+      "keptVersion": "1.0.0.23",
       "droppedVersion": "1.0.0.21"
     },
     {
@@ -4783,7 +4783,7 @@
       "internalName": "RetainerRepricer",
       "kept": "baanderson40",
       "dropped": "MEGA Repository",
-      "keptVersion": "1.4.0.1",
+      "keptVersion": "1.5.0.0",
       "droppedVersion": "1.4.0.1"
     },
     {
@@ -6281,7 +6281,7 @@
       "internalName": "GatherChill",
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.21",
+      "keptVersion": "1.0.0.23",
       "droppedVersion": "1.0.0.21"
     },
     {
@@ -7541,7 +7541,7 @@
       "internalName": "RetainerRepricer",
       "kept": "baanderson40",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.4.0.1",
+      "keptVersion": "1.5.0.0",
       "droppedVersion": "1.4.0.1"
     },
     {

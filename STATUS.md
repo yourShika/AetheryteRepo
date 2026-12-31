@@ -1,9 +1,9 @@
 # Status
 
-Zuletzt aktualisiert: **2026-12-31 17:10 UTC**
+Zuletzt aktualisiert: **2026-12-31 23:36 UTC**
 
-- Plugins im Master-Feed: **659**
-- Plugins insgesamt (inkl. 18+): **666**
+- Plugins im Master-Feed: **660**
+- Plugins insgesamt (inkl. 18+): **667**
 - Quellen: **291**
 - Aktuelles Dalamud-API-Level: **15** (aufgenommen ab 13)
 - Als veraltet aussortiert: **352** → `repos/legacy.json`
@@ -208,7 +208,7 @@ Zuletzt aktualisiert: **2026-12-31 17:10 UTC**
 | ✅ | [Travelcase](https://raw.githubusercontent.com/Blooym/Dalamud.Travelcase/main/repo.json) | 1 | ok |
 | ✅ | [UnknownX7](https://raw.githubusercontent.com/UnknownX7/DalamudPluginRepo/master/pluginmaster.json) | 6 | ok |
 | ✅ | [Vali's Repo](https://puni.sh/api/repository/vali) | 9 | ok |
-| ✅ | [Valiice DalamudPluginRepo](https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json) | 20 | ok |
+| ✅ | [Valiice DalamudPluginRepo](https://raw.githubusercontent.com/Valiice/DalamudPluginRepo/master/repo.json) | 21 | ok |
 | ✅ | [VariableVixen (PrincessRTFM) / MyDalamudPlugins](https://raw.githubusercontent.com/VariableVixen/MyDalamudPlugins/master/pluginmaster.json) | 5 | ok |
 | ✅ | [Vera's Repo](https://puni.sh/api/repository/vera) | 8 | ok |
 | ✅ | [wah](https://puni.sh/api/repository/wah) | 8 | ok |
@@ -313,7 +313,7 @@ Zuletzt aktualisiert: **2026-12-31 17:10 UTC**
 | 🤖 Automatisierung | 133 | `repos/automation.json` |
 | ⚒️ Crafting & Gathering | 32 | `repos/crafting.json` |
 | ✨ Quality of Life & UI | 167 | `repos/qol.json` |
-| 🎭 Social & Roleplay | 42 | `repos/social.json` |
+| 🎭 Social & Roleplay | 43 | `repos/social.json` |
 | 🔞 Adult (18+) | 7 | `repos/nsfw.json` |
 | 🏡 Housing & Deko | 20 | `repos/housing.json` |
 | 🔊 Audio & Voice | 17 | `repos/audio.json` |
@@ -620,7 +620,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `FCTracker` | MEGA Repository `1.10.0.0` | erdelf `0.0.0.45` |
 | `FyteClub` | FyteClub `5.0.14` | MEGA Repository `5.0.14` |
 | `GatherBuddyEvolved` | baanderson40 `7.5.0.0` | MEGA Repository `7.5.0.0` |
-| `GatherChill` | ICE (Island Sanctuary) `1.0.0.21` | MEGA Repository `1.0.0.21` |
+| `GatherChill` | ICE (Island Sanctuary) `1.0.0.23` | MEGA Repository `1.0.0.21` |
 | `GlamApply` | GlamApply `0.1.0.3` | MEGA Repository `0.1.0.3` |
 | `GlamourDocumenter` | Glamour Documenter `0.1.2.8` | MEGA Repository `0.1.2.8` |
 | `GlamourerBackup` | Glamourer Backup `0.4.1.0` | MEGA Repository `0.4.1.0` |
@@ -662,7 +662,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `Reggiex` | anya-hichu/DalamudPluginRepo `0.0.3.0` | MEGA Repository `0.0.3.0` |
 | `RelicTracker` | Kage `3.1.0.5` | MEGA Repository `3.1.0.5` |
 | `ReMakePlacePlugin` | ReMakePlace `7.5.2.0` | MEGA Repository `7.5.2.0` |
-| `RetainerRepricer` | baanderson40 `1.4.0.1` | MEGA Repository `1.4.0.1` |
+| `RetainerRepricer` | baanderson40 `1.5.0.0` | MEGA Repository `1.4.0.1` |
 | `SelkenBox` | Armoire Butler / Fashion Check `0.1.4.4` | MEGA Repository `0.1.4.4` |
 | `SilenceNoMore` | Glyceri's Repo `1.4.0.1` | MEGA Repository `1.4.0.1` |
 | `SimpleGlamourSwitcher` | Caraxi plugin repo `1.4.1.3` | MEGA Repository `1.4.1.3` |
@@ -876,7 +876,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `GambaWhere` | MEGA Repository `1.0.9.0` | NexusFFXIV DalamudRepo `1.0.9.0` |
 | `GatherBuddyEvolved` | baanderson40 `7.5.0.0` | NexusFFXIV DalamudRepo `7.5.0.0` |
 | `GatherBuddyReborn` | AtmoOmen / DalamudPlugins `7.5.8.1501` | NexusFFXIV DalamudRepo `7.5.8.40` |
-| `GatherChill` | ICE (Island Sanctuary) `1.0.0.21` | NexusFFXIV DalamudRepo `1.0.0.21` |
+| `GatherChill` | ICE (Island Sanctuary) `1.0.0.23` | NexusFFXIV DalamudRepo `1.0.0.21` |
 | `Gearsetter` | MEGA Repository `4.3` | NexusFFXIV DalamudRepo `4.3` |
 | `GilDelta` | MEGA Repository `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
 | `GlamApply` | GlamApply `0.1.0.3` | NexusFFXIV DalamudRepo `0.1.0.3` |
@@ -1056,7 +1056,7 @@ Gleiches Plugin in mehreren Quellen – die hoehere Version gewinnt.
 | `ReplayConverter` | MEGA Repository `0.1.4.0` | NexusFFXIV DalamudRepo `0.1.4.0` |
 | `ReplayLibrary` | MEGA Repository `0.1.7.0` | NexusFFXIV DalamudRepo `0.1.7.0` |
 | `Restocker` | MEGA Repository `0.1.0.0` | NexusFFXIV DalamudRepo `0.1.0.0` |
-| `RetainerRepricer` | baanderson40 `1.4.0.1` | NexusFFXIV DalamudRepo `1.4.0.1` |
+| `RetainerRepricer` | baanderson40 `1.5.0.0` | NexusFFXIV DalamudRepo `1.4.0.1` |
 | `RotationSolver` | MEGA Repository `99.0.1.0` | NexusFFXIV DalamudRepo `99.0.1.0` |
 | `Saru` | MEGA Repository `1.0.3.5` | NexusFFXIV DalamudRepo `1.0.3.5` |
 | `Saucy` | Puni.sh (Ment) `2.3.0.2` | NexusFFXIV DalamudRepo `2.3.0.2` |
