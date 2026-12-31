@@ -1,7 +1,7 @@
 {
   "sourceId": "zunetrix-dalamudplugins",
   "url": "https://raw.githubusercontent.com/zunetrix/DalamudPlugins/main/pluginmaster.json",
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2026-12-31",
   "count": 4,
   "plugins": [
     {
@@ -33,7 +33,7 @@
       "Author": "akira0245, Ori, Kalle, Zune",
       "Name": "MidiBard 2 (BETA)",
       "InternalName": "ZuneBard",
-      "AssemblyVersion": "1.15.0.208",
+      "AssemblyVersion": "1.15.0.209",
       "DalamudApiLevel": 15,
       "Punchline": "Bard performance using midi files or keyboard.\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
       "Description": "Bard performance using midi files or keyboard.\n- Solo and ensemble mode support\n- Text commands for instrument equip and switch\nSupported by FFXIV Bards & Bands Community: discord.gg/ff14bard",
@@ -48,9 +48,9 @@
       "IconUrl": "https://i.imgur.com/rjtwhnY.png",
       "Changelog": "MIDI editor: track menu cleanup and Mute/Unmute This and Tracks Below; fewer false track name warnings",
       "DownloadCount": 0,
-      "LastUpdate": "1798516001",
-      "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.208/ZuneBard-1.15.0.208.zip",
-      "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.208/ZuneBard-1.15.0.208.zip",
+      "LastUpdate": "1798677087",
+      "DownloadLinkInstall": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.209/ZuneBard-1.15.0.209.zip",
+      "DownloadLinkUpdate": "https://github.com/zunetrix/MidiBard2/releases/download/v1.15.0.209/ZuneBard-1.15.0.209.zip",
       "IsHide": false,
       "IsTestingExclusive": false,
       "_SourceId": "zunetrix-dalamudplugins",

@@ -43,9 +43,9 @@ beliebig mit anderen kombinieren — die Tabelle wird bei jedem Lauf automatisch
 
 | Feed | Inhalt | Plugins | URL |
 |---|---|---:|---|
-| ⭐ **Master** | Alles außer 18+ | 656 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master.json` |
-| 🌐 **Master inkl. 18+** | Wirklich alles | 663 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master-full.json` |
-| 👗 Glamour & Charakter | Mods, Aussehen, Posing, Sync | 88 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/glamour.json` |
+| ⭐ **Master** | Alles außer 18+ | 657 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master.json` |
+| 🌐 **Master inkl. 18+** | Wirklich alles | 664 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/master-full.json` |
+| 👗 Glamour & Charakter | Mods, Aussehen, Posing, Sync | 89 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/glamour.json` |
 | ⚔️ Kampf & Rotation | Rotationen, Boss-Timeline, Combos, PvP | 76 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/combat.json` |
 | 🤖 Automatisierung | AutoDuty, Navmesh, Retainer, Questing, Farming | 132 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/automation.json` |
 | ⚒️ Crafting & Gathering | Handwerk, Sammeln, Marktbrett | 32 | `https://raw.githubusercontent.com/yourShika/AetheryteRepo/main/repos/crafting.json` |

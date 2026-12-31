@@ -1,7 +1,7 @@
 {
   "sourceId": "punish-aly",
   "url": "https://puni.sh/api/repository/aly",
-  "fetchedAt": "2026-08-18",
+  "fetchedAt": "2026-12-31",
   "count": 2,
   "plugins": [
     {
@@ -12,7 +12,7 @@
       "Tags": [],
       "InternalName": "GatheringPathRenderer",
       "RepoUrl": "https://github.com/PunishXIV/Questionable/tree/main/GatheringPathRenderer",
-      "DownloadCount": 6,
+      "DownloadCount": 40,
       "LastUpdate": 1764313070,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/107/GatheringPathRenderer/versions/0.4/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/107/GatheringPathRenderer/versions/0.4/update/latest.zip",
@@ -28,9 +28,9 @@
     },
     {
       "Author": "alydev",
-      "Name": "TouristMod",
-      "Punchline": "Finish your sightseeing log.",
-      "Description": "Tourist adds a window to assist with the sightseeing log.\n\n- ! Added vnavmesh features\n- Show when sightseeing log vistas are available\n- Add markers for ARR vistas\n- Open vista locations on your map\n- Hide already completed or unavailable vistas\n- Show the command needed for each vista\n\n\"sightseeing\" icon by muhammad, from thenounproject.com CC BY 3.0",
+      "Name": "[INACTIVE] TouristMod",
+      "Punchline": "[INACTIVE] Finish your sightseeing log.",
+      "Description": "This version of Tourist is discontinued. Please install and use Lumi's version by clicking the Website button below",
       "Tags": [
         "Utility",
         "Sightseeing",
@@ -39,8 +39,8 @@
         "Completion"
       ],
       "InternalName": "TouristMod",
-      "RepoUrl": "https://github.com/alydevs/Tourist/",
-      "DownloadCount": 85,
+      "RepoUrl": "https://github.com/lumi-xiv/TouristAuto",
+      "DownloadCount": 470,
       "LastUpdate": 1787079786,
       "DownloadLinkInstall": "https://puni.sh/api/plugins/download/171/TouristMod/versions/1.15.1000.18/install/latest.zip",
       "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/171/TouristMod/versions/1.15.1000.18/update/latest.zip",
