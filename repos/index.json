@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T06:18:25.404Z",
-  "contentHash": "f3bb599c947b4f48",
-  "totalPlugins": 664,
-  "masterPlugins": 657,
+  "generatedAt": "2026-12-31T17:10:49.631Z",
+  "contentHash": "484532f28e322336",
+  "totalPlugins": 666,
+  "masterPlugins": 659,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -1228,7 +1228,7 @@
       "name": "OOF Games",
       "url": "https://puni.sh/api/repository/oof-games",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "note": null
     },
     {
@@ -2324,7 +2324,7 @@
       "name": "Yhumi / Plogons",
       "url": "https://raw.githubusercontent.com/Yhumi/Plogons/master/plugins.json",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "note": null
     },
     {
@@ -2358,7 +2358,7 @@
       "name": "Automatisierung",
       "emoji": "🤖",
       "description": "AutoDuty, Navmesh, Retainer, Questing, Farming",
-      "count": 132,
+      "count": 133,
       "file": "repos/automation.json"
     },
     {
@@ -2422,7 +2422,7 @@
       "name": "Sonstiges",
       "emoji": "📦",
       "description": "Alles ohne klare Zuordnung",
-      "count": 66,
+      "count": 67,
       "file": "repos/misc.json"
     }
   ],
@@ -3530,8 +3530,8 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "MEGA Repository",
-      "keptVersion": "16.1.0.10",
-      "droppedVersion": "16.1.0.10"
+      "keptVersion": "16.1.0.11",
+      "droppedVersion": "16.1.0.11"
     },
     {
       "internalName": "Marketbuddy",
@@ -4160,8 +4160,8 @@
       "internalName": "Weave",
       "kept": "ElfShelf",
       "dropped": "MEGA Repository",
-      "keptVersion": "0.99.6.2",
-      "droppedVersion": "0.99.6.2"
+      "keptVersion": "0.99.7.0",
+      "droppedVersion": "0.99.7.0"
     },
     {
       "internalName": "AdRunner",
@@ -7394,7 +7394,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "16.1.0.10",
+      "keptVersion": "16.1.0.11",
       "droppedVersion": "16.1.0.10"
     },
     {
@@ -8122,7 +8122,7 @@
       "internalName": "Weave",
       "kept": "ElfShelf",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.99.6.2",
+      "keptVersion": "0.99.7.0",
       "droppedVersion": "0.99.6.2"
     },
     {
@@ -8906,7 +8906,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "16.1.0.10",
+      "keptVersion": "16.1.0.11",
       "droppedVersion": "4.13"
     },
     {
@@ -9086,16 +9086,16 @@
     },
     {
       "internalName": "GambaWhere",
-      "kept": "MEGA Repository",
-      "dropped": "OOF Games",
-      "keptVersion": "1.0.9.0",
+      "kept": "OOF Games",
+      "dropped": "MEGA Repository",
+      "keptVersion": "2.0.0.0",
       "droppedVersion": "1.0.9.0"
     },
     {
       "internalName": "MiniGamesEmporium",
-      "kept": "MEGA Repository",
-      "dropped": "OOF Games",
-      "keptVersion": "0.0.16.5",
+      "kept": "OOF Games",
+      "dropped": "MEGA Repository",
+      "keptVersion": "0.0.17.0",
       "droppedVersion": "0.0.16.5"
     },
     {
@@ -9410,8 +9410,8 @@
       "internalName": "Weave",
       "kept": "ElfShelf",
       "dropped": "Snowcloak",
-      "keptVersion": "0.99.6.2",
-      "droppedVersion": "0.99.6.2"
+      "keptVersion": "0.99.7.0",
+      "droppedVersion": "0.99.7.0"
     },
     {
       "internalName": "WaymarkStudio",
@@ -10755,7 +10755,7 @@
       "kept": "MEGA Repository",
       "dropped": "exatrines / DalamudPlugins",
       "keptVersion": "1.1.2.0",
-      "droppedVersion": "1.1.2.0"
+      "droppedVersion": "1.2.0.0"
     },
     {
       "internalName": "HPBalanceChecker",
@@ -11391,7 +11391,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "nihil-string / puppys-plugins",
-      "keptVersion": "16.1.0.10",
+      "keptVersion": "16.1.0.11",
       "droppedVersion": "5.31"
     },
     {
@@ -11494,16 +11494,16 @@
     },
     {
       "internalName": "GambaWhere",
-      "kept": "MEGA Repository",
+      "kept": "OOF Games",
       "dropped": "OOFGamesss / OOFGamesPlugins",
-      "keptVersion": "1.0.9.0",
+      "keptVersion": "2.0.0.0",
       "droppedVersion": "1.0.0.1"
     },
     {
       "internalName": "MiniGamesEmporium",
-      "kept": "MEGA Repository",
+      "kept": "OOF Games",
       "dropped": "OOFGamesss / OOFGamesPlugins",
-      "keptVersion": "0.0.16.5",
+      "keptVersion": "0.0.17.0",
       "droppedVersion": "0.0.10.1"
     },
     {
@@ -11567,7 +11567,7 @@
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
       "keptVersion": "1.15.0.296",
-      "droppedVersion": "1.15.0.296"
+      "droppedVersion": "1.15.0.298"
     },
     {
       "internalName": "MidiBard2",
@@ -11832,7 +11832,7 @@
       "internalName": "Questionable",
       "kept": "Puni.sh (Ment)",
       "dropped": "WigglyCorp / DalamudPlugins",
-      "keptVersion": "16.1.0.10",
+      "keptVersion": "16.1.0.11",
       "droppedVersion": "99.0.0.0"
     },
     {
@@ -11910,7 +11910,7 @@
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
       "keptVersion": "1.15.0.296",
-      "droppedVersion": "1.15.0.298"
+      "droppedVersion": "1.15.0.299"
     }
   ]
 }
