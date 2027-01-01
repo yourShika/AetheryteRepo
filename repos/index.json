@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:36:21.448Z",
-  "contentHash": "57b7e3ab1f79945a",
-  "totalPlugins": 667,
-  "masterPlugins": 660,
+  "generatedAt": "2027-01-01T06:51:45.278Z",
+  "contentHash": "268f7ac30acf4be9",
+  "totalPlugins": 668,
+  "masterPlugins": 661,
   "currentApiLevel": 15,
   "minApiLevel": 13,
   "legacyPlugins": 352,
@@ -1060,7 +1060,7 @@
       "name": "MEGA Repository",
       "url": "https://raw.githubusercontent.com/WilliamW1979/FFXIV/main/repository.json",
       "status": "ok",
-      "count": 482,
+      "count": 484,
       "note": null
     },
     {
@@ -1172,7 +1172,7 @@
       "name": "NexusFFXIV DalamudRepo",
       "url": "https://raw.githubusercontent.com/NexusFFXIV/DalamudRepo/main/all-repo.json",
       "status": "ok",
-      "count": 449,
+      "count": 451,
       "note": null
     },
     {
@@ -2374,7 +2374,7 @@
       "name": "Quality of Life & UI",
       "emoji": "✨",
       "description": "Tweaks, Interface, Chat, Inventar, Karten",
-      "count": 167,
+      "count": 168,
       "file": "repos/qol.json"
     },
     {
@@ -3859,8 +3859,8 @@
       "internalName": "EasyZoomReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.0.3",
-      "droppedVersion": "7.5.0.3"
+      "keptVersion": "7.5.8.1",
+      "droppedVersion": "7.5.8.1"
     },
     {
       "internalName": "GatherBuddyReborn",
@@ -3901,8 +3901,8 @@
       "internalName": "HuntBuddyReborn",
       "kept": "CombatReborn",
       "dropped": "MEGA Repository",
-      "keptVersion": "7.5.8.5",
-      "droppedVersion": "7.5.8.5"
+      "keptVersion": "7.5.8.6",
+      "droppedVersion": "7.5.8.6"
     },
     {
       "internalName": "NavReborn",
@@ -4223,7 +4223,7 @@
       "internalName": "AutoDailyTribes",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.16.0.1",
+      "keptVersion": "2.17.2.0",
       "droppedVersion": "2.11.3.0"
     },
     {
@@ -4244,42 +4244,42 @@
       "internalName": "AutoFateGrind",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.26.0.2",
+      "keptVersion": "2.27.2.0",
       "droppedVersion": "2.22.0.0"
     },
     {
       "internalName": "AutoGcSupply",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.9.0.0",
+      "keptVersion": "1.10.2.0",
       "droppedVersion": "1.1.0.0"
     },
     {
       "internalName": "AutoHouseLottery",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.6.0.0",
+      "keptVersion": "1.7.0.0",
       "droppedVersion": "1.2.1.0"
     },
     {
       "internalName": "AutoHuntGrinder",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.15.0.0",
+      "keptVersion": "1.16.2.0",
       "droppedVersion": "1.11.0.0"
     },
     {
       "internalName": "AutoHuntTrain",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.9.0.0",
+      "keptVersion": "1.10.2.0",
       "droppedVersion": "1.4.1.0"
     },
     {
       "internalName": "AutoKeyboundBrawler",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.8.0.0",
+      "keptVersion": "1.9.1.0",
       "droppedVersion": "1.5.2.0"
     },
     {
@@ -4293,42 +4293,42 @@
       "internalName": "AutoPvpSeriesGrind",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "2.19.0.1",
+      "keptVersion": "2.20.1.0",
       "droppedVersion": "2.13.1.0"
     },
     {
       "internalName": "AutoSeller",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.9.0.0",
+      "keptVersion": "1.10.1.0",
       "droppedVersion": "1.1.0.0"
     },
     {
       "internalName": "AutoShopper",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.11.0.0",
+      "keptVersion": "1.12.1.0",
       "droppedVersion": "1.4.0.0"
     },
     {
       "internalName": "AutoSightseeingLog",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.13.0.0",
+      "keptVersion": "1.14.2.0",
       "droppedVersion": "1.12.1.0"
     },
     {
       "internalName": "AutoTreasureMaps",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.8.0.0",
+      "keptVersion": "1.9.1.0",
       "droppedVersion": "1.3.0.0"
     },
     {
       "internalName": "AutoTripleTriadGrind",
       "kept": "MEGA Repository",
       "dropped": "XeldarAlz",
-      "keptVersion": "1.5.0.0",
+      "keptVersion": "1.6.1.0",
       "droppedVersion": "1.3.1.0"
     },
     {
@@ -4490,7 +4490,7 @@
       "kept": "ICE (Island Sanctuary)",
       "dropped": "MEGA Repository",
       "keptVersion": "1.0.0.23",
-      "droppedVersion": "1.0.0.21"
+      "droppedVersion": "1.0.0.23"
     },
     {
       "internalName": "GlamApply",
@@ -4769,8 +4769,8 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "MEGA Repository",
-      "keptVersion": "3.1.0.5",
-      "droppedVersion": "3.1.0.5"
+      "keptVersion": "3.1.0.6",
+      "droppedVersion": "3.1.0.6"
     },
     {
       "internalName": "ReMakePlacePlugin",
@@ -4784,7 +4784,7 @@
       "kept": "baanderson40",
       "dropped": "MEGA Repository",
       "keptVersion": "1.5.0.0",
-      "droppedVersion": "1.4.0.1"
+      "droppedVersion": "1.5.0.0"
     },
     {
       "internalName": "SelkenBox",
@@ -5350,15 +5350,15 @@
       "internalName": "AutoDailyTribes",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.16.0.1",
-      "droppedVersion": "2.16.0.1"
+      "keptVersion": "2.17.2.0",
+      "droppedVersion": "2.17.2.0"
     },
     {
       "internalName": "AutoDeepDungeon",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.0.0",
-      "droppedVersion": "1.0.0.0"
+      "keptVersion": "1.1.2.0",
+      "droppedVersion": "1.1.2.0"
     },
     {
       "internalName": "AutoDuty",
@@ -5378,8 +5378,8 @@
       "internalName": "AutoFateGrind",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.26.0.2",
-      "droppedVersion": "2.26.0.2"
+      "keptVersion": "2.27.2.0",
+      "droppedVersion": "2.27.2.0"
     },
     {
       "internalName": "AutoFrontline",
@@ -5392,8 +5392,8 @@
       "internalName": "AutoGcSupply",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.9.0.0",
-      "droppedVersion": "1.9.0.0"
+      "keptVersion": "1.10.2.0",
+      "droppedVersion": "1.10.2.0"
     },
     {
       "internalName": "AutoGreet",
@@ -5413,29 +5413,29 @@
       "internalName": "AutoHouseLottery",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.6.0.0",
-      "droppedVersion": "1.6.0.0"
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "AutoHuntGrinder",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.15.0.0",
-      "droppedVersion": "1.15.0.0"
+      "keptVersion": "1.16.2.0",
+      "droppedVersion": "1.16.2.0"
     },
     {
       "internalName": "AutoHuntTrain",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.9.0.0",
-      "droppedVersion": "1.9.0.0"
+      "keptVersion": "1.10.2.0",
+      "droppedVersion": "1.10.2.0"
     },
     {
       "internalName": "AutoKeyboundBrawler",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.8.0.0",
-      "droppedVersion": "1.8.0.0"
+      "keptVersion": "1.9.1.0",
+      "droppedVersion": "1.9.1.0"
     },
     {
       "internalName": "AutoLogin",
@@ -5483,8 +5483,8 @@
       "internalName": "AutoPvpSeriesGrind",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "2.19.0.1",
-      "droppedVersion": "2.19.0.1"
+      "keptVersion": "2.20.1.0",
+      "droppedVersion": "2.20.1.0"
     },
     {
       "internalName": "AutoRetainer",
@@ -5497,22 +5497,22 @@
       "internalName": "AutoSeller",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.9.0.0",
-      "droppedVersion": "1.9.0.0"
+      "keptVersion": "1.10.1.0",
+      "droppedVersion": "1.10.1.0"
     },
     {
       "internalName": "AutoShopper",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.11.0.0",
-      "droppedVersion": "1.11.0.0"
+      "keptVersion": "1.12.1.0",
+      "droppedVersion": "1.12.1.0"
     },
     {
       "internalName": "AutoSightseeingLog",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.13.0.0",
-      "droppedVersion": "1.13.0.0"
+      "keptVersion": "1.14.2.0",
+      "droppedVersion": "1.14.2.0"
     },
     {
       "internalName": "AutoStrategyBoardPagination",
@@ -5525,15 +5525,22 @@
       "internalName": "AutoTreasureMaps",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.8.0.0",
-      "droppedVersion": "1.8.0.0"
+      "keptVersion": "1.9.1.0",
+      "droppedVersion": "1.9.1.0"
     },
     {
       "internalName": "AutoTripleTriadGrind",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.5.0.0",
-      "droppedVersion": "1.5.0.0"
+      "keptVersion": "1.6.1.0",
+      "droppedVersion": "1.6.1.0"
+    },
+    {
+      "internalName": "AutoTweaks",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "1.3.0.0",
+      "droppedVersion": "1.3.0.0"
     },
     {
       "internalName": "AutoVisor",
@@ -6134,8 +6141,8 @@
       "internalName": "EasyZoomReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.0.3",
-      "droppedVersion": "7.5.0.3"
+      "keptVersion": "7.5.8.1",
+      "droppedVersion": "7.5.8.1"
     },
     {
       "internalName": "EnhancedContextMenu",
@@ -6260,8 +6267,8 @@
       "internalName": "GambaWhere",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.0.9.0",
-      "droppedVersion": "1.0.9.0"
+      "keptVersion": "2.0.0.0",
+      "droppedVersion": "2.0.0.0"
     },
     {
       "internalName": "GatherBuddyEvolved",
@@ -6282,7 +6289,7 @@
       "kept": "ICE (Island Sanctuary)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.0.0.23",
-      "droppedVersion": "1.0.0.21"
+      "droppedVersion": "1.0.0.23"
     },
     {
       "internalName": "Gearsetter",
@@ -6372,8 +6379,8 @@
       "internalName": "Goetia",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.1.2.0",
-      "droppedVersion": "1.1.2.0"
+      "keptVersion": "1.2.0.0",
+      "droppedVersion": "1.2.0.0"
     },
     {
       "internalName": "GposeCameraSaver",
@@ -6540,8 +6547,8 @@
       "internalName": "HuntBuddyReborn",
       "kept": "CombatReborn",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "7.5.8.5",
-      "droppedVersion": "7.5.8.5"
+      "keptVersion": "7.5.8.6",
+      "droppedVersion": "7.5.8.6"
     },
     {
       "internalName": "HuntTrainAssistant",
@@ -6939,8 +6946,8 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "1.15.0.296",
-      "droppedVersion": "1.15.0.296"
+      "keptVersion": "1.15.0.298",
+      "droppedVersion": "1.15.0.298"
     },
     {
       "internalName": "Meddle.Plugin",
@@ -6967,8 +6974,8 @@
       "internalName": "MiniGamesEmporium",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "0.0.16.5",
-      "droppedVersion": "0.0.16.5"
+      "keptVersion": "0.0.17.0",
+      "droppedVersion": "0.0.17.0"
     },
     {
       "internalName": "MinimapPlugin",
@@ -7395,7 +7402,7 @@
       "kept": "Puni.sh (Ment)",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "16.1.0.11",
-      "droppedVersion": "16.1.0.10"
+      "droppedVersion": "16.1.0.11"
     },
     {
       "internalName": "QuestNav",
@@ -7492,8 +7499,8 @@
       "internalName": "RelicTracker",
       "kept": "Kage",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "3.1.0.5",
-      "droppedVersion": "3.1.0.5"
+      "keptVersion": "3.1.0.6",
+      "droppedVersion": "3.1.0.6"
     },
     {
       "internalName": "ReMakePlacePlugin",
@@ -7542,7 +7549,7 @@
       "kept": "baanderson40",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "1.5.0.0",
-      "droppedVersion": "1.4.0.1"
+      "droppedVersion": "1.5.0.0"
     },
     {
       "internalName": "RotationSolver",
@@ -7746,6 +7753,13 @@
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "2.0.0.2",
       "droppedVersion": "2.0.0.2"
+    },
+    {
+      "internalName": "SpinTheBottle",
+      "kept": "MEGA Repository",
+      "dropped": "NexusFFXIV DalamudRepo",
+      "keptVersion": "0.0.1.0",
+      "droppedVersion": "0.0.1.0"
     },
     {
       "internalName": "Splatoon",
@@ -8080,8 +8094,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "NexusFFXIV DalamudRepo",
-      "keptVersion": "20.0.0.132",
-      "droppedVersion": "20.0.0.132"
+      "keptVersion": "20.0.0.134",
+      "droppedVersion": "20.0.0.134"
     },
     {
       "internalName": "wahventory",
@@ -8123,7 +8137,7 @@
       "kept": "ElfShelf",
       "dropped": "NexusFFXIV DalamudRepo",
       "keptVersion": "0.99.7.0",
-      "droppedVersion": "0.99.6.2"
+      "droppedVersion": "0.99.7.0"
     },
     {
       "internalName": "WExtras",
@@ -8724,7 +8738,7 @@
       "internalName": "EasyZoomReborn",
       "kept": "CombatReborn",
       "dropped": "nite-cat / the-giga-repo",
-      "keptVersion": "7.5.0.3",
+      "keptVersion": "7.5.8.1",
       "droppedVersion": "7.1.0.2"
     },
     {
@@ -9086,17 +9100,17 @@
     },
     {
       "internalName": "GambaWhere",
-      "kept": "OOF Games",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "OOF Games",
       "keptVersion": "2.0.0.0",
-      "droppedVersion": "1.0.9.0"
+      "droppedVersion": "2.0.0.0"
     },
     {
       "internalName": "MiniGamesEmporium",
-      "kept": "OOF Games",
-      "dropped": "MEGA Repository",
+      "kept": "MEGA Repository",
+      "dropped": "OOF Games",
       "keptVersion": "0.0.17.0",
-      "droppedVersion": "0.0.16.5"
+      "droppedVersion": "0.0.17.0"
     },
     {
       "internalName": "TruthOrDare",
@@ -9104,6 +9118,13 @@
       "dropped": "OOF Games",
       "keptVersion": "2.0.1.1",
       "droppedVersion": "2.0.1.1"
+    },
+    {
+      "internalName": "SpinTheBottle",
+      "kept": "MEGA Repository",
+      "dropped": "OOF Games",
+      "keptVersion": "0.0.1.0",
+      "droppedVersion": "0.0.1.0"
     },
     {
       "internalName": "NeonCastbarPlugin",
@@ -9351,18 +9372,18 @@
       "droppedVersion": "1.4.8"
     },
     {
-      "internalName": "AchManager",
-      "kept": "MEGA Repository",
-      "dropped": "SHOEGAZEssb DalamudPluginRepo",
-      "keptVersion": "1.7.0.0",
-      "droppedVersion": "1.7.0.0"
-    },
-    {
       "internalName": "Dagobert",
       "kept": "MEGA Repository",
       "dropped": "SHOEGAZEssb DalamudPluginRepo",
       "keptVersion": "1.15.1.0",
       "droppedVersion": "1.15.1.0"
+    },
+    {
+      "internalName": "AchManager",
+      "kept": "MEGA Repository",
+      "dropped": "SHOEGAZEssb DalamudPluginRepo",
+      "keptVersion": "1.7.0.0",
+      "droppedVersion": "1.7.0.0"
     },
     {
       "internalName": "SimpleCharacterSelectPlugin",
@@ -9823,8 +9844,8 @@
       "internalName": "WahTools",
       "kept": "MEGA Repository",
       "dropped": "wah",
-      "keptVersion": "20.0.0.132",
-      "droppedVersion": "20.0.0.132"
+      "keptVersion": "20.0.0.134",
+      "droppedVersion": "20.0.0.134"
     },
     {
       "internalName": "wahbuttons",
@@ -10198,18 +10219,18 @@
       "droppedVersion": "2.2.1.101"
     },
     {
-      "internalName": "HrothgarScent",
-      "kept": "MEGA Repository",
-      "dropped": "ArcanineLS / DalamudPluginRepo",
-      "keptVersion": "1.2.0.1",
-      "droppedVersion": "1.2.0.1"
-    },
-    {
       "internalName": "HrothgarMakeCoin",
       "kept": "MEGA Repository",
       "dropped": "ArcanineLS / DalamudPluginRepo",
       "keptVersion": "1.14.4.0",
       "droppedVersion": "1.14.4.0"
+    },
+    {
+      "internalName": "HrothgarScent",
+      "kept": "MEGA Repository",
+      "dropped": "ArcanineLS / DalamudPluginRepo",
+      "keptVersion": "1.2.0.1",
+      "droppedVersion": "1.2.0.1"
     },
     {
       "internalName": "UndercutterFFXIV",
@@ -10754,7 +10775,7 @@
       "internalName": "Goetia",
       "kept": "MEGA Repository",
       "dropped": "exatrines / DalamudPlugins",
-      "keptVersion": "1.1.2.0",
+      "keptVersion": "1.2.0.0",
       "droppedVersion": "1.2.0.0"
     },
     {
@@ -11494,14 +11515,14 @@
     },
     {
       "internalName": "GambaWhere",
-      "kept": "OOF Games",
+      "kept": "MEGA Repository",
       "dropped": "OOFGamesss / OOFGamesPlugins",
       "keptVersion": "2.0.0.0",
       "droppedVersion": "1.0.0.1"
     },
     {
       "internalName": "MiniGamesEmporium",
-      "kept": "OOF Games",
+      "kept": "MEGA Repository",
       "dropped": "OOFGamesss / OOFGamesPlugins",
       "keptVersion": "0.0.17.0",
       "droppedVersion": "0.0.10.1"
@@ -11566,7 +11587,7 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "pffxivtools / ffxiv-bard-plugins-linux",
-      "keptVersion": "1.15.0.296",
+      "keptVersion": "1.15.0.298",
       "droppedVersion": "1.15.0.298"
     },
     {
@@ -11909,7 +11930,7 @@
       "internalName": "MasterOfPuppets",
       "kept": "MEGA Repository",
       "dropped": "zunetrix / DalamudPlugins",
-      "keptVersion": "1.15.0.296",
+      "keptVersion": "1.15.0.298",
       "droppedVersion": "1.15.0.299"
     }
   ]
