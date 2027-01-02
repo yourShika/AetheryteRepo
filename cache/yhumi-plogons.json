@@ -1,7 +1,7 @@
 {
   "sourceId": "yhumi-plogons",
   "url": "https://raw.githubusercontent.com/Yhumi/Plogons/master/plugins.json",
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-02",
   "count": 11,
   "plugins": [
     {
@@ -258,8 +258,8 @@
       "Changelog": "- First release.",
       "IsHide": false,
       "InternalName": "VenueHopper",
-      "AssemblyVersion": "0.1.0.0",
-      "TestingAssemblyVersion": "0.1.0.0",
+      "AssemblyVersion": "0.2.0.0",
+      "TestingAssemblyVersion": "0.2.0.0",
       "IsTestingExclusive": false,
       "ApplicableVersion": "any",
       "DalamudApiLevel": 15,
